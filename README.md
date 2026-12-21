@@ -1,21 +1,29 @@
-# Skyrim VR — Mad God's Overhaul (circa 2024 v0.0.1) Unobtainable Mods & Modlist Archive
+# Skyrim VR — Mad God's Overhaul (2024 v0.0.1.0) Archival & Rescue Vault
 
-Personal archival backup of the **82 mod folders**, **MO2 profile configurations** (load order / mod order / INIs, excluding save games), **Wabbajack compiler settings**, and **full 1,255-mod Nexus availability manifest** required to reinstall this 2024 Mad God's Overhaul Skyrim VR setup anew today without losing files that are no longer obtainable online.
+Personal archival backup of the **82 unobtainable / custom mod folders**, **MO2 profile configurations** (load order / mod order / INIs, excluding save games), **Wabbajack compiler settings**, **helper scripts**, and **full 1,255-mod Nexus availability manifest** from an early-2024 **Mad God's Overhaul (`v0.0.1.0`)** Skyrim VR installation.
 
-## Quick Restore Instructions
+> **Archival Status & Feasibility Note:** This 2024 version was originally installed via **Wabbajack**, which can no longer install it today (the 2024 `.wabbajack` manifest is retired and 43 Nexus mod folders are hidden/removed/deleted). A byte-for-byte 1-click rebuild from scratch is **not practical** because MO2 does not store FOMOD wizard choices or Wabbajack's in-place binary diffs, and 27 replaced mods now have different `.esp` structures. Treat this repo primarily as an **archival & rescue project**, or follow [**INSTALL_GUIDE.md**](INSTALL_GUIDE.md) for a best-effort manual/semi-automated reconstruction.
 
-1. Clone this repository.
-2. Reassemble files that were split to stay below GitHub's 100 MB per-file limit (`NAT-ENB - Textures.bsa`, 103.79 MB):
-   ```bash
-   python restore_split_files.py
-   ```
-   *(After verifying `OK`, you can remove the `.part01`/`.part02` files from your MO2 copy.)*
-3. Copy `mods/*` into your Mod Organizer 2 `mods/` directory, and `profiles/*` into `profiles/`.
-4. Download the remaining **obtainable** mods using the exact links and `file_id`s in `manifest/nexus_availability_report.csv` and `manifest/nexus_availability_report.md`:
-   - **975 active same-version Nexus mods** (direct file links in `manifest/available_same_version_mods.md`)
-   - **136 archived Nexus files** (still downloadable via the direct `?tab=files&file_id=...` URLs in `manifest/nexus_availability_report.md` Section 2)
-   - **Replaced / relocated / still-hosted mods** listed under *Excluded (Obtainable Today)* below.
-5. Re-run **BodySlide** and **Nemesis** locally (instead of backing up the 1.37 GB generated `Bodyslide and Nemesis Output`).
+## Helper Scripts & Instructions
+
+- **Full feasibility analysis & step-by-step reconstruction guide:** [INSTALL_GUIDE.md](INSTALL_GUIDE.md)
+- **Apply this archive to a portable MO2 folder** (automatically reassembles split files like `NAT-ENB - Textures.bsa` with SHA-256 verification and copies `mods/` + `profiles/`):
+  ```bash
+  python scripts/apply_archive.py --mo2-dir "D:\SkyrimVR_MGO_2024"
+  ```
+- **Fetch the 1,111 exact-version Nexus Mods archives** (975 active + 136 archived via `file_id`):
+  ```bash
+  # Free account — generates a clickable HTML checklist with direct Nexus & nxm:// links:
+  python scripts/download_nexus_mods.py --mode free --out "D:\SkyrimVR_MGO_2024\downloads"
+
+  # Premium account — downloads exact archives + writes MO2 .meta files via Nexus API:
+  # (set NEXUS_API_KEY in your environment first)
+  python scripts/download_nexus_mods.py --mode premium --out "D:\SkyrimVR_MGO_2024\downloads"
+  ```
+- **Standalone file reassembly only** (inside this repo):
+  ```bash
+  python restore_split_files.py
+  ```
 
 ---
 
