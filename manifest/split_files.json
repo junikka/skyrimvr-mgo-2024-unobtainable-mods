@@ -1,0 +1,11 @@
+[
+  {
+    "target": "mods/NAT.ENB III - Natural and Atmospheric Tamriel ENB 3.1.0/NAT-ENB - Textures.bsa",
+    "size_bytes": 108832641,
+    "sha256": "b731192b64d7e911941b93ad71a9efa5bcf447c79e110ae49e6ad5262710436c",
+    "parts": [
+      "mods/NAT.ENB III - Natural and Atmospheric Tamriel ENB 3.1.0/NAT-ENB - Textures.bsa.part01",
+      "mods/NAT.ENB III - Natural and Atmospheric Tamriel ENB 3.1.0/NAT-ENB - Textures.bsa.part02"
+    ]
+  }
+]

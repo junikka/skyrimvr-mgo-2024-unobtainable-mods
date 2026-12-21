@@ -1,0 +1,217 @@
+Skyrim - Textures0.bsa
+Skyrim - Textures1.bsa
+Skyrim - Textures2.bsa
+Skyrim - Textures3.bsa
+Skyrim - Textures4.bsa
+Skyrim - Textures5.bsa
+Skyrim - Textures6.bsa
+Skyrim - Textures7.bsa
+Skyrim - Textures8.bsa
+Skyrim - Meshes0.bsa
+Skyrim - Meshes1.bsa
+Skyrim - Voices_en0.bsa
+Skyrim - Sounds.bsa
+Skyrim - Interface.bsa
+Skyrim - Animations.bsa
+Skyrim - Shaders.bsa
+Skyrim - Misc.bsa
+Skyrim_VR - Main.bsa
+Inigo.bsa
+Lucien.bsa
+0lucien.bsa
+SofiaHideTrackingMarker.bsa
+NWS_Elana.bsa
+NWS_Elana - Textures.bsa
+OrbOfDivines.bsa
+HLIORemi.bsa
+HLIORemi - Textures.bsa
+HLIIRemiLOTD.bsa
+Unofficial Skyrim Special Edition Patch.bsa
+Unofficial Skyrim Special Edition Patch - Textures.bsa
+Skyrim - Patch.bsa
+UIExtensions.bsa
+Conduit - Textures.bsa
+Conduit.bsa
+Weapons Armor Clothing & Clutter Fixes.bsa
+Weapons Armor Clothing & Clutter Fixes - Textures.bsa
+ScriptFixesCompilation.bsa
+UHDAP - MusicHQ.bsa
+UHDAP - en0.bsa
+UHDAP - en1.bsa
+UHDAP - en2.bsa
+UHDAP - en3.bsa
+UHDAP - en4.bsa
+SoundsofSkyrimComplete.bsa
+Relationship Dialogue Overhaul.bsa
+Chapter II - Soundtrack mod by Dreyma Music.bsa
+Particle Patch for ENB.bsa
+Unique Border Gates - Fixes.bsa
+Footprints.bsa
+Gildergreen Regrown.bsa
+COTN - Winterhold - Textures.bsa
+COTN - Winterhold.bsa
+COTN Winterhold - JK's Skyrim Patch.bsa
+Paintings - COTN Winterhold.bsa
+Paintings - COTN Winterhold - Textures.bsa
+JK's Solitude Outskirts.bsa
+JKs Solitude Outskirts - Solitude Docks Updated patch.bsa
+JS Rumpled Rugs SE.bsa
+JS Unique Utopia SE - Rings - Johnskyrim.bsa
+JKs Skyrim.bsa
+JKs Skyrim - Textures.bsa
+JK's Markarth Outskirts.bsa
+JK's Riften Outskirts.bsa
+JK's Windhelm's Outskirts.bsa
+JK's Blue Palace.bsa
+JK's Castle Dour - Textures.bsa
+JK's Castle Dour.bsa
+JK's College of Winterhold.bsa
+JK's College of Winterhold - Textures.bsa
+JK's Dragonsreach.bsa
+JK's Haelga's Bunkhouse.bsa
+JK's High Hrothgar.bsa
+JK's New Gnisis Cornerclub - Textures.bsa
+JK's New Gnisis Cornerclub.bsa
+JK's Palace of the Kings.bsa
+JK's Septimus Signus's Outpost.bsa
+JK's Sinderion's Field Laboratory.bsa
+JK's The Bards College - Textures.bsa
+JK's The Bards College.bsa
+JK's The Winking Skeever.bsa
+JK's Understone Keep.bsa
+JK's Fort Dawnguard.bsa
+Paintings for Dragonsreach - Textures.bsa
+Paintings for Dragonsreach.bsa
+Paintings - Temple of Dibella.bsa
+Paintings - Temple of Dibella - Textures.bsa
+Paintings - The Bannered Mare.bsa
+Paintings - The Bannered Mare - Textures.bsa
+Paintings for the College of Winterhold - JKs College of Winterhold.bsa
+Paintings for the College of Winterhold - JKs College of Winterhold - Textures.bsa
+Paintings for Palace of Kings.bsa
+Paintings for Palace of Kings - Textures.bsa
+Paintings for the Thieves Guild.bsa
+Paintings for the Thieves Guild - Textures.bsa
+Paintings for JKs Jorrvaskr.bsa
+Paintings for JKs Jorrvaskr - Textures.bsa
+BSAssets.bsa
+BSAssets - Textures.bsa
+BSHeartland.bsa
+BSHeartland - Textures.bsa
+BS_DLC_patch.bsa
+3DNPC - Textures.bsa
+3DNPC.bsa
+3DNPC0.bsa
+3DNPC1.bsa
+KSHairFor3DNPC.bsa
+evgSIRENROOT.bsa
+evgSIRENROOT - Textures.bsa
+forgottencity - textures.bsa
+forgottencity.bsa
+Vigilant.bsa
+VigilantHiResPackSE.bsa
+Wyrmstooth.bsa
+Wyrmstooth - Textures.bsa
+Cidhna Mine Expanded.bsa
+LegacyoftheDragonborn.bsa
+LegacyoftheDragonborn - Textures.bsa
+DBM_Wyrmstooth_Patch.bsa
+DBM_Vigilant_Patch.bsa
+DBM_ForgottenCity_Patch.bsa
+Adamant.bsa
+AetheriusSpells.bsa
+Aetherius.bsa
+Apothecary.bsa
+BladeAndBlunt.bsa
+Complete Crafting Overhaul_Remastered - Textures.bsa
+Complete Crafting Overhaul_Remastered.bsa
+ForcefulTongue.bsa
+Gourmet.bsa
+Mundus.bsa
+Pilgrim.bsa
+Pilgrim - Textures.bsa
+Thaumaturgy.bsa
+Trade & Barter.bsa
+Spellsiphon - Textures.bsa
+Spellsiphon.bsa
+MysticismMagic.bsa
+DragonWar.bsa
+Haugbui.bsa
+Haugbui - Textures.bsa
+Artificer.bsa
+TKAA.bsa
+BSHeartland TKAA Patch.bsa
+ForgottenCity TKAA Patch.bsa
+LegacyoftheDragonborn TKAA Patch.bsa
+3DNPC TKAA Patch.bsa
+Wyrmstooth TKAA Patch.bsa
+Bandit War.bsa
+Bandit War - Textures.bsa
+Bandit War - Bruma.bsa
+Madmen.bsa
+High Poly Head.bsa
+BB's Dark Brotherhood NPC Overhaul Revisited - Men.bsa
+BB's Dark Brotherhood NPC Overhaul Revisited - Women.bsa
+BB's Solstheim NPC Overhaul - Men.bsa
+BB's Solstheim NPC Overhaul - Women.bsa
+NITHI NPCS - Eastmarch - Men.bsa
+NITHI NPCS - Eastmarch - Women.bsa
+NITHI NPCS - Dawnguard DLC - Volkihar - Women.bsa
+NITHI NPCS - Dawnguard DLC - Volkihar - Men.bsa
+NITHI NPCS - Dawnguard DLC - Fort Dawnguard - Women.bsa
+NITHI NPCS - Dawnguard DLC - Fort Dawnguard - Men.bsa
+NITHI NPCs - The Reach - Women.bsa
+NITHI NPCs - The Reach - Men.bsa
+NITHI NPCs - The Companions - Women.bsa
+NITHI NPCs - The Companions - Men.bsa
+NITHI NPCs - The Thieves Guild - Men.bsa
+NITHI NPCS - The Thieves Guild - Women.bsa
+NITHI NPCS - The Rift - Women.bsa
+NITHI NPCs - The Rift - Men.bsa
+NITHI NPCs - Whiterun - Women.bsa
+NITHI NPCs - Whiterun - Men.bsa
+SeranaDialogAddon.bsa
+Apachii_DivineEleganceStore.bsa
+Apachii_DivineEleganceStore - Textures.bsa
+Divine Wardrobe - Integration.bsa
+NW_Sons_of_Skyrim - Combined Armors - Falkreath by Xtudo.bsa
+NW_Sons_of_Skyrim - Combined Armors - Falkreath by Xtudo - Textures.bsa
+NW_Sons_of_Skyrim - Combined Armors - Markarth by Xtudo.bsa
+NW_Sons_of_Skyrim - Combined Armors - Markarth by Xtudo - Textures.bsa
+NW_Sons_of_Skyrim - Combined Armors - SC Officer by Xtudo.bsa
+NW_Sons_of_Skyrim - Combined Armors - SC Officer by Xtudo - Textures.bsa
+NW_Sons_of_Skyrim - Combined Armors - Winterhold by Xtudo - Textures.bsa
+NW_Sons_of_Skyrim - Combined Armors - Winterhold by Xtudo.bsa
+Archmage SE - Johnskyrim.bsa
+CollegePrestigeMageOutfit - Textures.bsa
+CollegePrestigeMageOutfit.bsa
+NemesisArmorSSE.bsa
+NemesisArmorSSE - Textures.bsa
+RaceMenu.bsa
+Schlongs of Skyrim.bsa
+CommunityOverlays1_0T30.bsa
+CommunityOverlays2_31T50.bsa
+CommunityOverlays3.bsa
+SFO_SkinFeatureOverlays.bsa
+FMS_FemaleMakeupSuite.bsa
+Beards of Power.bsa
+MassMatchMakerSE.bsa
+NWS_Elana_Intimacy.bsa
+Morning Fogs SSE.bsa
+DeadlySpellImpacts - Textures.bsa
+Dplay_Block_SparksN.bsa
+Dplay_Block_SparksN - Textures.bsa
+JS Emissive Eyes SE - Johnskyrim.bsa
+RASS - Visual Effects - Textures.bsa
+RASS - Visual Effects.bsa
+MaximumCarnage.bsa
+SubsurfaceScatteringShader.bsa
+DisableCharacterLight.bsa
+Lux Via.bsa
+Lux Via - Textures.bsa
+Lux - Resources - Textures.bsa
+Lux - Resources.bsa
+Water Douses Fire.bsa
+ToadSky.bsa
+Paintings - Cities.bsa
+dD - Enhanced Blood Main.bsa
