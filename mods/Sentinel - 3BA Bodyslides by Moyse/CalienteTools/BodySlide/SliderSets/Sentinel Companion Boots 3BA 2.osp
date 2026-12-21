@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Companion Boots 3BA 2">
+        <DataFolder>Sentinel Companion Boots 3BA 2</DataFolder>
+        <SourceFile>Sentinel Companion Boots 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\armor_replacer\woolf</OutputPath>
+        <OutputFile GenWeights="true">bootsf</OutputFile>
+        <Shape target="LV4.001">LV4.001</Shape>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="LV4.001AnkleSize" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001AnkleSize</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="LV4.001CalfSize" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001CalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="LV4.001CalfSmooth" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001CalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="LV4.001CalfFBThicc_v2" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001CalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="LV4.001ChubbyLegs" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001ChubbyLegs</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="LV4.001KneeHeight" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001KneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="LV4.001KneeShape" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001KneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="LV4.001KneeTogether_v2" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001KneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="LV4.001LegShapeClassic" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001LegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="LV4.001LegsThin" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001LegsThin</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="LV4.001MuscleLegs" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001MuscleLegs</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="LV4.001MuscleMoreLegs_v2" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001MuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="LV4.001SlimThighs" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001SlimThighs</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="LV4.001Thighs" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001Thighs</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="LV4.001LegSpread_v2" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001LegSpread_v2</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="LV4.0017BLeg_v2" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.0017BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="LV4.0017B Lower" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.0017B Lower</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="LV4.001VanillaSSEHi" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001VanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="LV4.001VanillaSSELo" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001VanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="LV4.001OldBaseShape" target="LV4.001" local="true">Sentinel Companion Boots 3BA 2.osd\LV4.001OldBaseShape</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

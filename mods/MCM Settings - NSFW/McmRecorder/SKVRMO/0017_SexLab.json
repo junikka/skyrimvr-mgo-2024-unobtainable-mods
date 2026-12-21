@@ -1,0 +1,17 @@
+[
+  {
+    "Click": "$SSL_AskBed",
+    "Mod": "SexLab",
+    "page": "$SSL_AnimationSettings"
+  },
+  {
+    "Click": "$SSL_AskBed",
+    "Mod": "SexLab",
+    "page": "$SSL_AnimationSettings"
+  },
+  {
+    "Click": "$SSL_NPCsUseBeds",
+    "Mod": "SexLab",
+    "page": "$SSL_AnimationSettings"
+  }
+]

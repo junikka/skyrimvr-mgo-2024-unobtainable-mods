@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Leather Gauntlet 3BA V2">
+        <DataFolder>Sentinel Leather Gauntlet 3BA V2</DataFolder>
+        <SourceFile>Sentinel Leather Gauntlet 3BA V2.nif</SourceFile>
+        <OutputPath>meshes\armor_replacer\leather</OutputPath>
+        <OutputFile GenWeights="true">gauntletsf</OutputFile>
+        <Shape target="NPC R Finger42 [RF42]003">NPC R Finger42 [RF42]003</Shape>
+        <Shape target="default003">default003</Shape>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="default003Arms" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003Arms</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="default003BigTorso" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003BigTorso</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="default003ChubbyArms" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003ChubbyArms</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="default003ForearmSize" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003ForearmSize</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="default003MuscleArms" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003MuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="default003MuscleMoreArms_v2" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003MuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="default003ShoulderWidth" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003ShoulderWidth</Data>
+            <Data name="NPC R Finger42 [RF42]003ShoulderWidth" target="NPC R Finger42 [RF42]003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\NPC R Finger42 [RF42]003ShoulderWidth</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="default003WristSize" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003WristSize</Data>
+            <Data name="NPC R Finger42 [RF42]003WristSize" target="NPC R Finger42 [RF42]003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\NPC R Finger42 [RF42]003WristSize</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="default0037B Upper" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default0037B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="default003VanillaSSEHi" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003VanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="default003VanillaSSELo" target="default003" local="true">Sentinel Leather Gauntlet 3BA V2.osd\default003VanillaSSELo</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

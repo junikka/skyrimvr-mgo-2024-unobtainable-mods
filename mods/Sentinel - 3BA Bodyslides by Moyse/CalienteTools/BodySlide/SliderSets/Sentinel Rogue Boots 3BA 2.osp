@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Rogue Boots 3BA 2">
+        <DataFolder>Sentinel Rogue Boots 3BA 2</DataFolder>
+        <SourceFile>Sentinel Rogue Boots 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\Rogue Nord Armor</OutputPath>
+        <OutputFile GenWeights="true">boots</OutputFile>
+        <Shape target="boots">boots</Shape>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="bootsAnkleSize" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsAnkleSize</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="bootsBigButt" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsBigButt</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="bootsButt" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsButt</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="bootsButtClassic" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsButtClassic</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="bootsButtSmall" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsButtSmall</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="bootsCalfSize" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="bootsCalfSmooth" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="bootsCalfFBThicc_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="bootsChubbyButt" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="bootsChubbyLegs" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsChubbyLegs</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="bootsCrotchBack" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsCrotchBack</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="bootsHipForward" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsHipForward</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="bootsKneeHeight" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="bootsKneeShape" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="bootsKneeTogether_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="bootsLegShapeClassic" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="bootsLegsThin" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="bootsMuscleLegs" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsMuscleLegs</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="bootsMuscleMoreLegs_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="bootsSlimThighs" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsSlimThighs</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="bootsThighs" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="bootsThighOutsideThicc_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="bootsThighInsideThicc_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="bootsThighFBThicc_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="bootsLegSpread_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsLegSpread_v2</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="boots7BLeg_v2" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\boots7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="boots7B Lower" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\boots7B Lower</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="bootsVanillaSSEHi" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="bootsVanillaSSELo" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="bootsOldBaseShape" target="boots" local="true">Sentinel Rogue Boots 3BA 2.osd\bootsOldBaseShape</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

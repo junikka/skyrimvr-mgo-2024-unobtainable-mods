@@ -1,0 +1,910 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Companion Armor 3BA 2">
+        <DataFolder>Sentinel Companion Armor 3BA 2</DataFolder>
+        <SourceFile>Sentinel Companion Armor 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\armor_replacer\woolf</OutputPath>
+        <OutputFile GenWeights="true">armor1f</OutputFile>
+        <Shape target="Fur">Fur</Shape>
+        <Shape target="FurBase">FurBase</Shape>
+        <Shape target="Heavy_002">Heavy_002</Shape>
+        <Shape target="Heavy_002_1">Heavy_002_1</Shape>
+        <Shape target="NPC L UpperArm [LUar]001">NPC L UpperArm [LUar]001</Shape>
+        <Shape target="main1">main1</Shape>
+        <Shape target="main3">main3</Shape>
+        <Shape target="species">species</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="main1ArmpitShape_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ArmpitShape_v2</Data>
+            <Data name="FurBaseArmpitShape_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseArmpitShape_v2</Data>
+            <Data name="Heavy_002ArmpitShape_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="Heavy_002_1AnkleSize" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1AnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="main1AppleCheeks" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1AppleCheeks</Data>
+            <Data name="main3AppleCheeks" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3AppleCheeks</Data>
+            <Data name="Heavy_002_1AppleCheeks" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1AppleCheeks</Data>
+            <Data name="NPC L UpperArm [LUar]001AppleCheeks" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001AppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="main1AreolaPull_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1AreolaPull_v2</Data>
+            <Data name="FurAreolaPull_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurAreolaPull_v2</Data>
+            <Data name="main3AreolaPull_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3AreolaPull_v2</Data>
+            <Data name="FurBaseAreolaPull_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="speciesArms" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesArms</Data>
+            <Data name="main1Arms" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Arms</Data>
+            <Data name="FurArms" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurArms</Data>
+            <Data name="main3Arms" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Arms</Data>
+            <Data name="FurBaseArms" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseArms</Data>
+            <Data name="Heavy_002Arms" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002Arms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="speciesBack" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBack</Data>
+            <Data name="main1Back" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Back</Data>
+            <Data name="FurBack" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBack</Data>
+            <Data name="main3Back" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Back</Data>
+            <Data name="FurBaseBack" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBack</Data>
+            <Data name="Heavy_002_1Back" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Back</Data>
+            <Data name="NPC L UpperArm [LUar]001Back" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Back</Data>
+            <Data name="Heavy_002Back" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002Back</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="speciesBackArch" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBackArch</Data>
+            <Data name="main1BackArch" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BackArch</Data>
+            <Data name="main3BackArch" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BackArch</Data>
+            <Data name="Heavy_002_1BackArch" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BackArch</Data>
+            <Data name="NPC L UpperArm [LUar]001BackArch" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="speciesBackValley_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBackValley_v2</Data>
+            <Data name="main1BackValley_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BackValley_v2</Data>
+            <Data name="FurBackValley_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBackValley_v2</Data>
+            <Data name="main3BackValley_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BackValley_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001BackValley_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="speciesBackWing_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBackWing_v2</Data>
+            <Data name="main1BackWing_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BackWing_v2</Data>
+            <Data name="FurBackWing_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBackWing_v2</Data>
+            <Data name="main3BackWing_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BackWing_v2</Data>
+            <Data name="FurBaseBackWing_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBackWing_v2</Data>
+            <Data name="Heavy_002BackWing_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="main1Belly" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Belly</Data>
+            <Data name="main3Belly" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Belly</Data>
+            <Data name="Heavy_002_1Belly" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Belly</Data>
+            <Data name="NPC L UpperArm [LUar]001Belly" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Belly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="main1BellyFrontUpFat_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BellyFrontUpFat_v2</Data>
+            <Data name="main3BellyFrontUpFat_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="main1BellyFrontDownFat_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BellyFrontDownFat_v2</Data>
+            <Data name="main3BellyFrontDownFat_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BellyFrontDownFat_v2</Data>
+            <Data name="Heavy_002_1BellyFrontDownFat_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BellyFrontDownFat_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001BellyFrontDownFat_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="main1BellySideUpFat_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BellySideUpFat_v2</Data>
+            <Data name="main3BellySideUpFat_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="main1BellySideDownFat_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BellySideDownFat_v2</Data>
+            <Data name="main3BellySideDownFat_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BellySideDownFat_v2</Data>
+            <Data name="Heavy_002_1BellySideDownFat_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BellySideDownFat_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001BellySideDownFat_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="main1BellyUnder_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BellyUnder_v2</Data>
+            <Data name="Heavy_002_1BellyUnder_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BellyUnder_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001BellyUnder_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="main1BigBelly" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BigBelly</Data>
+            <Data name="main3BigBelly" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BigBelly</Data>
+            <Data name="Heavy_002_1BigBelly" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BigBelly</Data>
+            <Data name="NPC L UpperArm [LUar]001BigBelly" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="main1BigButt" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BigButt</Data>
+            <Data name="main3BigButt" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BigButt</Data>
+            <Data name="Heavy_002_1BigButt" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BigButt</Data>
+            <Data name="NPC L UpperArm [LUar]001BigButt" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="speciesBigTorso" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBigTorso</Data>
+            <Data name="main1BigTorso" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BigTorso</Data>
+            <Data name="FurBigTorso" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBigTorso</Data>
+            <Data name="main3BigTorso" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BigTorso</Data>
+            <Data name="FurBaseBigTorso" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBigTorso</Data>
+            <Data name="Heavy_002_1BigTorso" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BigTorso</Data>
+            <Data name="NPC L UpperArm [LUar]001BigTorso" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BigTorso</Data>
+            <Data name="Heavy_002BigTorso" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="speciesBreastCenter" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastCenter</Data>
+            <Data name="main1BreastCenter" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastCenter</Data>
+            <Data name="FurBreastCenter" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastCenter</Data>
+            <Data name="main3BreastCenter" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastCenter</Data>
+            <Data name="FurBaseBreastCenter" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastCenter</Data>
+            <Data name="Heavy_002BreastCenter" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="speciesBreastCenterBig" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastCenterBig</Data>
+            <Data name="main1BreastCenterBig" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastCenterBig</Data>
+            <Data name="FurBreastCenterBig" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastCenterBig</Data>
+            <Data name="main3BreastCenterBig" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastCenterBig</Data>
+            <Data name="FurBaseBreastCenterBig" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="speciesBreastCleavage" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastCleavage</Data>
+            <Data name="main1BreastCleavage" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastCleavage</Data>
+            <Data name="FurBreastCleavage" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastCleavage</Data>
+            <Data name="main3BreastCleavage" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastCleavage</Data>
+            <Data name="FurBaseBreastCleavage" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastCleavage</Data>
+            <Data name="Heavy_002BreastCleavage" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="speciesBreastsConverage_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsConverage_v2</Data>
+            <Data name="main1BreastsConverage_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsConverage_v2</Data>
+            <Data name="FurBreastsConverage_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsConverage_v2</Data>
+            <Data name="main3BreastsConverage_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsConverage_v2</Data>
+            <Data name="FurBaseBreastsConverage_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsConverage_v2</Data>
+            <Data name="Heavy_002BreastsConverage_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="speciesBreastFlatness2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastFlatness2</Data>
+            <Data name="main1BreastFlatness2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastFlatness2</Data>
+            <Data name="FurBreastFlatness2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastFlatness2</Data>
+            <Data name="main3BreastFlatness2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastFlatness2</Data>
+            <Data name="FurBaseBreastFlatness2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastFlatness2</Data>
+            <Data name="Heavy_002BreastFlatness2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="speciesBreastFlatness" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastFlatness</Data>
+            <Data name="main1BreastFlatness" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastFlatness</Data>
+            <Data name="FurBreastFlatness" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastFlatness</Data>
+            <Data name="main3BreastFlatness" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastFlatness</Data>
+            <Data name="FurBaseBreastFlatness" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastFlatness</Data>
+            <Data name="Heavy_002BreastFlatness" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="speciesBreastGravity2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastGravity2</Data>
+            <Data name="main1BreastGravity2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastGravity2</Data>
+            <Data name="FurBreastGravity2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastGravity2</Data>
+            <Data name="main3BreastGravity2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastGravity2</Data>
+            <Data name="FurBaseBreastGravity2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastGravity2</Data>
+            <Data name="Heavy_002BreastGravity2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="speciesBreastHeight" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastHeight</Data>
+            <Data name="main1BreastHeight" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastHeight</Data>
+            <Data name="FurBreastHeight" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastHeight</Data>
+            <Data name="main3BreastHeight" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastHeight</Data>
+            <Data name="FurBaseBreastHeight" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastHeight</Data>
+            <Data name="Heavy_002BreastHeight" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="speciesBreastPerkiness" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastPerkiness</Data>
+            <Data name="main1BreastPerkiness" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastPerkiness</Data>
+            <Data name="FurBreastPerkiness" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastPerkiness</Data>
+            <Data name="main3BreastPerkiness" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastPerkiness</Data>
+            <Data name="FurBaseBreastPerkiness" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastPerkiness</Data>
+            <Data name="Heavy_002BreastPerkiness" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="speciesBreasts" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreasts</Data>
+            <Data name="main1Breasts" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Breasts</Data>
+            <Data name="FurBreasts" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreasts</Data>
+            <Data name="main3Breasts" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Breasts</Data>
+            <Data name="FurBaseBreasts" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreasts</Data>
+            <Data name="Heavy_002Breasts" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002Breasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="speciesBreastsFantasy" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsFantasy</Data>
+            <Data name="main1BreastsFantasy" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsFantasy</Data>
+            <Data name="FurBreastsFantasy" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsFantasy</Data>
+            <Data name="main3BreastsFantasy" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsFantasy</Data>
+            <Data name="FurBaseBreastsFantasy" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsFantasy</Data>
+            <Data name="Heavy_002BreastsFantasy" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="speciesBreastsGone" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsGone</Data>
+            <Data name="main1BreastsGone" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsGone</Data>
+            <Data name="FurBreastsGone" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsGone</Data>
+            <Data name="main3BreastsGone" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsGone</Data>
+            <Data name="FurBaseBreastsGone" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsGone</Data>
+            <Data name="Heavy_002BreastsGone" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="speciesBreastsNewSH" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsNewSH</Data>
+            <Data name="main1BreastsNewSH" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsNewSH</Data>
+            <Data name="FurBreastsNewSH" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsNewSH</Data>
+            <Data name="main3BreastsNewSH" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsNewSH</Data>
+            <Data name="FurBaseBreastsNewSH" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsNewSH</Data>
+            <Data name="Heavy_002BreastsNewSH" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="speciesBreastsNewSHSymmetry" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsNewSHSymmetry</Data>
+            <Data name="main1BreastsNewSHSymmetry" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsNewSHSymmetry</Data>
+            <Data name="FurBreastsNewSHSymmetry" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsNewSHSymmetry</Data>
+            <Data name="main3BreastsNewSHSymmetry" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsNewSHSymmetry</Data>
+            <Data name="FurBaseBreastsNewSHSymmetry" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsNewSHSymmetry</Data>
+            <Data name="Heavy_002BreastsNewSHSymmetry" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="speciesBreastsSmall" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsSmall</Data>
+            <Data name="main1BreastsSmall" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsSmall</Data>
+            <Data name="FurBreastsSmall" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsSmall</Data>
+            <Data name="main3BreastsSmall" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsSmall</Data>
+            <Data name="FurBaseBreastsSmall" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsSmall</Data>
+            <Data name="Heavy_002_1BreastsSmall" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BreastsSmall</Data>
+            <Data name="NPC L UpperArm [LUar]001BreastsSmall" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BreastsSmall</Data>
+            <Data name="Heavy_002BreastsSmall" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="speciesBreastsSmall2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsSmall2</Data>
+            <Data name="main1BreastsSmall2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsSmall2</Data>
+            <Data name="FurBreastsSmall2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsSmall2</Data>
+            <Data name="main3BreastsSmall2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsSmall2</Data>
+            <Data name="FurBaseBreastsSmall2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsSmall2</Data>
+            <Data name="Heavy_002_1BreastsSmall2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1BreastsSmall2</Data>
+            <Data name="NPC L UpperArm [LUar]001BreastsSmall2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001BreastsSmall2</Data>
+            <Data name="Heavy_002BreastsSmall2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="speciesBreastsTogether" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsTogether</Data>
+            <Data name="main1BreastsTogether" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsTogether</Data>
+            <Data name="FurBreastsTogether" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsTogether</Data>
+            <Data name="main3BreastsTogether" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsTogether</Data>
+            <Data name="FurBaseBreastsTogether" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsTogether</Data>
+            <Data name="Heavy_002BreastsTogether" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="speciesBreastTopSlope" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastTopSlope</Data>
+            <Data name="main1BreastTopSlope" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastTopSlope</Data>
+            <Data name="FurBreastTopSlope" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastTopSlope</Data>
+            <Data name="main3BreastTopSlope" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastTopSlope</Data>
+            <Data name="FurBaseBreastTopSlope" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastTopSlope</Data>
+            <Data name="Heavy_002BreastTopSlope" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="speciesBreastWidth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastWidth</Data>
+            <Data name="main1BreastWidth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastWidth</Data>
+            <Data name="FurBreastWidth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastWidth</Data>
+            <Data name="main3BreastWidth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastWidth</Data>
+            <Data name="FurBaseBreastWidth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastWidth</Data>
+            <Data name="Heavy_002BreastWidth" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="main1BreastSideShape" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastSideShape</Data>
+            <Data name="main3BreastSideShape" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastSideShape</Data>
+            <Data name="Heavy_002BreastSideShape" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="main1BreastUnderDepth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastUnderDepth</Data>
+            <Data name="main3BreastUnderDepth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="speciesBreastsPressed_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesBreastsPressed_v2</Data>
+            <Data name="main1BreastsPressed_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1BreastsPressed_v2</Data>
+            <Data name="FurBreastsPressed_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurBreastsPressed_v2</Data>
+            <Data name="main3BreastsPressed_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3BreastsPressed_v2</Data>
+            <Data name="FurBaseBreastsPressed_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseBreastsPressed_v2</Data>
+            <Data name="Heavy_002BreastsPressed_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002BreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="main1Butt" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Butt</Data>
+            <Data name="main3Butt" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Butt</Data>
+            <Data name="Heavy_002_1Butt" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Butt</Data>
+            <Data name="NPC L UpperArm [LUar]001Butt" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Butt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="main1ButtSaggy_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtSaggy_v2</Data>
+            <Data name="Heavy_002_1ButtSaggy_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtSaggy_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtSaggy_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="speciesButtClassic" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesButtClassic</Data>
+            <Data name="main1ButtClassic" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtClassic</Data>
+            <Data name="main3ButtClassic" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ButtClassic</Data>
+            <Data name="Heavy_002_1ButtClassic" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtClassic</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtClassic" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="main1ButtCrack" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtCrack</Data>
+            <Data name="Heavy_002_1ButtCrack" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtCrack</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtCrack" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="speciesButtShape2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesButtShape2</Data>
+            <Data name="main1ButtShape2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtShape2</Data>
+            <Data name="main3ButtShape2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ButtShape2</Data>
+            <Data name="Heavy_002_1ButtShape2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtShape2</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtShape2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="main1ButtSmall" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtSmall</Data>
+            <Data name="main3ButtSmall" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ButtSmall</Data>
+            <Data name="Heavy_002_1ButtSmall" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtSmall</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtSmall" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="main1ButtDimples" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtDimples</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtDimples" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1ButtUnderFold" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtUnderFold</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtUnderFold" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="main1ButtPressed_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtPressed_v2</Data>
+            <Data name="main3ButtPressed_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ButtPressed_v2</Data>
+            <Data name="Heavy_002_1ButtPressed_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtPressed_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtPressed_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="main1ButtNarrow_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ButtNarrow_v2</Data>
+            <Data name="main3ButtNarrow_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ButtNarrow_v2</Data>
+            <Data name="Heavy_002_1ButtNarrow_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ButtNarrow_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ButtNarrow_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1CalfSize" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1CalfSmooth" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1CalfFBThicc_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="speciesChestDepth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesChestDepth</Data>
+            <Data name="main1ChestDepth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChestDepth</Data>
+            <Data name="FurChestDepth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurChestDepth</Data>
+            <Data name="main3ChestDepth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChestDepth</Data>
+            <Data name="FurBaseChestDepth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseChestDepth</Data>
+            <Data name="Heavy_002_1ChestDepth" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ChestDepth</Data>
+            <Data name="NPC L UpperArm [LUar]001ChestDepth" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ChestDepth</Data>
+            <Data name="Heavy_002ChestDepth" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="speciesChestWidth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesChestWidth</Data>
+            <Data name="main1ChestWidth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChestWidth</Data>
+            <Data name="FurChestWidth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurChestWidth</Data>
+            <Data name="main3ChestWidth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChestWidth</Data>
+            <Data name="FurBaseChestWidth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseChestWidth</Data>
+            <Data name="Heavy_002_1ChestWidth" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ChestWidth</Data>
+            <Data name="NPC L UpperArm [LUar]001ChestWidth" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ChestWidth</Data>
+            <Data name="Heavy_002ChestWidth" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="speciesChubbyArms" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesChubbyArms</Data>
+            <Data name="main1ChubbyArms" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChubbyArms</Data>
+            <Data name="FurChubbyArms" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurChubbyArms</Data>
+            <Data name="main3ChubbyArms" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChubbyArms</Data>
+            <Data name="FurBaseChubbyArms" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseChubbyArms</Data>
+            <Data name="Heavy_002ChubbyArms" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="speciesChubbyButt" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesChubbyButt</Data>
+            <Data name="main1ChubbyButt" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChubbyButt</Data>
+            <Data name="main3ChubbyButt" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChubbyButt</Data>
+            <Data name="Heavy_002_1ChubbyButt" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ChubbyButt</Data>
+            <Data name="NPC L UpperArm [LUar]001ChubbyButt" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="main1ChubbyLegs" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChubbyLegs</Data>
+            <Data name="main3ChubbyLegs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChubbyLegs</Data>
+            <Data name="Heavy_002_1ChubbyLegs" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ChubbyLegs</Data>
+            <Data name="NPC L UpperArm [LUar]001ChubbyLegs" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="speciesChubbyWaist" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesChubbyWaist</Data>
+            <Data name="main1ChubbyWaist" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ChubbyWaist</Data>
+            <Data name="FurChubbyWaist" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurChubbyWaist</Data>
+            <Data name="main3ChubbyWaist" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ChubbyWaist</Data>
+            <Data name="FurBaseChubbyWaist" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseChubbyWaist</Data>
+            <Data name="Heavy_002_1ChubbyWaist" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ChubbyWaist</Data>
+            <Data name="NPC L UpperArm [LUar]001ChubbyWaist" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ChubbyWaist</Data>
+            <Data name="Heavy_002ChubbyWaist" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="main1CrotchBack" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1CrotchBack</Data>
+            <Data name="main3CrotchBack" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3CrotchBack</Data>
+            <Data name="Heavy_002_1CrotchBack" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CrotchBack</Data>
+            <Data name="NPC L UpperArm [LUar]001CrotchBack" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001CrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="speciesClavicle_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesClavicle_v2</Data>
+            <Data name="main1Clavicle_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Clavicle_v2</Data>
+            <Data name="FurClavicle_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurClavicle_v2</Data>
+            <Data name="main3Clavicle_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Clavicle_v2</Data>
+            <Data name="FurBaseClavicle_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseClavicle_v2</Data>
+            <Data name="Heavy_002Clavicle_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002Clavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="speciesDoubleMelon" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesDoubleMelon</Data>
+            <Data name="main1DoubleMelon" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1DoubleMelon</Data>
+            <Data name="FurDoubleMelon" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurDoubleMelon</Data>
+            <Data name="main3DoubleMelon" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3DoubleMelon</Data>
+            <Data name="FurBaseDoubleMelon" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseDoubleMelon</Data>
+            <Data name="Heavy_002DoubleMelon" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002DoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="main1ForearmSize" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ForearmSize</Data>
+            <Data name="FurForearmSize" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurForearmSize</Data>
+            <Data name="Heavy_002ForearmSize" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="main1Groin" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Groin</Data>
+            <Data name="Heavy_002_1Groin" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Groin</Data>
+            <Data name="NPC L UpperArm [LUar]001Groin" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Groin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="main1HipBone" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1HipBone</Data>
+            <Data name="main3HipBone" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3HipBone</Data>
+            <Data name="Heavy_002_1HipBone" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1HipBone</Data>
+            <Data name="NPC L UpperArm [LUar]001HipBone" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001HipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="speciesHipForward" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesHipForward</Data>
+            <Data name="main1HipForward" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1HipForward</Data>
+            <Data name="main3HipForward" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3HipForward</Data>
+            <Data name="Heavy_002_1HipForward" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1HipForward</Data>
+            <Data name="NPC L UpperArm [LUar]001HipForward" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001HipForward</Data>
+            <Data name="Heavy_002HipForward" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002HipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="main1Hips" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Hips</Data>
+            <Data name="main3Hips" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Hips</Data>
+            <Data name="Heavy_002_1Hips" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Hips</Data>
+            <Data name="NPC L UpperArm [LUar]001Hips" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Hips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="main1HipUpperWidth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1HipUpperWidth</Data>
+            <Data name="main3HipUpperWidth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3HipUpperWidth</Data>
+            <Data name="Heavy_002_1HipUpperWidth" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1HipUpperWidth</Data>
+            <Data name="NPC L UpperArm [LUar]001HipUpperWidth" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001HipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="main1HipCarved" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1HipCarved</Data>
+            <Data name="main3HipCarved" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3HipCarved</Data>
+            <Data name="Heavy_002_1HipCarved" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1HipCarved</Data>
+            <Data name="NPC L UpperArm [LUar]001HipCarved" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001HipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="main1HipNarrow_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1HipNarrow_v2</Data>
+            <Data name="main3HipNarrow_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3HipNarrow_v2</Data>
+            <Data name="Heavy_002_1HipNarrow_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1HipNarrow_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001HipNarrow_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001HipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1KneeHeight" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1KneeHeight</Data>
+            <Data name="NPC L UpperArm [LUar]001KneeHeight" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001KneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1KneeShape" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1KneeShape</Data>
+            <Data name="NPC L UpperArm [LUar]001KneeShape" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001KneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1KneeTogether_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1KneeTogether_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001KneeTogether_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001KneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1LegShapeClassic" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LegShapeClassic</Data>
+            <Data name="NPC L UpperArm [LUar]001LegShapeClassic" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001LegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="main3LegsThin" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3LegsThin</Data>
+            <Data name="Heavy_002_1LegsThin" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LegsThin</Data>
+            <Data name="NPC L UpperArm [LUar]001LegsThin" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001LegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="main1MuscleAbs" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleAbs</Data>
+            <Data name="main3MuscleAbs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleAbs</Data>
+            <Data name="Heavy_002_1MuscleAbs" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleAbs</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleAbs" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="speciesMuscleArms" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesMuscleArms</Data>
+            <Data name="main1MuscleArms" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleArms</Data>
+            <Data name="FurMuscleArms" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurMuscleArms</Data>
+            <Data name="main3MuscleArms" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleArms</Data>
+            <Data name="FurBaseMuscleArms" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseMuscleArms</Data>
+            <Data name="Heavy_002MuscleArms" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002MuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="main1MuscleButt" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleButt</Data>
+            <Data name="main3MuscleButt" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleButt</Data>
+            <Data name="Heavy_002_1MuscleButt" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleButt</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleButt" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="main3MuscleLegs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleLegs</Data>
+            <Data name="Heavy_002_1MuscleLegs" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleLegs</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleLegs" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="speciesMusclePecs" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesMusclePecs</Data>
+            <Data name="main1MusclePecs" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MusclePecs</Data>
+            <Data name="FurMusclePecs" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurMusclePecs</Data>
+            <Data name="main3MusclePecs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MusclePecs</Data>
+            <Data name="FurBaseMusclePecs" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseMusclePecs</Data>
+            <Data name="Heavy_002MusclePecs" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002MusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="speciesMuscleBack_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesMuscleBack_v2</Data>
+            <Data name="main1MuscleBack_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleBack_v2</Data>
+            <Data name="FurMuscleBack_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurMuscleBack_v2</Data>
+            <Data name="main3MuscleBack_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleBack_v2</Data>
+            <Data name="FurBaseMuscleBack_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseMuscleBack_v2</Data>
+            <Data name="Heavy_002_1MuscleBack_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleBack_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleBack_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleBack_v2</Data>
+            <Data name="Heavy_002MuscleBack_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002MuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="main1MuscleMoreAbs_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleMoreAbs_v2</Data>
+            <Data name="main3MuscleMoreAbs_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleMoreAbs_v2</Data>
+            <Data name="Heavy_002_1MuscleMoreAbs_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleMoreAbs_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleMoreAbs_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="speciesMuscleMoreArms_v2" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesMuscleMoreArms_v2</Data>
+            <Data name="main1MuscleMoreArms_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleMoreArms_v2</Data>
+            <Data name="FurMuscleMoreArms_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurMuscleMoreArms_v2</Data>
+            <Data name="main3MuscleMoreArms_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleMoreArms_v2</Data>
+            <Data name="FurBaseMuscleMoreArms_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseMuscleMoreArms_v2</Data>
+            <Data name="Heavy_002MuscleMoreArms_v2" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002MuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="main1MuscleMoreLegs_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1MuscleMoreLegs_v2</Data>
+            <Data name="main3MuscleMoreLegs_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3MuscleMoreLegs_v2</Data>
+            <Data name="Heavy_002_1MuscleMoreLegs_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1MuscleMoreLegs_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001MuscleMoreLegs_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001MuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="main1NavelEven" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NavelEven</Data>
+            <Data name="NPC L UpperArm [LUar]001NavelEven" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001NavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="speciesNeckSeam" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesNeckSeam</Data>
+            <Data name="main1NeckSeam" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NeckSeam</Data>
+            <Data name="FurNeckSeam" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNeckSeam</Data>
+            <Data name="main3NeckSeam" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NeckSeam</Data>
+            <Data name="FurBaseNeckSeam" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNeckSeam</Data>
+            <Data name="Heavy_002NeckSeam" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002NeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="main1NipBGone" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NipBGone</Data>
+            <Data name="FurNipBGone" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="speciesNippleDistance" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesNippleDistance</Data>
+            <Data name="main1NippleDistance" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleDistance</Data>
+            <Data name="FurNippleDistance" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleDistance</Data>
+            <Data name="main3NippleDistance" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleDistance</Data>
+            <Data name="FurBaseNippleDistance" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="speciesNippleDown" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesNippleDown</Data>
+            <Data name="main1NippleDown" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleDown</Data>
+            <Data name="FurNippleDown" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleDown</Data>
+            <Data name="main3NippleDown" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleDown</Data>
+            <Data name="FurBaseNippleDown" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleDown</Data>
+            <Data name="Heavy_002NippleDown" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002NippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="main1NippleLength" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleLength</Data>
+            <Data name="FurNippleLength" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleLength</Data>
+            <Data name="main3NippleLength" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleLength</Data>
+            <Data name="FurBaseNippleLength" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="main1NippleManga" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleManga</Data>
+            <Data name="FurNippleManga" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="main1NipplePerkiness" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NipplePerkiness</Data>
+            <Data name="FurNipplePerkiness" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNipplePerkiness</Data>
+            <Data name="main3NipplePerkiness" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NipplePerkiness</Data>
+            <Data name="FurBaseNipplePerkiness" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="main1NipplePerkManga" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NipplePerkManga</Data>
+            <Data name="FurNipplePerkManga" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="main1NippleSize" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleSize</Data>
+            <Data name="FurNippleSize" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleSize</Data>
+            <Data name="main3NippleSize" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleSize</Data>
+            <Data name="FurBaseNippleSize" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="main1NippleTip" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleTip</Data>
+            <Data name="FurNippleTip" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="main1NippleTipManga" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleTipManga</Data>
+            <Data name="FurNippleTipManga" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="speciesNippleUp" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesNippleUp</Data>
+            <Data name="main1NippleUp" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleUp</Data>
+            <Data name="FurNippleUp" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleUp</Data>
+            <Data name="main3NippleUp" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleUp</Data>
+            <Data name="FurBaseNippleUp" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleUp</Data>
+            <Data name="Heavy_002NippleUp" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002NippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="main1NippleDip" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleCrease_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="main1NipplePuffy_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NipplePuffy_v2</Data>
+            <Data name="FurNipplePuffy_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleShy_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleShy_v2</Data>
+            <Data name="FurNippleShy_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleThicc_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleThicc_v2</Data>
+            <Data name="FurNippleThicc_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleInvert_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleInvert_v2</Data>
+            <Data name="FurNippleInvert_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleInvert_v2</Data>
+            <Data name="main3NippleInvert_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3NippleInvert_v2</Data>
+            <Data name="FurBaseNippleInvert_v2" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleSquash1_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleSquash1_v2</Data>
+            <Data name="FurNippleSquash1_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleSquash2_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleSquash2_v2</Data>
+            <Data name="FurNippleSquash2_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleBump_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleBump_v2</Data>
+            <Data name="FurNippleBump_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleCrumpled_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="main1NippleTube_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1NippleTube_v2</Data>
+            <Data name="FurNippleTube_v2" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="speciesPregnancyBelly" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesPregnancyBelly</Data>
+            <Data name="main1PregnancyBelly" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1PregnancyBelly</Data>
+            <Data name="FurPregnancyBelly" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurPregnancyBelly</Data>
+            <Data name="main3PregnancyBelly" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3PregnancyBelly</Data>
+            <Data name="FurBasePregnancyBelly" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBasePregnancyBelly</Data>
+            <Data name="Heavy_002_1PregnancyBelly" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1PregnancyBelly</Data>
+            <Data name="NPC L UpperArm [LUar]001PregnancyBelly" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001PregnancyBelly</Data>
+            <Data name="Heavy_002PregnancyBelly" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002PregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="speciesPushUp" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesPushUp</Data>
+            <Data name="main1PushUp" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1PushUp</Data>
+            <Data name="FurPushUp" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurPushUp</Data>
+            <Data name="main3PushUp" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3PushUp</Data>
+            <Data name="FurBasePushUp" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBasePushUp</Data>
+            <Data name="Heavy_002PushUp" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002PushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="main1RibsMore_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1RibsMore_v2</Data>
+            <Data name="main3RibsMore_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3RibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="main1RibsProminance" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1RibsProminance</Data>
+            <Data name="main3RibsProminance" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3RibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="main1RoundAss" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1RoundAss</Data>
+            <Data name="main3RoundAss" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3RoundAss</Data>
+            <Data name="Heavy_002_1RoundAss" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1RoundAss</Data>
+            <Data name="NPC L UpperArm [LUar]001RoundAss" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001RoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="speciesShoulderSmooth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesShoulderSmooth</Data>
+            <Data name="main1ShoulderSmooth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ShoulderSmooth</Data>
+            <Data name="FurShoulderSmooth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurShoulderSmooth</Data>
+            <Data name="main3ShoulderSmooth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ShoulderSmooth</Data>
+            <Data name="FurBaseShoulderSmooth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseShoulderSmooth</Data>
+            <Data name="Heavy_002ShoulderSmooth" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="speciesShoulderTweak" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesShoulderTweak</Data>
+            <Data name="main1ShoulderTweak" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ShoulderTweak</Data>
+            <Data name="FurShoulderTweak" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurShoulderTweak</Data>
+            <Data name="main3ShoulderTweak" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ShoulderTweak</Data>
+            <Data name="FurBaseShoulderTweak" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseShoulderTweak</Data>
+            <Data name="Heavy_002ShoulderTweak" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="speciesShoulderWidth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesShoulderWidth</Data>
+            <Data name="main1ShoulderWidth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1ShoulderWidth</Data>
+            <Data name="FurShoulderWidth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurShoulderWidth</Data>
+            <Data name="main3ShoulderWidth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ShoulderWidth</Data>
+            <Data name="FurBaseShoulderWidth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseShoulderWidth</Data>
+            <Data name="Heavy_002ShoulderWidth" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002ShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="main1SlimThighs" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1SlimThighs</Data>
+            <Data name="main3SlimThighs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3SlimThighs</Data>
+            <Data name="Heavy_002_1SlimThighs" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1SlimThighs</Data>
+            <Data name="NPC L UpperArm [LUar]001SlimThighs" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001SlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="speciesSternumDepth" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesSternumDepth</Data>
+            <Data name="main1SternumDepth" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1SternumDepth</Data>
+            <Data name="FurSternumDepth" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurSternumDepth</Data>
+            <Data name="main3SternumDepth" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3SternumDepth</Data>
+            <Data name="FurBaseSternumDepth" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="speciesSternumHeight" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesSternumHeight</Data>
+            <Data name="main1SternumHeight" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1SternumHeight</Data>
+            <Data name="FurSternumHeight" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurSternumHeight</Data>
+            <Data name="main3SternumHeight" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3SternumHeight</Data>
+            <Data name="FurBaseSternumHeight" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseSternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="main1Thighs" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Thighs</Data>
+            <Data name="main3Thighs" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Thighs</Data>
+            <Data name="Heavy_002_1Thighs" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Thighs</Data>
+            <Data name="NPC L UpperArm [LUar]001Thighs" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Thighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="main3ThighOutsideThicc_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3ThighOutsideThicc_v2</Data>
+            <Data name="Heavy_002_1ThighOutsideThicc_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ThighOutsideThicc_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ThighOutsideThicc_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1ThighInsideThicc_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ThighInsideThicc_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ThighInsideThicc_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1ThighFBThicc_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1ThighFBThicc_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001ThighFBThicc_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001ThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="main1LegSpread_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1LegSpread_v2</Data>
+            <Data name="main3LegSpread_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3LegSpread_v2</Data>
+            <Data name="Heavy_002_1LegSpread_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LegSpread_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001LegSpread_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001LegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="main1TummyTuck" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1TummyTuck</Data>
+            <Data name="main3TummyTuck" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3TummyTuck</Data>
+            <Data name="Heavy_002_1TummyTuck" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1TummyTuck</Data>
+            <Data name="NPC L UpperArm [LUar]001TummyTuck" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001TummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="main1UNPHip_v2" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1UNPHip_v2</Data>
+            <Data name="main3UNPHip_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3UNPHip_v2</Data>
+            <Data name="Heavy_002_1UNPHip_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1UNPHip_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001UNPHip_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001UNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="speciesWaist" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesWaist</Data>
+            <Data name="main1Waist" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1Waist</Data>
+            <Data name="main3Waist" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3Waist</Data>
+            <Data name="Heavy_002_1Waist" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Waist</Data>
+            <Data name="NPC L UpperArm [LUar]001Waist" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001Waist</Data>
+            <Data name="Heavy_002Waist" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002Waist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="speciesWaistHeight" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesWaistHeight</Data>
+            <Data name="main1WaistHeight" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1WaistHeight</Data>
+            <Data name="main3WaistHeight" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3WaistHeight</Data>
+            <Data name="Heavy_002_1WaistHeight" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1WaistHeight</Data>
+            <Data name="NPC L UpperArm [LUar]001WaistHeight" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001WaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="main1WideWaistLine" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1WideWaistLine</Data>
+            <Data name="main3WideWaistLine" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3WideWaistLine</Data>
+            <Data name="Heavy_002_1WideWaistLine" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1WideWaistLine</Data>
+            <Data name="NPC L UpperArm [LUar]001WideWaistLine" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001WideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="Heavy_002WristSize" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002WristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="main37BLeg_v2" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main37BLeg_v2</Data>
+            <Data name="Heavy_002_17BLeg_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_17BLeg_v2</Data>
+            <Data name="NPC L UpperArm [LUar]0017BLeg_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]0017BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="main17B Lower" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main17B Lower</Data>
+            <Data name="main37B Lower" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main37B Lower</Data>
+            <Data name="Heavy_002_17B Lower" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_17B Lower</Data>
+            <Data name="NPC L UpperArm [LUar]0017B Lower" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]0017B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="species7B Upper" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\species7B Upper</Data>
+            <Data name="main17B Upper" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main17B Upper</Data>
+            <Data name="Fur7B Upper" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\Fur7B Upper</Data>
+            <Data name="main37B Upper" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main37B Upper</Data>
+            <Data name="FurBase7B Upper" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBase7B Upper</Data>
+            <Data name="Heavy_0027B Upper" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_0027B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="speciesVanillaSSEHi" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesVanillaSSEHi</Data>
+            <Data name="main1VanillaSSEHi" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1VanillaSSEHi</Data>
+            <Data name="FurVanillaSSEHi" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurVanillaSSEHi</Data>
+            <Data name="main3VanillaSSEHi" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3VanillaSSEHi</Data>
+            <Data name="FurBaseVanillaSSEHi" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseVanillaSSEHi</Data>
+            <Data name="Heavy_002_1VanillaSSEHi" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1VanillaSSEHi</Data>
+            <Data name="NPC L UpperArm [LUar]001VanillaSSEHi" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001VanillaSSEHi</Data>
+            <Data name="Heavy_002VanillaSSEHi" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002VanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="speciesVanillaSSELo" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesVanillaSSELo</Data>
+            <Data name="main1VanillaSSELo" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1VanillaSSELo</Data>
+            <Data name="FurVanillaSSELo" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurVanillaSSELo</Data>
+            <Data name="main3VanillaSSELo" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3VanillaSSELo</Data>
+            <Data name="FurBaseVanillaSSELo" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseVanillaSSELo</Data>
+            <Data name="Heavy_002_1VanillaSSELo" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1VanillaSSELo</Data>
+            <Data name="NPC L UpperArm [LUar]001VanillaSSELo" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001VanillaSSELo</Data>
+            <Data name="Heavy_002VanillaSSELo" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002VanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="speciesOldBaseShape" target="species" local="true">Sentinel Companion Armor 3BA 2.osd\speciesOldBaseShape</Data>
+            <Data name="main1OldBaseShape" target="main1" local="true">Sentinel Companion Armor 3BA 2.osd\main1OldBaseShape</Data>
+            <Data name="FurOldBaseShape" target="Fur" local="true">Sentinel Companion Armor 3BA 2.osd\FurOldBaseShape</Data>
+            <Data name="main3OldBaseShape" target="main3" local="true">Sentinel Companion Armor 3BA 2.osd\main3OldBaseShape</Data>
+            <Data name="FurBaseOldBaseShape" target="FurBase" local="true">Sentinel Companion Armor 3BA 2.osd\FurBaseOldBaseShape</Data>
+            <Data name="Heavy_002_1OldBaseShape" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1OldBaseShape</Data>
+            <Data name="NPC L UpperArm [LUar]001OldBaseShape" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001OldBaseShape</Data>
+            <Data name="Heavy_002OldBaseShape" target="Heavy_002" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002OldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1Innieoutie" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Innieoutie</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1Labiapuffyness" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Labiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1LabiaMorePuffyness_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1Labiaspread" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Labiaspread</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1LabiaNeat_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LabiaNeat_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001LabiaNeat_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001LabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1LabiaBulgogi_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1LabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1Cutepuffyness" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1Cutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1CBPC" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1CrotchGap" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1CrotchGap</Data>
+            <Data name="NPC L UpperArm [LUar]001CrotchGap" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001CrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1AnalLoose_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1AnalLoose_v2</Data>
+            <Data name="NPC L UpperArm [LUar]001AnalLoose_v2" target="NPC L UpperArm [LUar]001" local="true">Sentinel Companion Armor 3BA 2.osd\NPC L UpperArm [LUar]001AnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="Heavy_002_1AnalPosition_v2" target="Heavy_002_1" local="true">Sentinel Companion Armor 3BA 2.osd\Heavy_002_1AnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

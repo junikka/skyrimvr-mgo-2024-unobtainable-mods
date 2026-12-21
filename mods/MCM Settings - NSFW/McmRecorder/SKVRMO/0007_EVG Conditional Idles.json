@@ -1,0 +1,56 @@
+[
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Cold",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Injured",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Shield Cover",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Modesty Male",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Modesty Female",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Fatigued Stage 1",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Fatigued Stage 2",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Headache",
+    "page": "Player",
+    "toggle": "off"
+  },
+  {
+    "Mod": "EVG Conditional Idles",
+    "option": "Stretch",
+    "page": "Player",
+    "toggle": "off"
+  }
+]

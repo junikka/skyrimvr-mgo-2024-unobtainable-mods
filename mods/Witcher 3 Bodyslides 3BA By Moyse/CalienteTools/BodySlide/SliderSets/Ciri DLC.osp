@@ -1,0 +1,845 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Ciri DLC">
+        <DataFolder>Ciri DLC</DataFolder>
+        <SourceFile>Ciri DLC.nif</SourceFile>
+        <OutputPath>meshes\zzjay\Ciri DLC</OutputPath>
+        <OutputFile GenWeights="true">armor</OutputFile>
+        <Shape target="3BA" DataFolder="Ciri DLC">3BA</Shape>
+        <Shape target="Chainmail">Chainmail</Shape>
+        <Shape target="Pants">Pants</Shape>
+        <Shape target="Shirt">Shirt</Shape>
+        <Shape target="ShoulderPad">ShoulderPad</Shape>
+        <Shape target="Skirt">Skirt</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">Ciri DLC.osd\3BAArmpitShape_v2</Data>
+            <Data name="ChainmailArmpitShape_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailArmpitShape_v2</Data>
+            <Data name="ShirtArmpitShape_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtArmpitShape_v2</Data>
+            <Data name="ShoulderPadArmpitShape_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="3BAAnkleSize" target="3BA" local="true">Ciri DLC.osd\3BAAnkleSize</Data>
+            <Data name="PantsAnkleSize" target="Pants" local="true">Ciri DLC.osd\PantsAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="3BAAppleCheeks" target="3BA" local="true">Ciri DLC.osd\3BAAppleCheeks</Data>
+            <Data name="PantsAppleCheeks" target="Pants" local="true">Ciri DLC.osd\PantsAppleCheeks</Data>
+            <Data name="ChainmailAppleCheeks" target="Chainmail" local="true">Ciri DLC.osd\ChainmailAppleCheeks</Data>
+            <Data name="ShirtAppleCheeks" target="Shirt" local="true">Ciri DLC.osd\ShirtAppleCheeks</Data>
+            <Data name="SkirtAppleCheeks" target="Skirt" local="true">Ciri DLC.osd\SkirtAppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaSize" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAreolaSize" target="3BA" local="true">Ciri DLC.osd\3BAAreolaSize</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">Ciri DLC.osd\3BAAreolaPull_v2</Data>
+            <Data name="ChainmailAreolaPull_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailAreolaPull_v2</Data>
+            <Data name="ShirtAreolaPull_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">Ciri DLC.osd\3BAArms</Data>
+            <Data name="ChainmailArms" target="Chainmail" local="true">Ciri DLC.osd\ChainmailArms</Data>
+            <Data name="ShirtArms" target="Shirt" local="true">Ciri DLC.osd\ShirtArms</Data>
+            <Data name="ShoulderPadArms" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">Ciri DLC.osd\3BABack</Data>
+            <Data name="PantsBack" target="Pants" local="true">Ciri DLC.osd\PantsBack</Data>
+            <Data name="ChainmailBack" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBack</Data>
+            <Data name="ShirtBack" target="Shirt" local="true">Ciri DLC.osd\ShirtBack</Data>
+            <Data name="SkirtBack" target="Skirt" local="true">Ciri DLC.osd\SkirtBack</Data>
+            <Data name="ShoulderPadBack" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBack</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="3BABackArch" target="3BA" local="true">Ciri DLC.osd\3BABackArch</Data>
+            <Data name="PantsBackArch" target="Pants" local="true">Ciri DLC.osd\PantsBackArch</Data>
+            <Data name="ChainmailBackArch" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBackArch</Data>
+            <Data name="ShirtBackArch" target="Shirt" local="true">Ciri DLC.osd\ShirtBackArch</Data>
+            <Data name="SkirtBackArch" target="Skirt" local="true">Ciri DLC.osd\SkirtBackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="3BABackValley_v2" target="3BA" local="true">Ciri DLC.osd\3BABackValley_v2</Data>
+            <Data name="PantsBackValley_v2" target="Pants" local="true">Ciri DLC.osd\PantsBackValley_v2</Data>
+            <Data name="ChainmailBackValley_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBackValley_v2</Data>
+            <Data name="ShirtBackValley_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBackValley_v2</Data>
+            <Data name="SkirtBackValley_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtBackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailBackWing_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBackWing_v2</Data>
+            <Data name="ShirtBackWing_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBackWing_v2</Data>
+            <Data name="ShoulderPadBackWing_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="3BABelly" target="3BA" local="true">Ciri DLC.osd\3BABelly</Data>
+            <Data name="PantsBelly" target="Pants" local="true">Ciri DLC.osd\PantsBelly</Data>
+            <Data name="ChainmailBelly" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBelly</Data>
+            <Data name="ShirtBelly" target="Shirt" local="true">Ciri DLC.osd\ShirtBelly</Data>
+            <Data name="SkirtBelly" target="Skirt" local="true">Ciri DLC.osd\SkirtBelly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontUpFat_v2" target="3BA" local="true">Ciri DLC.osd\3BABellyFrontUpFat_v2</Data>
+            <Data name="PantsBellyFrontUpFat_v2" target="Pants" local="true">Ciri DLC.osd\PantsBellyFrontUpFat_v2</Data>
+            <Data name="ShirtBellyFrontUpFat_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontDownFat_v2" target="3BA" local="true">Ciri DLC.osd\3BABellyFrontDownFat_v2</Data>
+            <Data name="PantsBellyFrontDownFat_v2" target="Pants" local="true">Ciri DLC.osd\PantsBellyFrontDownFat_v2</Data>
+            <Data name="SkirtBellyFrontDownFat_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtBellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideUpFat_v2" target="3BA" local="true">Ciri DLC.osd\3BABellySideUpFat_v2</Data>
+            <Data name="ShirtBellySideUpFat_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideDownFat_v2" target="3BA" local="true">Ciri DLC.osd\3BABellySideDownFat_v2</Data>
+            <Data name="PantsBellySideDownFat_v2" target="Pants" local="true">Ciri DLC.osd\PantsBellySideDownFat_v2</Data>
+            <Data name="ShirtBellySideDownFat_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBellySideDownFat_v2</Data>
+            <Data name="SkirtBellySideDownFat_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtBellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyUnder_v2" target="3BA" local="true">Ciri DLC.osd\3BABellyUnder_v2</Data>
+            <Data name="PantsBellyUnder_v2" target="Pants" local="true">Ciri DLC.osd\PantsBellyUnder_v2</Data>
+            <Data name="SkirtBellyUnder_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="3BABigBelly" target="3BA" local="true">Ciri DLC.osd\3BABigBelly</Data>
+            <Data name="PantsBigBelly" target="Pants" local="true">Ciri DLC.osd\PantsBigBelly</Data>
+            <Data name="ChainmailBigBelly" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBigBelly</Data>
+            <Data name="ShirtBigBelly" target="Shirt" local="true">Ciri DLC.osd\ShirtBigBelly</Data>
+            <Data name="SkirtBigBelly" target="Skirt" local="true">Ciri DLC.osd\SkirtBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="3BABigButt" target="3BA" local="true">Ciri DLC.osd\3BABigButt</Data>
+            <Data name="PantsBigButt" target="Pants" local="true">Ciri DLC.osd\PantsBigButt</Data>
+            <Data name="ChainmailBigButt" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBigButt</Data>
+            <Data name="ShirtBigButt" target="Shirt" local="true">Ciri DLC.osd\ShirtBigButt</Data>
+            <Data name="SkirtBigButt" target="Skirt" local="true">Ciri DLC.osd\SkirtBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">Ciri DLC.osd\3BABigTorso</Data>
+            <Data name="PantsBigTorso" target="Pants" local="true">Ciri DLC.osd\PantsBigTorso</Data>
+            <Data name="ChainmailBigTorso" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBigTorso</Data>
+            <Data name="ShirtBigTorso" target="Shirt" local="true">Ciri DLC.osd\ShirtBigTorso</Data>
+            <Data name="SkirtBigTorso" target="Skirt" local="true">Ciri DLC.osd\SkirtBigTorso</Data>
+            <Data name="ShoulderPadBigTorso" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">Ciri DLC.osd\3BABreastCenter</Data>
+            <Data name="ChainmailBreastCenter" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastCenter</Data>
+            <Data name="ShirtBreastCenter" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastCenter</Data>
+            <Data name="ShoulderPadBreastCenter" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="3BABreastCenterBig" target="3BA" local="true">Ciri DLC.osd\3BABreastCenterBig</Data>
+            <Data name="ChainmailBreastCenterBig" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastCenterBig</Data>
+            <Data name="ShirtBreastCenterBig" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">Ciri DLC.osd\3BABreastCleavage</Data>
+            <Data name="ChainmailBreastCleavage" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastCleavage</Data>
+            <Data name="ShirtBreastCleavage" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastCleavage</Data>
+            <Data name="ShoulderPadBreastCleavage" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">Ciri DLC.osd\3BABreastsConverage_v2</Data>
+            <Data name="ChainmailBreastsConverage_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsConverage_v2</Data>
+            <Data name="ShirtBreastsConverage_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsConverage_v2</Data>
+            <Data name="ShoulderPadBreastsConverage_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">Ciri DLC.osd\3BABreastFlatness2</Data>
+            <Data name="ChainmailBreastFlatness2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastFlatness2</Data>
+            <Data name="ShirtBreastFlatness2" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastFlatness2</Data>
+            <Data name="ShoulderPadBreastFlatness2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">Ciri DLC.osd\3BABreastFlatness</Data>
+            <Data name="ChainmailBreastFlatness" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastFlatness</Data>
+            <Data name="ShirtBreastFlatness" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastFlatness</Data>
+            <Data name="ShoulderPadBreastFlatness" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">Ciri DLC.osd\3BABreastGravity2</Data>
+            <Data name="ChainmailBreastGravity2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastGravity2</Data>
+            <Data name="ShirtBreastGravity2" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastGravity2</Data>
+            <Data name="ShoulderPadBreastGravity2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">Ciri DLC.osd\3BABreastHeight</Data>
+            <Data name="ChainmailBreastHeight" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastHeight</Data>
+            <Data name="ShirtBreastHeight" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastHeight</Data>
+            <Data name="ShoulderPadBreastHeight" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">Ciri DLC.osd\3BABreastPerkiness</Data>
+            <Data name="ChainmailBreastPerkiness" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastPerkiness</Data>
+            <Data name="ShirtBreastPerkiness" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastPerkiness</Data>
+            <Data name="ShoulderPadBreastPerkiness" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">Ciri DLC.osd\3BABreasts</Data>
+            <Data name="ChainmailBreasts" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreasts</Data>
+            <Data name="ShirtBreasts" target="Shirt" local="true">Ciri DLC.osd\ShirtBreasts</Data>
+            <Data name="ShoulderPadBreasts" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">Ciri DLC.osd\3BABreastsFantasy</Data>
+            <Data name="ChainmailBreastsFantasy" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsFantasy</Data>
+            <Data name="ShirtBreastsFantasy" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsFantasy</Data>
+            <Data name="ShoulderPadBreastsFantasy" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">Ciri DLC.osd\3BABreastsGone</Data>
+            <Data name="ChainmailBreastsGone" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsGone</Data>
+            <Data name="ShirtBreastsGone" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsGone</Data>
+            <Data name="ShoulderPadBreastsGone" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">Ciri DLC.osd\3BABreastsNewSH</Data>
+            <Data name="ChainmailBreastsNewSH" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsNewSH</Data>
+            <Data name="ShirtBreastsNewSH" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsNewSH</Data>
+            <Data name="ShoulderPadBreastsNewSH" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">Ciri DLC.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="ChainmailBreastsNewSHSymmetry" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsNewSHSymmetry</Data>
+            <Data name="ShirtBreastsNewSHSymmetry" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">Ciri DLC.osd\3BABreastsSmall</Data>
+            <Data name="PantsBreastsSmall" target="Pants" local="true">Ciri DLC.osd\PantsBreastsSmall</Data>
+            <Data name="ChainmailBreastsSmall" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsSmall</Data>
+            <Data name="ShirtBreastsSmall" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsSmall</Data>
+            <Data name="SkirtBreastsSmall" target="Skirt" local="true">Ciri DLC.osd\SkirtBreastsSmall</Data>
+            <Data name="ShoulderPadBreastsSmall" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">Ciri DLC.osd\3BABreastsSmall2</Data>
+            <Data name="PantsBreastsSmall2" target="Pants" local="true">Ciri DLC.osd\PantsBreastsSmall2</Data>
+            <Data name="ChainmailBreastsSmall2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsSmall2</Data>
+            <Data name="ShirtBreastsSmall2" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsSmall2</Data>
+            <Data name="SkirtBreastsSmall2" target="Skirt" local="true">Ciri DLC.osd\SkirtBreastsSmall2</Data>
+            <Data name="ShoulderPadBreastsSmall2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">Ciri DLC.osd\3BABreastsTogether</Data>
+            <Data name="ChainmailBreastsTogether" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsTogether</Data>
+            <Data name="ShirtBreastsTogether" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsTogether</Data>
+            <Data name="ShoulderPadBreastsTogether" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">Ciri DLC.osd\3BABreastTopSlope</Data>
+            <Data name="ChainmailBreastTopSlope" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastTopSlope</Data>
+            <Data name="ShirtBreastTopSlope" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastTopSlope</Data>
+            <Data name="ShoulderPadBreastTopSlope" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">Ciri DLC.osd\3BABreastWidth</Data>
+            <Data name="ChainmailBreastWidth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastWidth</Data>
+            <Data name="ShirtBreastWidth" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastWidth</Data>
+            <Data name="ShoulderPadBreastWidth" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">Ciri DLC.osd\3BABreastSideShape</Data>
+            <Data name="ChainmailBreastSideShape" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastSideShape</Data>
+            <Data name="ShirtBreastSideShape" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastSideShape</Data>
+            <Data name="ShoulderPadBreastSideShape" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="3BABreastUnderDepth" target="3BA" local="true">Ciri DLC.osd\3BABreastUnderDepth</Data>
+            <Data name="ChainmailBreastUnderDepth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastUnderDepth</Data>
+            <Data name="ShirtBreastUnderDepth" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">Ciri DLC.osd\3BABreastsPressed_v2</Data>
+            <Data name="ChainmailBreastsPressed_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailBreastsPressed_v2</Data>
+            <Data name="ShirtBreastsPressed_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtBreastsPressed_v2</Data>
+            <Data name="ShoulderPadBreastsPressed_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="3BAButt" target="3BA" local="true">Ciri DLC.osd\3BAButt</Data>
+            <Data name="PantsButt" target="Pants" local="true">Ciri DLC.osd\PantsButt</Data>
+            <Data name="ShirtButt" target="Shirt" local="true">Ciri DLC.osd\ShirtButt</Data>
+            <Data name="SkirtButt" target="Skirt" local="true">Ciri DLC.osd\SkirtButt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="PantsButtSaggy_v2" target="Pants" local="true">Ciri DLC.osd\PantsButtSaggy_v2</Data>
+            <Data name="SkirtButtSaggy_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="3BAButtClassic" target="3BA" local="true">Ciri DLC.osd\3BAButtClassic</Data>
+            <Data name="PantsButtClassic" target="Pants" local="true">Ciri DLC.osd\PantsButtClassic</Data>
+            <Data name="ChainmailButtClassic" target="Chainmail" local="true">Ciri DLC.osd\ChainmailButtClassic</Data>
+            <Data name="ShirtButtClassic" target="Shirt" local="true">Ciri DLC.osd\ShirtButtClassic</Data>
+            <Data name="SkirtButtClassic" target="Skirt" local="true">Ciri DLC.osd\SkirtButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="3BAButtCrack" target="3BA" local="true">Ciri DLC.osd\3BAButtCrack</Data>
+            <Data name="PantsButtCrack" target="Pants" local="true">Ciri DLC.osd\PantsButtCrack</Data>
+            <Data name="SkirtButtCrack" target="Skirt" local="true">Ciri DLC.osd\SkirtButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="3BAButtShape2" target="3BA" local="true">Ciri DLC.osd\3BAButtShape2</Data>
+            <Data name="PantsButtShape2" target="Pants" local="true">Ciri DLC.osd\PantsButtShape2</Data>
+            <Data name="ChainmailButtShape2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailButtShape2</Data>
+            <Data name="ShirtButtShape2" target="Shirt" local="true">Ciri DLC.osd\ShirtButtShape2</Data>
+            <Data name="SkirtButtShape2" target="Skirt" local="true">Ciri DLC.osd\SkirtButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="3BAButtSmall" target="3BA" local="true">Ciri DLC.osd\3BAButtSmall</Data>
+            <Data name="PantsButtSmall" target="Pants" local="true">Ciri DLC.osd\PantsButtSmall</Data>
+            <Data name="ChainmailButtSmall" target="Chainmail" local="true">Ciri DLC.osd\ChainmailButtSmall</Data>
+            <Data name="ShirtButtSmall" target="Shirt" local="true">Ciri DLC.osd\ShirtButtSmall</Data>
+            <Data name="SkirtButtSmall" target="Skirt" local="true">Ciri DLC.osd\SkirtButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="3BAButtDimples" target="3BA" local="true">Ciri DLC.osd\3BAButtDimples</Data>
+            <Data name="PantsButtDimples" target="Pants" local="true">Ciri DLC.osd\PantsButtDimples</Data>
+            <Data name="SkirtButtDimples" target="Skirt" local="true">Ciri DLC.osd\SkirtButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="PantsButtUnderFold" target="Pants" local="true">Ciri DLC.osd\PantsButtUnderFold</Data>
+            <Data name="SkirtButtUnderFold" target="Skirt" local="true">Ciri DLC.osd\SkirtButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BAButtPressed_v2" target="3BA" local="true">Ciri DLC.osd\3BAButtPressed_v2</Data>
+            <Data name="PantsButtPressed_v2" target="Pants" local="true">Ciri DLC.osd\PantsButtPressed_v2</Data>
+            <Data name="ShirtButtPressed_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtButtPressed_v2</Data>
+            <Data name="SkirtButtPressed_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="3BAButtNarrow_v2" target="3BA" local="true">Ciri DLC.osd\3BAButtNarrow_v2</Data>
+            <Data name="PantsButtNarrow_v2" target="Pants" local="true">Ciri DLC.osd\PantsButtNarrow_v2</Data>
+            <Data name="SkirtButtNarrow_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="3BACalfSize" target="3BA" local="true">Ciri DLC.osd\3BACalfSize</Data>
+            <Data name="PantsCalfSize" target="Pants" local="true">Ciri DLC.osd\PantsCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="3BACalfSmooth" target="3BA" local="true">Ciri DLC.osd\3BACalfSmooth</Data>
+            <Data name="PantsCalfSmooth" target="Pants" local="true">Ciri DLC.osd\PantsCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BACalfFBThicc_v2" target="3BA" local="true">Ciri DLC.osd\3BACalfFBThicc_v2</Data>
+            <Data name="PantsCalfFBThicc_v2" target="Pants" local="true">Ciri DLC.osd\PantsCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">Ciri DLC.osd\3BAChestDepth</Data>
+            <Data name="PantsChestDepth" target="Pants" local="true">Ciri DLC.osd\PantsChestDepth</Data>
+            <Data name="ChainmailChestDepth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailChestDepth</Data>
+            <Data name="ShirtChestDepth" target="Shirt" local="true">Ciri DLC.osd\ShirtChestDepth</Data>
+            <Data name="SkirtChestDepth" target="Skirt" local="true">Ciri DLC.osd\SkirtChestDepth</Data>
+            <Data name="ShoulderPadChestDepth" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">Ciri DLC.osd\3BAChestWidth</Data>
+            <Data name="PantsChestWidth" target="Pants" local="true">Ciri DLC.osd\PantsChestWidth</Data>
+            <Data name="ChainmailChestWidth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailChestWidth</Data>
+            <Data name="ShirtChestWidth" target="Shirt" local="true">Ciri DLC.osd\ShirtChestWidth</Data>
+            <Data name="SkirtChestWidth" target="Skirt" local="true">Ciri DLC.osd\SkirtChestWidth</Data>
+            <Data name="ShoulderPadChestWidth" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">Ciri DLC.osd\3BAChubbyArms</Data>
+            <Data name="ChainmailChubbyArms" target="Chainmail" local="true">Ciri DLC.osd\ChainmailChubbyArms</Data>
+            <Data name="ShirtChubbyArms" target="Shirt" local="true">Ciri DLC.osd\ShirtChubbyArms</Data>
+            <Data name="ShoulderPadChubbyArms" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="3BAChubbyButt" target="3BA" local="true">Ciri DLC.osd\3BAChubbyButt</Data>
+            <Data name="PantsChubbyButt" target="Pants" local="true">Ciri DLC.osd\PantsChubbyButt</Data>
+            <Data name="ChainmailChubbyButt" target="Chainmail" local="true">Ciri DLC.osd\ChainmailChubbyButt</Data>
+            <Data name="ShirtChubbyButt" target="Shirt" local="true">Ciri DLC.osd\ShirtChubbyButt</Data>
+            <Data name="SkirtChubbyButt" target="Skirt" local="true">Ciri DLC.osd\SkirtChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="3BAChubbyLegs" target="3BA" local="true">Ciri DLC.osd\3BAChubbyLegs</Data>
+            <Data name="PantsChubbyLegs" target="Pants" local="true">Ciri DLC.osd\PantsChubbyLegs</Data>
+            <Data name="SkirtChubbyLegs" target="Skirt" local="true">Ciri DLC.osd\SkirtChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">Ciri DLC.osd\3BAChubbyWaist</Data>
+            <Data name="PantsChubbyWaist" target="Pants" local="true">Ciri DLC.osd\PantsChubbyWaist</Data>
+            <Data name="ChainmailChubbyWaist" target="Chainmail" local="true">Ciri DLC.osd\ChainmailChubbyWaist</Data>
+            <Data name="ShirtChubbyWaist" target="Shirt" local="true">Ciri DLC.osd\ShirtChubbyWaist</Data>
+            <Data name="SkirtChubbyWaist" target="Skirt" local="true">Ciri DLC.osd\SkirtChubbyWaist</Data>
+            <Data name="ShoulderPadChubbyWaist" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="3BACrotchBack" target="3BA" local="true">Ciri DLC.osd\3BACrotchBack</Data>
+            <Data name="PantsCrotchBack" target="Pants" local="true">Ciri DLC.osd\PantsCrotchBack</Data>
+            <Data name="SkirtCrotchBack" target="Skirt" local="true">Ciri DLC.osd\SkirtCrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">Ciri DLC.osd\3BAClavicle_v2</Data>
+            <Data name="ChainmailClavicle_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailClavicle_v2</Data>
+            <Data name="ShirtClavicle_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtClavicle_v2</Data>
+            <Data name="ShoulderPadClavicle_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">Ciri DLC.osd\3BADoubleMelon</Data>
+            <Data name="ChainmailDoubleMelon" target="Chainmail" local="true">Ciri DLC.osd\ChainmailDoubleMelon</Data>
+            <Data name="ShirtDoubleMelon" target="Shirt" local="true">Ciri DLC.osd\ShirtDoubleMelon</Data>
+            <Data name="ShoulderPadDoubleMelon" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="3BAForearmSize" target="3BA" local="true">Ciri DLC.osd\3BAForearmSize</Data>
+            <Data name="ShirtForearmSize" target="Shirt" local="true">Ciri DLC.osd\ShirtForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="3BAGroin" target="3BA" local="true">Ciri DLC.osd\3BAGroin</Data>
+            <Data name="PantsGroin" target="Pants" local="true">Ciri DLC.osd\PantsGroin</Data>
+            <Data name="SkirtGroin" target="Skirt" local="true">Ciri DLC.osd\SkirtGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="3BAHipBone" target="3BA" local="true">Ciri DLC.osd\3BAHipBone</Data>
+            <Data name="PantsHipBone" target="Pants" local="true">Ciri DLC.osd\PantsHipBone</Data>
+            <Data name="ShirtHipBone" target="Shirt" local="true">Ciri DLC.osd\ShirtHipBone</Data>
+            <Data name="SkirtHipBone" target="Skirt" local="true">Ciri DLC.osd\SkirtHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">Ciri DLC.osd\3BAHipForward</Data>
+            <Data name="PantsHipForward" target="Pants" local="true">Ciri DLC.osd\PantsHipForward</Data>
+            <Data name="ChainmailHipForward" target="Chainmail" local="true">Ciri DLC.osd\ChainmailHipForward</Data>
+            <Data name="ShirtHipForward" target="Shirt" local="true">Ciri DLC.osd\ShirtHipForward</Data>
+            <Data name="SkirtHipForward" target="Skirt" local="true">Ciri DLC.osd\SkirtHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="3BAHips" target="3BA" local="true">Ciri DLC.osd\3BAHips</Data>
+            <Data name="PantsHips" target="Pants" local="true">Ciri DLC.osd\PantsHips</Data>
+            <Data name="ShirtHips" target="Shirt" local="true">Ciri DLC.osd\ShirtHips</Data>
+            <Data name="SkirtHips" target="Skirt" local="true">Ciri DLC.osd\SkirtHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="3BAHipUpperWidth" target="3BA" local="true">Ciri DLC.osd\3BAHipUpperWidth</Data>
+            <Data name="PantsHipUpperWidth" target="Pants" local="true">Ciri DLC.osd\PantsHipUpperWidth</Data>
+            <Data name="ChainmailHipUpperWidth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailHipUpperWidth</Data>
+            <Data name="ShirtHipUpperWidth" target="Shirt" local="true">Ciri DLC.osd\ShirtHipUpperWidth</Data>
+            <Data name="SkirtHipUpperWidth" target="Skirt" local="true">Ciri DLC.osd\SkirtHipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="3BAHipCarved" target="3BA" local="true">Ciri DLC.osd\3BAHipCarved</Data>
+            <Data name="PantsHipCarved" target="Pants" local="true">Ciri DLC.osd\PantsHipCarved</Data>
+            <Data name="SkirtHipCarved" target="Skirt" local="true">Ciri DLC.osd\SkirtHipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="3BAHipNarrow_v2" target="3BA" local="true">Ciri DLC.osd\3BAHipNarrow_v2</Data>
+            <Data name="PantsHipNarrow_v2" target="Pants" local="true">Ciri DLC.osd\PantsHipNarrow_v2</Data>
+            <Data name="ShirtHipNarrow_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtHipNarrow_v2</Data>
+            <Data name="SkirtHipNarrow_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtHipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="3BAKneeHeight" target="3BA" local="true">Ciri DLC.osd\3BAKneeHeight</Data>
+            <Data name="PantsKneeHeight" target="Pants" local="true">Ciri DLC.osd\PantsKneeHeight</Data>
+            <Data name="SkirtKneeHeight" target="Skirt" local="true">Ciri DLC.osd\SkirtKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="3BAKneeShape" target="3BA" local="true">Ciri DLC.osd\3BAKneeShape</Data>
+            <Data name="PantsKneeShape" target="Pants" local="true">Ciri DLC.osd\PantsKneeShape</Data>
+            <Data name="SkirtKneeShape" target="Skirt" local="true">Ciri DLC.osd\SkirtKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="3BAKneeTogether_v2" target="3BA" local="true">Ciri DLC.osd\3BAKneeTogether_v2</Data>
+            <Data name="PantsKneeTogether_v2" target="Pants" local="true">Ciri DLC.osd\PantsKneeTogether_v2</Data>
+            <Data name="SkirtKneeTogether_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="3BALegShapeClassic" target="3BA" local="true">Ciri DLC.osd\3BALegShapeClassic</Data>
+            <Data name="PantsLegShapeClassic" target="Pants" local="true">Ciri DLC.osd\PantsLegShapeClassic</Data>
+            <Data name="SkirtLegShapeClassic" target="Skirt" local="true">Ciri DLC.osd\SkirtLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="3BALegsThin" target="3BA" local="true">Ciri DLC.osd\3BALegsThin</Data>
+            <Data name="PantsLegsThin" target="Pants" local="true">Ciri DLC.osd\PantsLegsThin</Data>
+            <Data name="SkirtLegsThin" target="Skirt" local="true">Ciri DLC.osd\SkirtLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleAbs" target="3BA" local="true">Ciri DLC.osd\3BAMuscleAbs</Data>
+            <Data name="PantsMuscleAbs" target="Pants" local="true">Ciri DLC.osd\PantsMuscleAbs</Data>
+            <Data name="ShirtMuscleAbs" target="Shirt" local="true">Ciri DLC.osd\ShirtMuscleAbs</Data>
+            <Data name="SkirtMuscleAbs" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">Ciri DLC.osd\3BAMuscleArms</Data>
+            <Data name="ChainmailMuscleArms" target="Chainmail" local="true">Ciri DLC.osd\ChainmailMuscleArms</Data>
+            <Data name="ShirtMuscleArms" target="Shirt" local="true">Ciri DLC.osd\ShirtMuscleArms</Data>
+            <Data name="ShoulderPadMuscleArms" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="3BAMuscleButt" target="3BA" local="true">Ciri DLC.osd\3BAMuscleButt</Data>
+            <Data name="PantsMuscleButt" target="Pants" local="true">Ciri DLC.osd\PantsMuscleButt</Data>
+            <Data name="SkirtMuscleButt" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleLegs" target="3BA" local="true">Ciri DLC.osd\3BAMuscleLegs</Data>
+            <Data name="PantsMuscleLegs" target="Pants" local="true">Ciri DLC.osd\PantsMuscleLegs</Data>
+            <Data name="SkirtMuscleLegs" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">Ciri DLC.osd\3BAMusclePecs</Data>
+            <Data name="ChainmailMusclePecs" target="Chainmail" local="true">Ciri DLC.osd\ChainmailMusclePecs</Data>
+            <Data name="ShirtMusclePecs" target="Shirt" local="true">Ciri DLC.osd\ShirtMusclePecs</Data>
+            <Data name="ShoulderPadMusclePecs" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadMusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">Ciri DLC.osd\3BAMuscleBack_v2</Data>
+            <Data name="PantsMuscleBack_v2" target="Pants" local="true">Ciri DLC.osd\PantsMuscleBack_v2</Data>
+            <Data name="ChainmailMuscleBack_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailMuscleBack_v2</Data>
+            <Data name="ShirtMuscleBack_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtMuscleBack_v2</Data>
+            <Data name="SkirtMuscleBack_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleBack_v2</Data>
+            <Data name="ShoulderPadMuscleBack_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadMuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreAbs_v2" target="3BA" local="true">Ciri DLC.osd\3BAMuscleMoreAbs_v2</Data>
+            <Data name="PantsMuscleMoreAbs_v2" target="Pants" local="true">Ciri DLC.osd\PantsMuscleMoreAbs_v2</Data>
+            <Data name="ChainmailMuscleMoreAbs_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailMuscleMoreAbs_v2</Data>
+            <Data name="ShirtMuscleMoreAbs_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtMuscleMoreAbs_v2</Data>
+            <Data name="SkirtMuscleMoreAbs_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">Ciri DLC.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="ChainmailMuscleMoreArms_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailMuscleMoreArms_v2</Data>
+            <Data name="ShirtMuscleMoreArms_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtMuscleMoreArms_v2</Data>
+            <Data name="ShoulderPadMuscleMoreArms_v2" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreLegs_v2" target="3BA" local="true">Ciri DLC.osd\3BAMuscleMoreLegs_v2</Data>
+            <Data name="PantsMuscleMoreLegs_v2" target="Pants" local="true">Ciri DLC.osd\PantsMuscleMoreLegs_v2</Data>
+            <Data name="SkirtMuscleMoreLegs_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="3BANavelEven" target="3BA" local="true">Ciri DLC.osd\3BANavelEven</Data>
+            <Data name="PantsNavelEven" target="Pants" local="true">Ciri DLC.osd\PantsNavelEven</Data>
+            <Data name="SkirtNavelEven" target="Skirt" local="true">Ciri DLC.osd\SkirtNavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">Ciri DLC.osd\3BANeckSeam</Data>
+            <Data name="ChainmailNeckSeam" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNeckSeam</Data>
+            <Data name="ShirtNeckSeam" target="Shirt" local="true">Ciri DLC.osd\ShirtNeckSeam</Data>
+            <Data name="ShoulderPadNeckSeam" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadNeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="3BANipBGone" target="3BA" local="true">Ciri DLC.osd\3BANipBGone</Data>
+            <Data name="ChainmailNipBGone" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNipBGone</Data>
+            <Data name="ShirtNipBGone" target="Shirt" local="true">Ciri DLC.osd\ShirtNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">Ciri DLC.osd\3BANippleDistance</Data>
+            <Data name="ChainmailNippleDistance" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleDistance</Data>
+            <Data name="ShirtNippleDistance" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleDistance</Data>
+            <Data name="ShoulderPadNippleDistance" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">Ciri DLC.osd\3BANippleDown</Data>
+            <Data name="ChainmailNippleDown" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleDown</Data>
+            <Data name="ShirtNippleDown" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleDown</Data>
+            <Data name="ShoulderPadNippleDown" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadNippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="3BANippleLength" target="3BA" local="true">Ciri DLC.osd\3BANippleLength</Data>
+            <Data name="ChainmailNippleLength" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleLength</Data>
+            <Data name="ShirtNippleLength" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleLength</Data>
+            <Data name="ShoulderPadNippleLength" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="3BANippleManga" target="3BA" local="true">Ciri DLC.osd\3BANippleManga</Data>
+            <Data name="ChainmailNippleManga" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleManga</Data>
+            <Data name="ShirtNippleManga" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">Ciri DLC.osd\3BANipplePerkiness</Data>
+            <Data name="ChainmailNipplePerkiness" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNipplePerkiness</Data>
+            <Data name="ShirtNipplePerkiness" target="Shirt" local="true">Ciri DLC.osd\ShirtNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkManga" target="3BA" local="true">Ciri DLC.osd\3BANipplePerkManga</Data>
+            <Data name="ChainmailNipplePerkManga" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNipplePerkManga</Data>
+            <Data name="ShirtNipplePerkManga" target="Shirt" local="true">Ciri DLC.osd\ShirtNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">Ciri DLC.osd\3BANippleSize</Data>
+            <Data name="ChainmailNippleSize" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleSize</Data>
+            <Data name="ShirtNippleSize" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="3BANippleTip" target="3BA" local="true">Ciri DLC.osd\3BANippleTip</Data>
+            <Data name="ChainmailNippleTip" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleTip</Data>
+            <Data name="ShirtNippleTip" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="3BANippleTipManga" target="3BA" local="true">Ciri DLC.osd\3BANippleTipManga</Data>
+            <Data name="ChainmailNippleTipManga" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleTipManga</Data>
+            <Data name="ShirtNippleTipManga" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">Ciri DLC.osd\3BANippleUp</Data>
+            <Data name="ChainmailNippleUp" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleUp</Data>
+            <Data name="ShirtNippleUp" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleUp</Data>
+            <Data name="ShoulderPadNippleUp" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadNippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleDip" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleDip</Data>
+            <Data name="ShirtNippleDip" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleCrease_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleCrease_v2</Data>
+            <Data name="ShirtNippleCrease_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="3BANipplePuffy_v2" target="3BA" local="true">Ciri DLC.osd\3BANipplePuffy_v2</Data>
+            <Data name="ChainmailNipplePuffy_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNipplePuffy_v2</Data>
+            <Data name="ShirtNipplePuffy_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleShy_v2" target="3BA" local="true">Ciri DLC.osd\3BANippleShy_v2</Data>
+            <Data name="ChainmailNippleShy_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleShy_v2</Data>
+            <Data name="ShirtNippleShy_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleThicc_v2" target="3BA" local="true">Ciri DLC.osd\3BANippleThicc_v2</Data>
+            <Data name="ChainmailNippleThicc_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleThicc_v2</Data>
+            <Data name="ShirtNippleThicc_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">Ciri DLC.osd\3BANippleInvert_v2</Data>
+            <Data name="ChainmailNippleInvert_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleInvert_v2</Data>
+            <Data name="ShirtNippleInvert_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash1_v2" target="3BA" local="true">Ciri DLC.osd\3BANippleSquash1_v2</Data>
+            <Data name="ChainmailNippleSquash1_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleSquash1_v2</Data>
+            <Data name="ShirtNippleSquash1_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleSquash2_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleSquash2_v2</Data>
+            <Data name="ShirtNippleSquash2_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleBump_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleBump_v2</Data>
+            <Data name="ShirtNippleBump_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleCrumpled_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="ChainmailNippleTube_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailNippleTube_v2</Data>
+            <Data name="ShirtNippleTube_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">Ciri DLC.osd\3BAPregnancyBelly</Data>
+            <Data name="PantsPregnancyBelly" target="Pants" local="true">Ciri DLC.osd\PantsPregnancyBelly</Data>
+            <Data name="ChainmailPregnancyBelly" target="Chainmail" local="true">Ciri DLC.osd\ChainmailPregnancyBelly</Data>
+            <Data name="ShirtPregnancyBelly" target="Shirt" local="true">Ciri DLC.osd\ShirtPregnancyBelly</Data>
+            <Data name="SkirtPregnancyBelly" target="Skirt" local="true">Ciri DLC.osd\SkirtPregnancyBelly</Data>
+            <Data name="ShoulderPadPregnancyBelly" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">Ciri DLC.osd\3BAPushUp</Data>
+            <Data name="ChainmailPushUp" target="Chainmail" local="true">Ciri DLC.osd\ChainmailPushUp</Data>
+            <Data name="ShirtPushUp" target="Shirt" local="true">Ciri DLC.osd\ShirtPushUp</Data>
+            <Data name="ShoulderPadPushUp" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="3BARibsMore_v2" target="3BA" local="true">Ciri DLC.osd\3BARibsMore_v2</Data>
+            <Data name="ChainmailRibsMore_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailRibsMore_v2</Data>
+            <Data name="ShirtRibsMore_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtRibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="3BARibsProminance" target="3BA" local="true">Ciri DLC.osd\3BARibsProminance</Data>
+            <Data name="ChainmailRibsProminance" target="Chainmail" local="true">Ciri DLC.osd\ChainmailRibsProminance</Data>
+            <Data name="ShirtRibsProminance" target="Shirt" local="true">Ciri DLC.osd\ShirtRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="3BARoundAss" target="3BA" local="true">Ciri DLC.osd\3BARoundAss</Data>
+            <Data name="PantsRoundAss" target="Pants" local="true">Ciri DLC.osd\PantsRoundAss</Data>
+            <Data name="ShirtRoundAss" target="Shirt" local="true">Ciri DLC.osd\ShirtRoundAss</Data>
+            <Data name="SkirtRoundAss" target="Skirt" local="true">Ciri DLC.osd\SkirtRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">Ciri DLC.osd\3BAShoulderSmooth</Data>
+            <Data name="ChainmailShoulderSmooth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailShoulderSmooth</Data>
+            <Data name="ShirtShoulderSmooth" target="Shirt" local="true">Ciri DLC.osd\ShirtShoulderSmooth</Data>
+            <Data name="ShoulderPadShoulderSmooth" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">Ciri DLC.osd\3BAShoulderTweak</Data>
+            <Data name="ChainmailShoulderTweak" target="Chainmail" local="true">Ciri DLC.osd\ChainmailShoulderTweak</Data>
+            <Data name="ShirtShoulderTweak" target="Shirt" local="true">Ciri DLC.osd\ShirtShoulderTweak</Data>
+            <Data name="ShoulderPadShoulderTweak" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">Ciri DLC.osd\3BAShoulderWidth</Data>
+            <Data name="ChainmailShoulderWidth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailShoulderWidth</Data>
+            <Data name="ShirtShoulderWidth" target="Shirt" local="true">Ciri DLC.osd\ShirtShoulderWidth</Data>
+            <Data name="ShoulderPadShoulderWidth" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="3BASlimThighs" target="3BA" local="true">Ciri DLC.osd\3BASlimThighs</Data>
+            <Data name="PantsSlimThighs" target="Pants" local="true">Ciri DLC.osd\PantsSlimThighs</Data>
+            <Data name="SkirtSlimThighs" target="Skirt" local="true">Ciri DLC.osd\SkirtSlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">Ciri DLC.osd\3BASternumDepth</Data>
+            <Data name="ChainmailSternumDepth" target="Chainmail" local="true">Ciri DLC.osd\ChainmailSternumDepth</Data>
+            <Data name="ShirtSternumDepth" target="Shirt" local="true">Ciri DLC.osd\ShirtSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">Ciri DLC.osd\3BASternumHeight</Data>
+            <Data name="ChainmailSternumHeight" target="Chainmail" local="true">Ciri DLC.osd\ChainmailSternumHeight</Data>
+            <Data name="ShirtSternumHeight" target="Shirt" local="true">Ciri DLC.osd\ShirtSternumHeight</Data>
+            <Data name="ShoulderPadSternumHeight" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadSternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="PantsThighs" target="Pants" local="true">Ciri DLC.osd\PantsThighs</Data>
+            <Data name="SkirtThighs" target="Skirt" local="true">Ciri DLC.osd\SkirtThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="PantsThighOutsideThicc_v2" target="Pants" local="true">Ciri DLC.osd\PantsThighOutsideThicc_v2</Data>
+            <Data name="SkirtThighOutsideThicc_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="PantsThighInsideThicc_v2" target="Pants" local="true">Ciri DLC.osd\PantsThighInsideThicc_v2</Data>
+            <Data name="SkirtThighInsideThicc_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="PantsThighFBThicc_v2" target="Pants" local="true">Ciri DLC.osd\PantsThighFBThicc_v2</Data>
+            <Data name="SkirtThighFBThicc_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="3BALegSpread_v2" target="3BA" local="true">Ciri DLC.osd\3BALegSpread_v2</Data>
+            <Data name="PantsLegSpread_v2" target="Pants" local="true">Ciri DLC.osd\PantsLegSpread_v2</Data>
+            <Data name="SkirtLegSpread_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtLegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="3BATummyTuck" target="3BA" local="true">Ciri DLC.osd\3BATummyTuck</Data>
+            <Data name="PantsTummyTuck" target="Pants" local="true">Ciri DLC.osd\PantsTummyTuck</Data>
+            <Data name="ShirtTummyTuck" target="Shirt" local="true">Ciri DLC.osd\ShirtTummyTuck</Data>
+            <Data name="SkirtTummyTuck" target="Skirt" local="true">Ciri DLC.osd\SkirtTummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="3BAUNPHip_v2" target="3BA" local="true">Ciri DLC.osd\3BAUNPHip_v2</Data>
+            <Data name="PantsUNPHip_v2" target="Pants" local="true">Ciri DLC.osd\PantsUNPHip_v2</Data>
+            <Data name="ChainmailUNPHip_v2" target="Chainmail" local="true">Ciri DLC.osd\ChainmailUNPHip_v2</Data>
+            <Data name="ShirtUNPHip_v2" target="Shirt" local="true">Ciri DLC.osd\ShirtUNPHip_v2</Data>
+            <Data name="SkirtUNPHip_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtUNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">Ciri DLC.osd\3BAWaist</Data>
+            <Data name="PantsWaist" target="Pants" local="true">Ciri DLC.osd\PantsWaist</Data>
+            <Data name="ChainmailWaist" target="Chainmail" local="true">Ciri DLC.osd\ChainmailWaist</Data>
+            <Data name="ShirtWaist" target="Shirt" local="true">Ciri DLC.osd\ShirtWaist</Data>
+            <Data name="SkirtWaist" target="Skirt" local="true">Ciri DLC.osd\SkirtWaist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="3BAWaistHeight" target="3BA" local="true">Ciri DLC.osd\3BAWaistHeight</Data>
+            <Data name="PantsWaistHeight" target="Pants" local="true">Ciri DLC.osd\PantsWaistHeight</Data>
+            <Data name="ChainmailWaistHeight" target="Chainmail" local="true">Ciri DLC.osd\ChainmailWaistHeight</Data>
+            <Data name="ShirtWaistHeight" target="Shirt" local="true">Ciri DLC.osd\ShirtWaistHeight</Data>
+            <Data name="SkirtWaistHeight" target="Skirt" local="true">Ciri DLC.osd\SkirtWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">Ciri DLC.osd\3BAWideWaistLine</Data>
+            <Data name="PantsWideWaistLine" target="Pants" local="true">Ciri DLC.osd\PantsWideWaistLine</Data>
+            <Data name="ChainmailWideWaistLine" target="Chainmail" local="true">Ciri DLC.osd\ChainmailWideWaistLine</Data>
+            <Data name="ShirtWideWaistLine" target="Shirt" local="true">Ciri DLC.osd\ShirtWideWaistLine</Data>
+            <Data name="SkirtWideWaistLine" target="Skirt" local="true">Ciri DLC.osd\SkirtWideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="3BAWristSize" target="3BA" local="true">Ciri DLC.osd\3BAWristSize</Data>
+            <Data name="ShirtWristSize" target="Shirt" local="true">Ciri DLC.osd\ShirtWristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="3BA7BLeg_v2" target="3BA" local="true">Ciri DLC.osd\3BA7BLeg_v2</Data>
+            <Data name="Pants7BLeg_v2" target="Pants" local="true">Ciri DLC.osd\Pants7BLeg_v2</Data>
+            <Data name="Skirt7BLeg_v2" target="Skirt" local="true">Ciri DLC.osd\Skirt7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="3BA7B Lower" target="3BA" local="true">Ciri DLC.osd\3BA7B Lower</Data>
+            <Data name="Pants7B Lower" target="Pants" local="true">Ciri DLC.osd\Pants7B Lower</Data>
+            <Data name="Chainmail7B Lower" target="Chainmail" local="true">Ciri DLC.osd\Chainmail7B Lower</Data>
+            <Data name="Shirt7B Lower" target="Shirt" local="true">Ciri DLC.osd\Shirt7B Lower</Data>
+            <Data name="Skirt7B Lower" target="Skirt" local="true">Ciri DLC.osd\Skirt7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">Ciri DLC.osd\3BA7B Upper</Data>
+            <Data name="Chainmail7B Upper" target="Chainmail" local="true">Ciri DLC.osd\Chainmail7B Upper</Data>
+            <Data name="Shirt7B Upper" target="Shirt" local="true">Ciri DLC.osd\Shirt7B Upper</Data>
+            <Data name="ShoulderPad7B Upper" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPad7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">Ciri DLC.osd\3BAVanillaSSEHi</Data>
+            <Data name="PantsVanillaSSEHi" target="Pants" local="true">Ciri DLC.osd\PantsVanillaSSEHi</Data>
+            <Data name="ChainmailVanillaSSEHi" target="Chainmail" local="true">Ciri DLC.osd\ChainmailVanillaSSEHi</Data>
+            <Data name="ShirtVanillaSSEHi" target="Shirt" local="true">Ciri DLC.osd\ShirtVanillaSSEHi</Data>
+            <Data name="SkirtVanillaSSEHi" target="Skirt" local="true">Ciri DLC.osd\SkirtVanillaSSEHi</Data>
+            <Data name="ShoulderPadVanillaSSEHi" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">Ciri DLC.osd\3BAVanillaSSELo</Data>
+            <Data name="PantsVanillaSSELo" target="Pants" local="true">Ciri DLC.osd\PantsVanillaSSELo</Data>
+            <Data name="ChainmailVanillaSSELo" target="Chainmail" local="true">Ciri DLC.osd\ChainmailVanillaSSELo</Data>
+            <Data name="ShirtVanillaSSELo" target="Shirt" local="true">Ciri DLC.osd\ShirtVanillaSSELo</Data>
+            <Data name="SkirtVanillaSSELo" target="Skirt" local="true">Ciri DLC.osd\SkirtVanillaSSELo</Data>
+            <Data name="ShoulderPadVanillaSSELo" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">Ciri DLC.osd\3BAOldBaseShape</Data>
+            <Data name="PantsOldBaseShape" target="Pants" local="true">Ciri DLC.osd\PantsOldBaseShape</Data>
+            <Data name="ChainmailOldBaseShape" target="Chainmail" local="true">Ciri DLC.osd\ChainmailOldBaseShape</Data>
+            <Data name="ShirtOldBaseShape" target="Shirt" local="true">Ciri DLC.osd\ShirtOldBaseShape</Data>
+            <Data name="SkirtOldBaseShape" target="Skirt" local="true">Ciri DLC.osd\SkirtOldBaseShape</Data>
+            <Data name="ShoulderPadOldBaseShape" target="ShoulderPad" local="true">Ciri DLC.osd\ShoulderPadOldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="PantsInnieoutie" target="Pants" local="true">Ciri DLC.osd\PantsInnieoutie</Data>
+        </Slider>
+        <Slider name="LabiaTightUp" invert="false" small="0" big="0">
+            <Data name="PantsLabiaTightUp" target="Pants" local="true">Ciri DLC.osd\PantsLabiaTightUp</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="PantsLabiapuffyness" target="Pants" local="true">Ciri DLC.osd\PantsLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaMorePuffyness_v2" target="Pants" local="true">Ciri DLC.osd\PantsLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaprotrude2" target="Pants" local="true">Ciri DLC.osd\PantsLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="PantsLabiaspread" target="Pants" local="true">Ciri DLC.osd\PantsLabiaspread</Data>
+        </Slider>
+        <Slider name="LabiaCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaCrumpled_v2" target="Pants" local="true">Ciri DLC.osd\PantsLabiaCrumpled_v2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaNeat_v2" target="Pants" local="true">Ciri DLC.osd\PantsLabiaNeat_v2</Data>
+            <Data name="SkirtLabiaNeat_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaBulgogi_v2" target="Pants" local="true">Ciri DLC.osd\PantsLabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="VaginaHole" invert="false" small="0" big="0">
+            <Data name="PantsVaginaHole" target="Pants" local="true">Ciri DLC.osd\PantsVaginaHole</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="PantsCutepuffyness" target="Pants" local="true">Ciri DLC.osd\PantsCutepuffyness</Data>
+            <Data name="SkirtCutepuffyness" target="Skirt" local="true">Ciri DLC.osd\SkirtCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="PantsCBPC" target="Pants" local="true">Ciri DLC.osd\PantsCBPC</Data>
+            <Data name="SkirtCBPC" target="Skirt" local="true">Ciri DLC.osd\SkirtCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="PantsCrotchGap" target="Pants" local="true">Ciri DLC.osd\PantsCrotchGap</Data>
+            <Data name="SkirtCrotchGap" target="Skirt" local="true">Ciri DLC.osd\SkirtCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="PantsAnalLoose_v2" target="Pants" local="true">Ciri DLC.osd\PantsAnalLoose_v2</Data>
+            <Data name="SkirtAnalLoose_v2" target="Skirt" local="true">Ciri DLC.osd\SkirtAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="PantsAnalPosition_v2" target="Pants" local="true">Ciri DLC.osd\PantsAnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

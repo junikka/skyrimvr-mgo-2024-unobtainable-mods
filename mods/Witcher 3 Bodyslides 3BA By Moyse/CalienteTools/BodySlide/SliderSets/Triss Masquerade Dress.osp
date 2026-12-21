@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Triss Masquerade Dress">
+        <DataFolder>Triss Masquerade Dress</DataFolder>
+        <SourceFile>Triss Masquerade Dress.nif</SourceFile>
+        <OutputPath>meshes\zzjay\Triss\TW3</OutputPath>
+        <OutputFile GenWeights="true">trissdress</OutputFile>
+        <Shape target="3BA" DataFolder="CBBE 3BA UniBody Ref">3BA</Shape>
+        <Shape target="TrissDress">TrissDress</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAArmpitShape_v2</Data>
+            <Data name="TrissDressArmpitShape_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="TrissDressAnkleSize" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="TrissDressAppleCheeks" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressAppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaSize" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAreolaSize" target="3BA" local="true">Triss Masquerade Dress.osd\3BAAreolaSize</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAAreolaPull_v2</Data>
+            <Data name="TrissDressAreolaPull_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">Triss Masquerade Dress.osd\3BAArms</Data>
+            <Data name="TrissDressArms" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">Triss Masquerade Dress.osd\3BABack</Data>
+            <Data name="TrissDressBack" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBack</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="3BABackArch" target="3BA" local="true">Triss Masquerade Dress.osd\3BABackArch</Data>
+            <Data name="TrissDressBackArch" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="3BABackValley_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABackValley_v2</Data>
+            <Data name="TrissDressBackValley_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="3BABackWing_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABackWing_v2</Data>
+            <Data name="TrissDressBackWing_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="TrissDressBelly" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBelly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressBellyFrontUpFat_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressBellyFrontDownFat_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressBellySideUpFat_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressBellySideDownFat_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressBellyUnder_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="TrissDressBigBelly" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="TrissDressBigButt" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">Triss Masquerade Dress.osd\3BABigTorso</Data>
+            <Data name="TrissDressBigTorso" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastCenter</Data>
+            <Data name="TrissDressBreastCenter" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="3BABreastCenterBig" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastCenterBig</Data>
+            <Data name="TrissDressBreastCenterBig" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastCleavage</Data>
+            <Data name="TrissDressBreastCleavage" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsConverage_v2</Data>
+            <Data name="TrissDressBreastsConverage_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastFlatness2</Data>
+            <Data name="TrissDressBreastFlatness2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastFlatness</Data>
+            <Data name="TrissDressBreastFlatness" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastGravity2</Data>
+            <Data name="TrissDressBreastGravity2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastHeight</Data>
+            <Data name="TrissDressBreastHeight" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastPerkiness</Data>
+            <Data name="TrissDressBreastPerkiness" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreasts</Data>
+            <Data name="TrissDressBreasts" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsFantasy</Data>
+            <Data name="TrissDressBreastsFantasy" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsGone</Data>
+            <Data name="TrissDressBreastsGone" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsNewSH</Data>
+            <Data name="TrissDressBreastsNewSH" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="TrissDressBreastsNewSHSymmetry" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsSmall</Data>
+            <Data name="TrissDressBreastsSmall" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsSmall2</Data>
+            <Data name="TrissDressBreastsSmall2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsTogether</Data>
+            <Data name="TrissDressBreastsTogether" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastTopSlope</Data>
+            <Data name="TrissDressBreastTopSlope" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastWidth</Data>
+            <Data name="TrissDressBreastWidth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastSideShape</Data>
+            <Data name="TrissDressBreastSideShape" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="TrissDressBreastUnderDepth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BABreastsPressed_v2</Data>
+            <Data name="TrissDressBreastsPressed_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="TrissDressButt" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressButtSaggy_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="3BAButtClassic" target="3BA" local="true">Triss Masquerade Dress.osd\3BAButtClassic</Data>
+            <Data name="TrissDressButtClassic" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="TrissDressButtCrack" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="3BAButtShape2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAButtShape2</Data>
+            <Data name="TrissDressButtShape2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="TrissDressButtSmall" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="TrissDressButtDimples" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="TrissDressButtUnderFold" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressButtPressed_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressButtNarrow_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="TrissDressCalfSize" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="TrissDressCalfSmooth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressCalfFBThicc_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">Triss Masquerade Dress.osd\3BAChestDepth</Data>
+            <Data name="TrissDressChestDepth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">Triss Masquerade Dress.osd\3BAChestWidth</Data>
+            <Data name="TrissDressChestWidth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">Triss Masquerade Dress.osd\3BAChubbyArms</Data>
+            <Data name="TrissDressChubbyArms" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="3BAChubbyButt" target="3BA" local="true">Triss Masquerade Dress.osd\3BAChubbyButt</Data>
+            <Data name="TrissDressChubbyButt" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="TrissDressChubbyLegs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">Triss Masquerade Dress.osd\3BAChubbyWaist</Data>
+            <Data name="TrissDressChubbyWaist" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="TrissDressCrotchBack" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">Triss Masquerade Dress.osd\3BADoubleMelon</Data>
+            <Data name="TrissDressDoubleMelon" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="3BAForearmSize" target="3BA" local="true">Triss Masquerade Dress.osd\3BAForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="TrissDressGroin" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="TrissDressHipBone" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">Triss Masquerade Dress.osd\3BAHipForward</Data>
+            <Data name="TrissDressHipForward" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="TrissDressHips" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="TrissDressHipUpperWidth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="TrissDressHipCarved" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressHipNarrow_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressHipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="TrissDressKneeHeight" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="TrissDressKneeShape" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressKneeTogether_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="TrissDressLegShapeClassic" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="TrissDressLegsThin" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="TrissDressMuscleAbs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">Triss Masquerade Dress.osd\3BAMuscleArms</Data>
+            <Data name="TrissDressMuscleArms" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="TrissDressMuscleButt" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="TrissDressMuscleLegs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">Triss Masquerade Dress.osd\3BAMusclePecs</Data>
+            <Data name="TrissDressMusclePecs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAMuscleBack_v2</Data>
+            <Data name="TrissDressMuscleBack_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressMuscleMoreAbs_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="TrissDressMuscleMoreArms_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressMuscleMoreLegs_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="TrissDressNavelEven" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">Triss Masquerade Dress.osd\3BANeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="3BANipBGone" target="3BA" local="true">Triss Masquerade Dress.osd\3BANipBGone</Data>
+            <Data name="TrissDressNipBGone" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleDistance</Data>
+            <Data name="TrissDressNippleDistance" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleDown</Data>
+            <Data name="TrissDressNippleDown" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="3BANippleLength" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleLength</Data>
+            <Data name="TrissDressNippleLength" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="3BANippleManga" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleManga</Data>
+            <Data name="TrissDressNippleManga" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">Triss Masquerade Dress.osd\3BANipplePerkiness</Data>
+            <Data name="TrissDressNipplePerkiness" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkManga" target="3BA" local="true">Triss Masquerade Dress.osd\3BANipplePerkManga</Data>
+            <Data name="TrissDressNipplePerkManga" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleSize</Data>
+            <Data name="TrissDressNippleSize" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="3BANippleTip" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleTip</Data>
+            <Data name="TrissDressNippleTip" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="3BANippleTipManga" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleTipManga</Data>
+            <Data name="TrissDressNippleTipManga" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleUp</Data>
+            <Data name="TrissDressNippleUp" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleDip" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleCrease_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="3BANipplePuffy_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BANipplePuffy_v2</Data>
+            <Data name="TrissDressNipplePuffy_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleShy_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleThicc_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">Triss Masquerade Dress.osd\3BANippleInvert_v2</Data>
+            <Data name="TrissDressNippleInvert_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleSquash1_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleSquash2_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleBump_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressNippleTube_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">Triss Masquerade Dress.osd\3BAPregnancyBelly</Data>
+            <Data name="TrissDressPregnancyBelly" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">Triss Masquerade Dress.osd\3BAPushUp</Data>
+            <Data name="TrissDressPushUp" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressRibsMore_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressRibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="3BARibsProminance" target="3BA" local="true">Triss Masquerade Dress.osd\3BARibsProminance</Data>
+            <Data name="TrissDressRibsProminance" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="TrissDressRoundAss" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">Triss Masquerade Dress.osd\3BAShoulderSmooth</Data>
+            <Data name="TrissDressShoulderSmooth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">Triss Masquerade Dress.osd\3BAShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">Triss Masquerade Dress.osd\3BAShoulderWidth</Data>
+            <Data name="TrissDressShoulderWidth" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="TrissDressSlimThighs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressSlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">Triss Masquerade Dress.osd\3BASternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">Triss Masquerade Dress.osd\3BASternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="TrissDressThighs" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressThighOutsideThicc_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressThighInsideThicc_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressThighFBThicc_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressLegSpread_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="TrissDressTummyTuck" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressTummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressUNPHip_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressUNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">Triss Masquerade Dress.osd\3BAWaist</Data>
+            <Data name="TrissDressWaist" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressWaist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="3BAWaistHeight" target="3BA" local="true">Triss Masquerade Dress.osd\3BAWaistHeight</Data>
+            <Data name="TrissDressWaistHeight" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">Triss Masquerade Dress.osd\3BAWideWaistLine</Data>
+            <Data name="TrissDressWideWaistLine" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressWideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="3BAWristSize" target="3BA" local="true">Triss Masquerade Dress.osd\3BAWristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="TrissDress7BLeg_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDress7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="TrissDress7B Lower" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDress7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">Triss Masquerade Dress.osd\3BA7B Upper</Data>
+            <Data name="TrissDress7B Upper" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDress7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">Triss Masquerade Dress.osd\3BAVanillaSSEHi</Data>
+            <Data name="TrissDressVanillaSSEHi" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">Triss Masquerade Dress.osd\3BAVanillaSSELo</Data>
+            <Data name="TrissDressVanillaSSELo" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">Triss Masquerade Dress.osd\3BAOldBaseShape</Data>
+            <Data name="TrissDressOldBaseShape" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressOldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="TrissDressInnieoutie" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressInnieoutie</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="TrissDressLabiapuffyness" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressLabiaMorePuffyness_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude" invert="false" small="0" big="0">
+            <Data name="TrissDressLabiaprotrude" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLabiaprotrude</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="TrissDressLabiaprotrude2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressLabiaNeat_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="Clit" invert="false" small="0" big="0">
+            <Data name="TrissDressClit" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressClit</Data>
+        </Slider>
+        <Slider name="ClitSwell_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressClitSwell_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressClitSwell_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="TrissDressCutepuffyness" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="TrissDressCBPC" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="TrissDressCrotchGap" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="TrissDressAnalPosition_v2" target="TrissDress" local="true">Triss Masquerade Dress.osd\TrissDressAnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

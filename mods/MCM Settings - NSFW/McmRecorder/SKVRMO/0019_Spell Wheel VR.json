@@ -1,0 +1,14 @@
+[
+  {
+    "Mod": "Spell Wheel VR",
+    "option": "Show Torches",
+    "page": "Types",
+    "toggle": "on"
+  },
+  {
+    "Mod": "Spell Wheel VR",
+    "option": "Show Favorite Melee Weapons",
+    "page": "Types",
+    "toggle": "on"
+  }
+]

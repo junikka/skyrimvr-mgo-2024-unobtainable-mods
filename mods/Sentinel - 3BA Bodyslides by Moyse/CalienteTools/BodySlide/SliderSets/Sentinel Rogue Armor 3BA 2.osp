@@ -1,0 +1,975 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Rogue Armor 3BA 2">
+        <DataFolder>Sentinel Rogue Armor 3BA 2</DataFolder>
+        <SourceFile>Sentinel Rogue Armor 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\Rogue Nord Armor</OutputPath>
+        <OutputFile GenWeights="true">armor</OutputFile>
+        <Shape target="3BA" DataFolder="Momo">3BA</Shape>
+        <Shape target="bag">bag</Shape>
+        <Shape target="belt">belt</Shape>
+        <Shape target="body">body</Shape>
+        <Shape target="neckguard">neckguard</Shape>
+        <Shape target="pants">pants</Shape>
+        <Shape target="shirt">shirt</Shape>
+        <Shape target="shoulderpads">shoulderpads</Shape>
+        <Shape target="skirt">skirt</Shape>
+        <Shape target="torsoguard">torsoguard</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAArmpitShape_v2</Data>
+            <Data name="torsoguardArmpitShape_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardArmpitShape_v2</Data>
+            <Data name="shirtArmpitShape_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="pantsAnkleSize" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="torsoguardAppleCheeks" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardAppleCheeks</Data>
+            <Data name="skirtAppleCheeks" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtAppleCheeks</Data>
+            <Data name="beltAppleCheeks" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltAppleCheeks</Data>
+            <Data name="bagAppleCheeks" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagAppleCheeks</Data>
+            <Data name="pantsAppleCheeks" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsAppleCheeks</Data>
+            <Data name="shirtAppleCheeks" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtAppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAAreolaPull_v2</Data>
+            <Data name="torsoguardAreolaPull_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardAreolaPull_v2</Data>
+            <Data name="shirtAreolaPull_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtAreolaPull_v2</Data>
+            <Data name="neckguardAreolaPull_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAArms</Data>
+            <Data name="torsoguardArms" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardArms</Data>
+            <Data name="bodyArms" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyArms</Data>
+            <Data name="shirtArms" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtArms</Data>
+            <Data name="neckguardArms" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardArms</Data>
+            <Data name="shoulderpadsArms" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABack</Data>
+            <Data name="torsoguardBack" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBack</Data>
+            <Data name="skirtBack" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBack</Data>
+            <Data name="beltBack" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBack</Data>
+            <Data name="bagBack" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBack</Data>
+            <Data name="pantsBack" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBack</Data>
+            <Data name="shirtBack" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBack</Data>
+            <Data name="neckguardBack" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBack</Data>
+            <Data name="shoulderpadsBack" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBack</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="torsoguardBackArch" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBackArch</Data>
+            <Data name="skirtBackArch" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBackArch</Data>
+            <Data name="beltBackArch" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBackArch</Data>
+            <Data name="bagBackArch" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBackArch</Data>
+            <Data name="pantsBackArch" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBackArch</Data>
+            <Data name="shirtBackArch" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardBackValley_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBackValley_v2</Data>
+            <Data name="skirtBackValley_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBackValley_v2</Data>
+            <Data name="beltBackValley_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBackValley_v2</Data>
+            <Data name="bagBackValley_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBackValley_v2</Data>
+            <Data name="pantsBackValley_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBackValley_v2</Data>
+            <Data name="shirtBackValley_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardBackWing_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBackWing_v2</Data>
+            <Data name="shirtBackWing_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBackWing_v2</Data>
+            <Data name="neckguardBackWing_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBackWing_v2</Data>
+            <Data name="shoulderpadsBackWing_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="torsoguardBelly" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBelly</Data>
+            <Data name="skirtBelly" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBelly</Data>
+            <Data name="beltBelly" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBelly</Data>
+            <Data name="pantsBelly" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBelly</Data>
+            <Data name="shirtBelly" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBelly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="skirtBellyFrontUpFat_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBellyFrontUpFat_v2</Data>
+            <Data name="beltBellyFrontUpFat_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBellyFrontUpFat_v2</Data>
+            <Data name="bagBellyFrontUpFat_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBellyFrontUpFat_v2</Data>
+            <Data name="pantsBellyFrontUpFat_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBellyFrontUpFat_v2</Data>
+            <Data name="shirtBellyFrontUpFat_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="skirtBellyFrontDownFat_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBellyFrontDownFat_v2</Data>
+            <Data name="beltBellyFrontDownFat_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBellyFrontDownFat_v2</Data>
+            <Data name="pantsBellyFrontDownFat_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBellyFrontDownFat_v2</Data>
+            <Data name="shirtBellyFrontDownFat_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="skirtBellySideUpFat_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBellySideUpFat_v2</Data>
+            <Data name="beltBellySideUpFat_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBellySideUpFat_v2</Data>
+            <Data name="bagBellySideUpFat_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBellySideUpFat_v2</Data>
+            <Data name="pantsBellySideUpFat_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBellySideUpFat_v2</Data>
+            <Data name="shirtBellySideUpFat_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="skirtBellySideDownFat_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBellySideDownFat_v2</Data>
+            <Data name="beltBellySideDownFat_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBellySideDownFat_v2</Data>
+            <Data name="bagBellySideDownFat_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBellySideDownFat_v2</Data>
+            <Data name="pantsBellySideDownFat_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBellySideDownFat_v2</Data>
+            <Data name="shirtBellySideDownFat_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="skirtBellyUnder_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBellyUnder_v2</Data>
+            <Data name="beltBellyUnder_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBellyUnder_v2</Data>
+            <Data name="pantsBellyUnder_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBellyUnder_v2</Data>
+            <Data name="shirtBellyUnder_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="torsoguardBigBelly" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBigBelly</Data>
+            <Data name="skirtBigBelly" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBigBelly</Data>
+            <Data name="beltBigBelly" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBigBelly</Data>
+            <Data name="bagBigBelly" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBigBelly</Data>
+            <Data name="pantsBigBelly" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBigBelly</Data>
+            <Data name="shirtBigBelly" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="torsoguardBigButt" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBigButt</Data>
+            <Data name="skirtBigButt" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBigButt</Data>
+            <Data name="beltBigButt" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBigButt</Data>
+            <Data name="bagBigButt" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBigButt</Data>
+            <Data name="pantsBigButt" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBigButt</Data>
+            <Data name="shirtBigButt" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABigTorso</Data>
+            <Data name="torsoguardBigTorso" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBigTorso</Data>
+            <Data name="skirtBigTorso" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBigTorso</Data>
+            <Data name="beltBigTorso" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBigTorso</Data>
+            <Data name="bagBigTorso" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBigTorso</Data>
+            <Data name="pantsBigTorso" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBigTorso</Data>
+            <Data name="bodyBigTorso" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyBigTorso</Data>
+            <Data name="shirtBigTorso" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBigTorso</Data>
+            <Data name="neckguardBigTorso" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBigTorso</Data>
+            <Data name="shoulderpadsBigTorso" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastCenter</Data>
+            <Data name="torsoguardBreastCenter" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastCenter</Data>
+            <Data name="shirtBreastCenter" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastCenter</Data>
+            <Data name="neckguardBreastCenter" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="torsoguardBreastCenterBig" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastCenterBig</Data>
+            <Data name="shirtBreastCenterBig" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastCenterBig</Data>
+            <Data name="neckguardBreastCenterBig" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastCleavage</Data>
+            <Data name="torsoguardBreastCleavage" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastCleavage</Data>
+            <Data name="shirtBreastCleavage" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastCleavage</Data>
+            <Data name="neckguardBreastCleavage" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastCleavage</Data>
+            <Data name="shoulderpadsBreastCleavage" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsConverage_v2</Data>
+            <Data name="torsoguardBreastsConverage_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsConverage_v2</Data>
+            <Data name="shirtBreastsConverage_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsConverage_v2</Data>
+            <Data name="neckguardBreastsConverage_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsConverage_v2</Data>
+            <Data name="shoulderpadsBreastsConverage_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastFlatness2</Data>
+            <Data name="torsoguardBreastFlatness2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastFlatness2</Data>
+            <Data name="shirtBreastFlatness2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastFlatness2</Data>
+            <Data name="neckguardBreastFlatness2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastFlatness2</Data>
+            <Data name="shoulderpadsBreastFlatness2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastFlatness</Data>
+            <Data name="torsoguardBreastFlatness" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastFlatness</Data>
+            <Data name="shirtBreastFlatness" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastFlatness</Data>
+            <Data name="neckguardBreastFlatness" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastFlatness</Data>
+            <Data name="shoulderpadsBreastFlatness" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastGravity2</Data>
+            <Data name="torsoguardBreastGravity2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastGravity2</Data>
+            <Data name="shirtBreastGravity2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastGravity2</Data>
+            <Data name="neckguardBreastGravity2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastGravity2</Data>
+            <Data name="shoulderpadsBreastGravity2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastHeight</Data>
+            <Data name="torsoguardBreastHeight" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastHeight</Data>
+            <Data name="skirtBreastHeight" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBreastHeight</Data>
+            <Data name="beltBreastHeight" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBreastHeight</Data>
+            <Data name="shirtBreastHeight" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastHeight</Data>
+            <Data name="neckguardBreastHeight" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastHeight</Data>
+            <Data name="shoulderpadsBreastHeight" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastPerkiness</Data>
+            <Data name="torsoguardBreastPerkiness" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastPerkiness</Data>
+            <Data name="shirtBreastPerkiness" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastPerkiness</Data>
+            <Data name="neckguardBreastPerkiness" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreasts</Data>
+            <Data name="torsoguardBreasts" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreasts</Data>
+            <Data name="shirtBreasts" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreasts</Data>
+            <Data name="neckguardBreasts" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreasts</Data>
+            <Data name="shoulderpadsBreasts" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsFantasy</Data>
+            <Data name="torsoguardBreastsFantasy" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsFantasy</Data>
+            <Data name="shirtBreastsFantasy" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsFantasy</Data>
+            <Data name="neckguardBreastsFantasy" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsFantasy</Data>
+            <Data name="shoulderpadsBreastsFantasy" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsGone</Data>
+            <Data name="torsoguardBreastsGone" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsGone</Data>
+            <Data name="shirtBreastsGone" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsGone</Data>
+            <Data name="neckguardBreastsGone" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsGone</Data>
+            <Data name="shoulderpadsBreastsGone" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsNewSH</Data>
+            <Data name="torsoguardBreastsNewSH" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsNewSH</Data>
+            <Data name="shirtBreastsNewSH" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsNewSH</Data>
+            <Data name="neckguardBreastsNewSH" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsNewSH</Data>
+            <Data name="shoulderpadsBreastsNewSH" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="torsoguardBreastsNewSHSymmetry" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsNewSHSymmetry</Data>
+            <Data name="shirtBreastsNewSHSymmetry" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsNewSHSymmetry</Data>
+            <Data name="neckguardBreastsNewSHSymmetry" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsNewSHSymmetry</Data>
+            <Data name="shoulderpadsBreastsNewSHSymmetry" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsSmall</Data>
+            <Data name="torsoguardBreastsSmall" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsSmall</Data>
+            <Data name="skirtBreastsSmall" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBreastsSmall</Data>
+            <Data name="beltBreastsSmall" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBreastsSmall</Data>
+            <Data name="bagBreastsSmall" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBreastsSmall</Data>
+            <Data name="pantsBreastsSmall" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBreastsSmall</Data>
+            <Data name="shirtBreastsSmall" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsSmall</Data>
+            <Data name="neckguardBreastsSmall" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsSmall</Data>
+            <Data name="shoulderpadsBreastsSmall" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsSmall2</Data>
+            <Data name="torsoguardBreastsSmall2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsSmall2</Data>
+            <Data name="skirtBreastsSmall2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBreastsSmall2</Data>
+            <Data name="beltBreastsSmall2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBreastsSmall2</Data>
+            <Data name="bagBreastsSmall2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBreastsSmall2</Data>
+            <Data name="pantsBreastsSmall2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsBreastsSmall2</Data>
+            <Data name="shirtBreastsSmall2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsSmall2</Data>
+            <Data name="neckguardBreastsSmall2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsSmall2</Data>
+            <Data name="shoulderpadsBreastsSmall2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsTogether</Data>
+            <Data name="torsoguardBreastsTogether" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsTogether</Data>
+            <Data name="shirtBreastsTogether" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsTogether</Data>
+            <Data name="neckguardBreastsTogether" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsTogether</Data>
+            <Data name="shoulderpadsBreastsTogether" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastTopSlope</Data>
+            <Data name="torsoguardBreastTopSlope" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastTopSlope</Data>
+            <Data name="shirtBreastTopSlope" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastTopSlope</Data>
+            <Data name="neckguardBreastTopSlope" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastTopSlope</Data>
+            <Data name="shoulderpadsBreastTopSlope" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastWidth</Data>
+            <Data name="torsoguardBreastWidth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastWidth</Data>
+            <Data name="shirtBreastWidth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastWidth</Data>
+            <Data name="neckguardBreastWidth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastWidth</Data>
+            <Data name="shoulderpadsBreastWidth" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastSideShape</Data>
+            <Data name="torsoguardBreastSideShape" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastSideShape</Data>
+            <Data name="skirtBreastSideShape" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBreastSideShape</Data>
+            <Data name="beltBreastSideShape" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBreastSideShape</Data>
+            <Data name="bagBreastSideShape" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagBreastSideShape</Data>
+            <Data name="shirtBreastSideShape" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="torsoguardBreastUnderDepth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastUnderDepth</Data>
+            <Data name="skirtBreastUnderDepth" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtBreastUnderDepth</Data>
+            <Data name="beltBreastUnderDepth" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltBreastUnderDepth</Data>
+            <Data name="shirtBreastUnderDepth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BABreastsPressed_v2</Data>
+            <Data name="torsoguardBreastsPressed_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardBreastsPressed_v2</Data>
+            <Data name="shirtBreastsPressed_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtBreastsPressed_v2</Data>
+            <Data name="neckguardBreastsPressed_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardBreastsPressed_v2</Data>
+            <Data name="shoulderpadsBreastsPressed_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="skirtButt" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButt</Data>
+            <Data name="beltButt" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButt</Data>
+            <Data name="bagButt" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButt</Data>
+            <Data name="pantsButt" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButt</Data>
+            <Data name="shirtButt" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="skirtButtSaggy_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtSaggy_v2</Data>
+            <Data name="beltButtSaggy_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtSaggy_v2</Data>
+            <Data name="bagButtSaggy_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtSaggy_v2</Data>
+            <Data name="pantsButtSaggy_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtSaggy_v2</Data>
+            <Data name="shirtButtSaggy_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="torsoguardButtClassic" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardButtClassic</Data>
+            <Data name="skirtButtClassic" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtClassic</Data>
+            <Data name="beltButtClassic" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtClassic</Data>
+            <Data name="bagButtClassic" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtClassic</Data>
+            <Data name="pantsButtClassic" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtClassic</Data>
+            <Data name="shirtButtClassic" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="skirtButtCrack" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtCrack</Data>
+            <Data name="beltButtCrack" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtCrack</Data>
+            <Data name="bagButtCrack" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtCrack</Data>
+            <Data name="pantsButtCrack" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtCrack</Data>
+            <Data name="shirtButtCrack" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="torsoguardButtShape2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardButtShape2</Data>
+            <Data name="skirtButtShape2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtShape2</Data>
+            <Data name="beltButtShape2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtShape2</Data>
+            <Data name="bagButtShape2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtShape2</Data>
+            <Data name="pantsButtShape2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtShape2</Data>
+            <Data name="shirtButtShape2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="torsoguardButtSmall" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardButtSmall</Data>
+            <Data name="skirtButtSmall" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtSmall</Data>
+            <Data name="beltButtSmall" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtSmall</Data>
+            <Data name="bagButtSmall" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtSmall</Data>
+            <Data name="pantsButtSmall" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtSmall</Data>
+            <Data name="shirtButtSmall" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="skirtButtDimples" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtDimples</Data>
+            <Data name="beltButtDimples" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtDimples</Data>
+            <Data name="bagButtDimples" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtDimples</Data>
+            <Data name="pantsButtDimples" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtDimples</Data>
+            <Data name="shirtButtDimples" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="skirtButtUnderFold" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtUnderFold</Data>
+            <Data name="pantsButtUnderFold" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="skirtButtPressed_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtPressed_v2</Data>
+            <Data name="beltButtPressed_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtPressed_v2</Data>
+            <Data name="bagButtPressed_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtPressed_v2</Data>
+            <Data name="pantsButtPressed_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtPressed_v2</Data>
+            <Data name="shirtButtPressed_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="skirtButtNarrow_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtButtNarrow_v2</Data>
+            <Data name="beltButtNarrow_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltButtNarrow_v2</Data>
+            <Data name="bagButtNarrow_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagButtNarrow_v2</Data>
+            <Data name="pantsButtNarrow_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsButtNarrow_v2</Data>
+            <Data name="shirtButtNarrow_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="pantsCalfSize" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="pantsCalfSmooth" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="pantsCalfFBThicc_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAChestDepth</Data>
+            <Data name="torsoguardChestDepth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardChestDepth</Data>
+            <Data name="skirtChestDepth" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtChestDepth</Data>
+            <Data name="beltChestDepth" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltChestDepth</Data>
+            <Data name="bagChestDepth" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagChestDepth</Data>
+            <Data name="pantsChestDepth" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsChestDepth</Data>
+            <Data name="shirtChestDepth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChestDepth</Data>
+            <Data name="neckguardChestDepth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardChestDepth</Data>
+            <Data name="shoulderpadsChestDepth" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAChestWidth</Data>
+            <Data name="torsoguardChestWidth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardChestWidth</Data>
+            <Data name="skirtChestWidth" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtChestWidth</Data>
+            <Data name="beltChestWidth" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltChestWidth</Data>
+            <Data name="bagChestWidth" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagChestWidth</Data>
+            <Data name="pantsChestWidth" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsChestWidth</Data>
+            <Data name="shirtChestWidth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChestWidth</Data>
+            <Data name="neckguardChestWidth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardChestWidth</Data>
+            <Data name="shoulderpadsChestWidth" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAChubbyArms</Data>
+            <Data name="torsoguardChubbyArms" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardChubbyArms</Data>
+            <Data name="bodyChubbyArms" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyChubbyArms</Data>
+            <Data name="shirtChubbyArms" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChubbyArms</Data>
+            <Data name="neckguardChubbyArms" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardChubbyArms</Data>
+            <Data name="shoulderpadsChubbyArms" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="torsoguardChubbyButt" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardChubbyButt</Data>
+            <Data name="skirtChubbyButt" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtChubbyButt</Data>
+            <Data name="beltChubbyButt" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltChubbyButt</Data>
+            <Data name="bagChubbyButt" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagChubbyButt</Data>
+            <Data name="pantsChubbyButt" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsChubbyButt</Data>
+            <Data name="shirtChubbyButt" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="skirtChubbyLegs" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtChubbyLegs</Data>
+            <Data name="beltChubbyLegs" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltChubbyLegs</Data>
+            <Data name="bagChubbyLegs" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagChubbyLegs</Data>
+            <Data name="pantsChubbyLegs" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsChubbyLegs</Data>
+            <Data name="shirtChubbyLegs" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAChubbyWaist</Data>
+            <Data name="torsoguardChubbyWaist" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardChubbyWaist</Data>
+            <Data name="skirtChubbyWaist" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtChubbyWaist</Data>
+            <Data name="beltChubbyWaist" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltChubbyWaist</Data>
+            <Data name="bagChubbyWaist" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagChubbyWaist</Data>
+            <Data name="pantsChubbyWaist" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsChubbyWaist</Data>
+            <Data name="shirtChubbyWaist" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtChubbyWaist</Data>
+            <Data name="neckguardChubbyWaist" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardChubbyWaist</Data>
+            <Data name="shoulderpadsChubbyWaist" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="skirtCrotchBack" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtCrotchBack</Data>
+            <Data name="beltCrotchBack" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltCrotchBack</Data>
+            <Data name="bagCrotchBack" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagCrotchBack</Data>
+            <Data name="pantsCrotchBack" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCrotchBack</Data>
+            <Data name="shirtCrotchBack" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtCrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAClavicle_v2</Data>
+            <Data name="torsoguardClavicle_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardClavicle_v2</Data>
+            <Data name="shirtClavicle_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtClavicle_v2</Data>
+            <Data name="neckguardClavicle_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardClavicle_v2</Data>
+            <Data name="shoulderpadsClavicle_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BADoubleMelon</Data>
+            <Data name="torsoguardDoubleMelon" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardDoubleMelon</Data>
+            <Data name="shirtDoubleMelon" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtDoubleMelon</Data>
+            <Data name="neckguardDoubleMelon" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardDoubleMelon</Data>
+            <Data name="shoulderpadsDoubleMelon" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="3BAForearmSize" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAForearmSize</Data>
+            <Data name="bodyForearmSize" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyForearmSize</Data>
+            <Data name="shirtForearmSize" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtForearmSize</Data>
+            <Data name="shoulderpadsForearmSize" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="skirtGroin" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtGroin</Data>
+            <Data name="beltGroin" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltGroin</Data>
+            <Data name="pantsGroin" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsGroin</Data>
+            <Data name="shirtGroin" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="skirtHipBone" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHipBone</Data>
+            <Data name="beltHipBone" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHipBone</Data>
+            <Data name="bagHipBone" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagHipBone</Data>
+            <Data name="pantsHipBone" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHipBone</Data>
+            <Data name="shirtHipBone" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAHipForward</Data>
+            <Data name="torsoguardHipForward" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardHipForward</Data>
+            <Data name="skirtHipForward" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHipForward</Data>
+            <Data name="beltHipForward" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHipForward</Data>
+            <Data name="bagHipForward" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagHipForward</Data>
+            <Data name="pantsHipForward" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHipForward</Data>
+            <Data name="shirtHipForward" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="torsoguardHips" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardHips</Data>
+            <Data name="skirtHips" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHips</Data>
+            <Data name="beltHips" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHips</Data>
+            <Data name="bagHips" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagHips</Data>
+            <Data name="pantsHips" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHips</Data>
+            <Data name="shirtHips" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="torsoguardHipUpperWidth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardHipUpperWidth</Data>
+            <Data name="skirtHipUpperWidth" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHipUpperWidth</Data>
+            <Data name="beltHipUpperWidth" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHipUpperWidth</Data>
+            <Data name="bagHipUpperWidth" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagHipUpperWidth</Data>
+            <Data name="pantsHipUpperWidth" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHipUpperWidth</Data>
+            <Data name="shirtHipUpperWidth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="skirtHipCarved" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHipCarved</Data>
+            <Data name="beltHipCarved" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHipCarved</Data>
+            <Data name="pantsHipCarved" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHipCarved</Data>
+            <Data name="shirtHipCarved" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="skirtHipNarrow_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtHipNarrow_v2</Data>
+            <Data name="beltHipNarrow_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltHipNarrow_v2</Data>
+            <Data name="bagHipNarrow_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagHipNarrow_v2</Data>
+            <Data name="pantsHipNarrow_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsHipNarrow_v2</Data>
+            <Data name="shirtHipNarrow_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtHipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="pantsKneeHeight" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="pantsKneeShape" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="pantsKneeTogether_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="skirtLegShapeClassic" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLegShapeClassic</Data>
+            <Data name="pantsLegShapeClassic" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="skirtLegsThin" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLegsThin</Data>
+            <Data name="pantsLegsThin" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="torsoguardMuscleAbs" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMuscleAbs</Data>
+            <Data name="skirtMuscleAbs" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleAbs</Data>
+            <Data name="beltMuscleAbs" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleAbs</Data>
+            <Data name="pantsMuscleAbs" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleAbs</Data>
+            <Data name="shirtMuscleAbs" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAMuscleArms</Data>
+            <Data name="torsoguardMuscleArms" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMuscleArms</Data>
+            <Data name="bodyMuscleArms" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyMuscleArms</Data>
+            <Data name="shirtMuscleArms" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleArms</Data>
+            <Data name="neckguardMuscleArms" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardMuscleArms</Data>
+            <Data name="shoulderpadsMuscleArms" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="skirtMuscleButt" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleButt</Data>
+            <Data name="beltMuscleButt" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleButt</Data>
+            <Data name="bagMuscleButt" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagMuscleButt</Data>
+            <Data name="pantsMuscleButt" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleButt</Data>
+            <Data name="shirtMuscleButt" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="skirtMuscleLegs" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleLegs</Data>
+            <Data name="beltMuscleLegs" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleLegs</Data>
+            <Data name="pantsMuscleLegs" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAMusclePecs</Data>
+            <Data name="torsoguardMusclePecs" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMusclePecs</Data>
+            <Data name="shirtMusclePecs" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMusclePecs</Data>
+            <Data name="neckguardMusclePecs" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardMusclePecs</Data>
+            <Data name="shoulderpadsMusclePecs" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsMusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAMuscleBack_v2</Data>
+            <Data name="torsoguardMuscleBack_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMuscleBack_v2</Data>
+            <Data name="skirtMuscleBack_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleBack_v2</Data>
+            <Data name="beltMuscleBack_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleBack_v2</Data>
+            <Data name="bagMuscleBack_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagMuscleBack_v2</Data>
+            <Data name="pantsMuscleBack_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleBack_v2</Data>
+            <Data name="shirtMuscleBack_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleBack_v2</Data>
+            <Data name="neckguardMuscleBack_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardMuscleBack_v2</Data>
+            <Data name="shoulderpadsMuscleBack_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsMuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardMuscleMoreAbs_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMuscleMoreAbs_v2</Data>
+            <Data name="skirtMuscleMoreAbs_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleMoreAbs_v2</Data>
+            <Data name="beltMuscleMoreAbs_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleMoreAbs_v2</Data>
+            <Data name="bagMuscleMoreAbs_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagMuscleMoreAbs_v2</Data>
+            <Data name="pantsMuscleMoreAbs_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleMoreAbs_v2</Data>
+            <Data name="shirtMuscleMoreAbs_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="torsoguardMuscleMoreArms_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardMuscleMoreArms_v2</Data>
+            <Data name="bodyMuscleMoreArms_v2" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyMuscleMoreArms_v2</Data>
+            <Data name="shirtMuscleMoreArms_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleMoreArms_v2</Data>
+            <Data name="neckguardMuscleMoreArms_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardMuscleMoreArms_v2</Data>
+            <Data name="shoulderpadsMuscleMoreArms_v2" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="skirtMuscleMoreLegs_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtMuscleMoreLegs_v2</Data>
+            <Data name="beltMuscleMoreLegs_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltMuscleMoreLegs_v2</Data>
+            <Data name="bagMuscleMoreLegs_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagMuscleMoreLegs_v2</Data>
+            <Data name="pantsMuscleMoreLegs_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsMuscleMoreLegs_v2</Data>
+            <Data name="shirtMuscleMoreLegs_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="skirtNavelEven" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtNavelEven</Data>
+            <Data name="beltNavelEven" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltNavelEven</Data>
+            <Data name="pantsNavelEven" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsNavelEven</Data>
+            <Data name="shirtNavelEven" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANeckSeam</Data>
+            <Data name="torsoguardNeckSeam" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNeckSeam</Data>
+            <Data name="shirtNeckSeam" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNeckSeam</Data>
+            <Data name="neckguardNeckSeam" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardNeckSeam</Data>
+            <Data name="shoulderpadsNeckSeam" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsNeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="torsoguardNipBGone" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANippleDistance</Data>
+            <Data name="torsoguardNippleDistance" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleDistance</Data>
+            <Data name="shirtNippleDistance" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleDistance</Data>
+            <Data name="neckguardNippleDistance" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANippleDown</Data>
+            <Data name="torsoguardNippleDown" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleDown</Data>
+            <Data name="shirtNippleDown" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleDown</Data>
+            <Data name="neckguardNippleDown" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardNippleDown</Data>
+            <Data name="shoulderpadsNippleDown" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsNippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleLength" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleLength</Data>
+            <Data name="shirtNippleLength" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleManga" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANipplePerkiness</Data>
+            <Data name="torsoguardNipplePerkiness" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNipplePerkiness</Data>
+            <Data name="shirtNipplePerkiness" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="torsoguardNipplePerkManga" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNipplePerkManga</Data>
+            <Data name="shirtNipplePerkManga" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANippleSize</Data>
+            <Data name="torsoguardNippleSize" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleSize</Data>
+            <Data name="shirtNippleSize" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleTip" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleTip</Data>
+            <Data name="shirtNippleTip" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleTipManga" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANippleUp</Data>
+            <Data name="torsoguardNippleUp" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleUp</Data>
+            <Data name="shirtNippleUp" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleUp</Data>
+            <Data name="neckguardNippleUp" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardNippleUp</Data>
+            <Data name="shoulderpadsNippleUp" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsNippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleDip" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleCrease_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNipplePuffy_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleShy_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleThicc_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BANippleInvert_v2</Data>
+            <Data name="torsoguardNippleInvert_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleInvert_v2</Data>
+            <Data name="shirtNippleInvert_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtNippleInvert_v2</Data>
+            <Data name="neckguardNippleInvert_v2" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleSquash1_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleSquash2_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleBump_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleCrumpled_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardNippleTube_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAPregnancyBelly</Data>
+            <Data name="torsoguardPregnancyBelly" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardPregnancyBelly</Data>
+            <Data name="skirtPregnancyBelly" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtPregnancyBelly</Data>
+            <Data name="beltPregnancyBelly" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltPregnancyBelly</Data>
+            <Data name="bagPregnancyBelly" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagPregnancyBelly</Data>
+            <Data name="pantsPregnancyBelly" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsPregnancyBelly</Data>
+            <Data name="shirtPregnancyBelly" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtPregnancyBelly</Data>
+            <Data name="neckguardPregnancyBelly" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardPregnancyBelly</Data>
+            <Data name="shoulderpadsPregnancyBelly" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAPushUp</Data>
+            <Data name="torsoguardPushUp" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardPushUp</Data>
+            <Data name="shirtPushUp" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtPushUp</Data>
+            <Data name="neckguardPushUp" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardPushUp</Data>
+            <Data name="shoulderpadsPushUp" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardRibsMore_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardRibsMore_v2</Data>
+            <Data name="skirtRibsMore_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtRibsMore_v2</Data>
+            <Data name="beltRibsMore_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltRibsMore_v2</Data>
+            <Data name="bagRibsMore_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagRibsMore_v2</Data>
+            <Data name="shirtRibsMore_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtRibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="torsoguardRibsProminance" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardRibsProminance</Data>
+            <Data name="shirtRibsProminance" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="skirtRoundAss" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtRoundAss</Data>
+            <Data name="beltRoundAss" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltRoundAss</Data>
+            <Data name="bagRoundAss" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagRoundAss</Data>
+            <Data name="pantsRoundAss" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsRoundAss</Data>
+            <Data name="shirtRoundAss" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAShoulderSmooth</Data>
+            <Data name="torsoguardShoulderSmooth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardShoulderSmooth</Data>
+            <Data name="shirtShoulderSmooth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtShoulderSmooth</Data>
+            <Data name="neckguardShoulderSmooth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardShoulderSmooth</Data>
+            <Data name="shoulderpadsShoulderSmooth" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAShoulderTweak</Data>
+            <Data name="torsoguardShoulderTweak" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardShoulderTweak</Data>
+            <Data name="shirtShoulderTweak" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtShoulderTweak</Data>
+            <Data name="neckguardShoulderTweak" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardShoulderTweak</Data>
+            <Data name="shoulderpadsShoulderTweak" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAShoulderWidth</Data>
+            <Data name="torsoguardShoulderWidth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardShoulderWidth</Data>
+            <Data name="skirtShoulderWidth" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtShoulderWidth</Data>
+            <Data name="beltShoulderWidth" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltShoulderWidth</Data>
+            <Data name="bagShoulderWidth" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagShoulderWidth</Data>
+            <Data name="pantsShoulderWidth" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsShoulderWidth</Data>
+            <Data name="bodyShoulderWidth" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyShoulderWidth</Data>
+            <Data name="shirtShoulderWidth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtShoulderWidth</Data>
+            <Data name="neckguardShoulderWidth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardShoulderWidth</Data>
+            <Data name="shoulderpadsShoulderWidth" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="skirtSlimThighs" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtSlimThighs</Data>
+            <Data name="beltSlimThighs" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltSlimThighs</Data>
+            <Data name="bagSlimThighs" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagSlimThighs</Data>
+            <Data name="pantsSlimThighs" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsSlimThighs</Data>
+            <Data name="shirtSlimThighs" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtSlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BASternumDepth</Data>
+            <Data name="torsoguardSternumDepth" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardSternumDepth</Data>
+            <Data name="shirtSternumDepth" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtSternumDepth</Data>
+            <Data name="neckguardSternumDepth" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BASternumHeight</Data>
+            <Data name="torsoguardSternumHeight" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardSternumHeight</Data>
+            <Data name="beltSternumHeight" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltSternumHeight</Data>
+            <Data name="shirtSternumHeight" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtSternumHeight</Data>
+            <Data name="neckguardSternumHeight" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardSternumHeight</Data>
+            <Data name="shoulderpadsSternumHeight" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsSternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="skirtThighs" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtThighs</Data>
+            <Data name="beltThighs" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltThighs</Data>
+            <Data name="pantsThighs" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="skirtThighOutsideThicc_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtThighOutsideThicc_v2</Data>
+            <Data name="beltThighOutsideThicc_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltThighOutsideThicc_v2</Data>
+            <Data name="bagThighOutsideThicc_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagThighOutsideThicc_v2</Data>
+            <Data name="pantsThighOutsideThicc_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="skirtThighInsideThicc_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtThighInsideThicc_v2</Data>
+            <Data name="pantsThighInsideThicc_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="skirtThighFBThicc_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtThighFBThicc_v2</Data>
+            <Data name="pantsThighFBThicc_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="skirtLegSpread_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLegSpread_v2</Data>
+            <Data name="beltLegSpread_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltLegSpread_v2</Data>
+            <Data name="bagLegSpread_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagLegSpread_v2</Data>
+            <Data name="pantsLegSpread_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLegSpread_v2</Data>
+            <Data name="shirtLegSpread_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtLegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="skirtTummyTuck" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtTummyTuck</Data>
+            <Data name="beltTummyTuck" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltTummyTuck</Data>
+            <Data name="pantsTummyTuck" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsTummyTuck</Data>
+            <Data name="shirtTummyTuck" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtTummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="torsoguardUNPHip_v2" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardUNPHip_v2</Data>
+            <Data name="skirtUNPHip_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtUNPHip_v2</Data>
+            <Data name="beltUNPHip_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltUNPHip_v2</Data>
+            <Data name="bagUNPHip_v2" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagUNPHip_v2</Data>
+            <Data name="pantsUNPHip_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsUNPHip_v2</Data>
+            <Data name="shirtUNPHip_v2" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtUNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAWaist</Data>
+            <Data name="torsoguardWaist" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardWaist</Data>
+            <Data name="skirtWaist" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtWaist</Data>
+            <Data name="beltWaist" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltWaist</Data>
+            <Data name="bagWaist" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagWaist</Data>
+            <Data name="pantsWaist" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsWaist</Data>
+            <Data name="shirtWaist" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtWaist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="torsoguardWaistHeight" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardWaistHeight</Data>
+            <Data name="skirtWaistHeight" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtWaistHeight</Data>
+            <Data name="beltWaistHeight" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltWaistHeight</Data>
+            <Data name="bagWaistHeight" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagWaistHeight</Data>
+            <Data name="pantsWaistHeight" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsWaistHeight</Data>
+            <Data name="shirtWaistHeight" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAWideWaistLine</Data>
+            <Data name="torsoguardWideWaistLine" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardWideWaistLine</Data>
+            <Data name="skirtWideWaistLine" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtWideWaistLine</Data>
+            <Data name="beltWideWaistLine" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltWideWaistLine</Data>
+            <Data name="bagWideWaistLine" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagWideWaistLine</Data>
+            <Data name="pantsWideWaistLine" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsWideWaistLine</Data>
+            <Data name="shirtWideWaistLine" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtWideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="3BAWristSize" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAWristSize</Data>
+            <Data name="bodyWristSize" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyWristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="skirt7BLeg_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirt7BLeg_v2</Data>
+            <Data name="belt7BLeg_v2" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\belt7BLeg_v2</Data>
+            <Data name="pants7BLeg_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pants7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="torsoguard7B Lower" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguard7B Lower</Data>
+            <Data name="skirt7B Lower" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirt7B Lower</Data>
+            <Data name="belt7B Lower" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\belt7B Lower</Data>
+            <Data name="bag7B Lower" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bag7B Lower</Data>
+            <Data name="pants7B Lower" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pants7B Lower</Data>
+            <Data name="shirt7B Lower" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirt7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BA7B Upper</Data>
+            <Data name="torsoguard7B Upper" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguard7B Upper</Data>
+            <Data name="belt7B Upper" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\belt7B Upper</Data>
+            <Data name="bag7B Upper" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bag7B Upper</Data>
+            <Data name="body7B Upper" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\body7B Upper</Data>
+            <Data name="shirt7B Upper" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirt7B Upper</Data>
+            <Data name="neckguard7B Upper" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguard7B Upper</Data>
+            <Data name="shoulderpads7B Upper" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpads7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAVanillaSSEHi</Data>
+            <Data name="torsoguardVanillaSSEHi" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardVanillaSSEHi</Data>
+            <Data name="skirtVanillaSSEHi" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtVanillaSSEHi</Data>
+            <Data name="beltVanillaSSEHi" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltVanillaSSEHi</Data>
+            <Data name="bagVanillaSSEHi" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagVanillaSSEHi</Data>
+            <Data name="pantsVanillaSSEHi" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsVanillaSSEHi</Data>
+            <Data name="bodyVanillaSSEHi" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyVanillaSSEHi</Data>
+            <Data name="shirtVanillaSSEHi" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtVanillaSSEHi</Data>
+            <Data name="neckguardVanillaSSEHi" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardVanillaSSEHi</Data>
+            <Data name="shoulderpadsVanillaSSEHi" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAVanillaSSELo</Data>
+            <Data name="torsoguardVanillaSSELo" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardVanillaSSELo</Data>
+            <Data name="skirtVanillaSSELo" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtVanillaSSELo</Data>
+            <Data name="beltVanillaSSELo" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltVanillaSSELo</Data>
+            <Data name="bagVanillaSSELo" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagVanillaSSELo</Data>
+            <Data name="pantsVanillaSSELo" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsVanillaSSELo</Data>
+            <Data name="bodyVanillaSSELo" target="body" local="true">Sentinel Rogue Armor 3BA 2.osd\bodyVanillaSSELo</Data>
+            <Data name="shirtVanillaSSELo" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtVanillaSSELo</Data>
+            <Data name="neckguardVanillaSSELo" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardVanillaSSELo</Data>
+            <Data name="shoulderpadsVanillaSSELo" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">Sentinel Rogue Armor 3BA 2.osd\3BAOldBaseShape</Data>
+            <Data name="torsoguardOldBaseShape" target="torsoguard" local="true">Sentinel Rogue Armor 3BA 2.osd\torsoguardOldBaseShape</Data>
+            <Data name="skirtOldBaseShape" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtOldBaseShape</Data>
+            <Data name="beltOldBaseShape" target="belt" local="true">Sentinel Rogue Armor 3BA 2.osd\beltOldBaseShape</Data>
+            <Data name="bagOldBaseShape" target="bag" local="true">Sentinel Rogue Armor 3BA 2.osd\bagOldBaseShape</Data>
+            <Data name="pantsOldBaseShape" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsOldBaseShape</Data>
+            <Data name="shirtOldBaseShape" target="shirt" local="true">Sentinel Rogue Armor 3BA 2.osd\shirtOldBaseShape</Data>
+            <Data name="neckguardOldBaseShape" target="neckguard" local="true">Sentinel Rogue Armor 3BA 2.osd\neckguardOldBaseShape</Data>
+            <Data name="shoulderpadsOldBaseShape" target="shoulderpads" local="true">Sentinel Rogue Armor 3BA 2.osd\shoulderpadsOldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="skirtInnieoutie" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtInnieoutie</Data>
+            <Data name="pantsInnieoutie" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsInnieoutie</Data>
+        </Slider>
+        <Slider name="LabiaTightUp" invert="false" small="0" big="0">
+            <Data name="pantsLabiaTightUp" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaTightUp</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="skirtLabiapuffyness" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLabiapuffyness</Data>
+            <Data name="pantsLabiapuffyness" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="skirtLabiaMorePuffyness_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLabiaMorePuffyness_v2</Data>
+            <Data name="pantsLabiaMorePuffyness_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="pantsLabiaprotrude2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="skirtLabiaspread" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLabiaspread</Data>
+            <Data name="pantsLabiaspread" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaspread</Data>
+        </Slider>
+        <Slider name="LabiaCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="pantsLabiaCrumpled_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaCrumpled_v2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="skirtLabiaNeat_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLabiaNeat_v2</Data>
+            <Data name="pantsLabiaNeat_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="skirtLabiaBulgogi_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtLabiaBulgogi_v2</Data>
+            <Data name="pantsLabiaBulgogi_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsLabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="VaginaHole" invert="false" small="0" big="0">
+            <Data name="pantsVaginaHole" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsVaginaHole</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="skirtCutepuffyness" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtCutepuffyness</Data>
+            <Data name="pantsCutepuffyness" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="skirtCBPC" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtCBPC</Data>
+            <Data name="pantsCBPC" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="skirtCrotchGap" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtCrotchGap</Data>
+            <Data name="pantsCrotchGap" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="skirtAnalLoose_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtAnalLoose_v2</Data>
+            <Data name="pantsAnalLoose_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="skirtAnalPosition_v2" target="skirt" local="true">Sentinel Rogue Armor 3BA 2.osd\skirtAnalPosition_v2</Data>
+            <Data name="pantsAnalPosition_v2" target="pants" local="true">Sentinel Rogue Armor 3BA 2.osd\pantsAnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

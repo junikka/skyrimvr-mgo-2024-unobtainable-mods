@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderPresets>
+    <Preset name="HIMBO Five" set="HIMBO Body - Vanilla High Poly Nevernude">
+        <Group name="HIMBO"/>
+        <SetSlider name="ArmsBiceps" size="big" value="88"/>
+        <SetSlider name="ArmsBiceps" size="small" value="16"/>
+        <SetSlider name="ArmsBicepsBack" size="big" value="74"/>
+        <SetSlider name="ArmsDelts" size="big" value="29"/>
+        <SetSlider name="ArmsDelts" size="small" value="54"/>
+        <SetSlider name="ArmsDeltsLower" size="big" value="86"/>
+        <SetSlider name="ArmsDeltsShape" size="big" value="100"/>
+        <SetSlider name="ArmsFore" size="big" value="87"/>
+        <SetSlider name="ArmsFore" size="small" value="87"/>
+        <SetSlider name="ArmsShoulders" size="small" value="47"/>
+        <SetSlider name="ArmsSide" size="big" value="63"/>
+        <SetSlider name="ArmsTrapsMeat" size="big" value="100"/>
+        <SetSlider name="ArmsTrapsMeat" size="small" value="89"/>
+        <SetSlider name="ArmsTrapsPush" size="big" value="20"/>
+        <SetSlider name="ArmsTrapsValleys" size="big" value="100"/>
+        <SetSlider name="ButtBooty" size="big" value="36"/>
+        <SetSlider name="ButtBooty" size="small" value="36"/>
+        <SetSlider name="ButtRoundy" size="big" value="6"/>
+        <SetSlider name="ButtRoundy" size="small" value="6"/>
+        <SetSlider name="ButtSaggy" size="big" value="5"/>
+        <SetSlider name="ButtSaggy" size="small" value="4"/>
+        <SetSlider name="Chubby" size="big" value="14"/>
+        <SetSlider name="Chubby" size="small" value="14"/>
+        <SetSlider name="Lean" size="small" value="45"/>
+        <SetSlider name="LegsCalfSize" size="big" value="26"/>
+        <SetSlider name="LegsCalfSize" size="small" value="26"/>
+        <SetSlider name="LegsCalfWidth" size="big" value="39"/>
+        <SetSlider name="LegsCalfWidth" size="small" value="39"/>
+        <SetSlider name="LegsChubby" size="big" value="77"/>
+        <SetSlider name="LegsChubby" size="small" value="37"/>
+        <SetSlider name="LegsThigh" size="big" value="30"/>
+        <SetSlider name="LegsThigh" size="small" value="9"/>
+        <SetSlider name="LegsThighUpperSide" size="big" value="36"/>
+        <SetSlider name="Muscle" size="big" value="69"/>
+        <SetSlider name="Muscle" size="small" value="100"/>
+        <SetSlider name="NipsAreola" size="small" value="100"/>
+        <SetSlider name="NipsPuffy" size="small" value="100"/>
+        <SetSlider name="PecsMass" size="small" value="61"/>
+        <SetSlider name="PecsSize" size="small" value="28"/>
+        <SetSlider name="PecsWidth" size="small" value="56"/>
+        <SetSlider name="TorsoBackShape" size="big" value="47"/>
+        <SetSlider name="TorsoBackShape" size="small" value="65"/>
+        <SetSlider name="TorsoHip" size="big" value="40"/>
+        <SetSlider name="TorsoHip" size="small" value="3"/>
+        <SetSlider name="TorsoHipLarge" size="big" value="54"/>
+        <SetSlider name="TorsoMass" size="big" value="40"/>
+        <SetSlider name="TorsoMass" size="small" value="40"/>
+        <SetSlider name="TorsoShoulderInc" size="big" value="74"/>
+        <SetSlider name="TorsoVLine" size="big" value="100"/>
+        <SetSlider name="TorsoVLine" size="small" value="100"/>
+        <SetSlider name="TorsoWidth" size="big" value="4"/>
+        <SetSlider name="TorsoWidth" size="small" value="4"/>
+    </Preset>
+</SliderPresets>

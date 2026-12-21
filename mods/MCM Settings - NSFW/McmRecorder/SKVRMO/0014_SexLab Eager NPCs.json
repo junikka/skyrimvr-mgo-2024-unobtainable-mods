@@ -1,0 +1,8 @@
+[
+  {
+    "Mod": "SexLab Eager NPCs",
+    "option": "$SLEN_MODENABLED",
+    "page": "$SLEN_GENERAL",
+    "toggle": "on"
+  }
+]

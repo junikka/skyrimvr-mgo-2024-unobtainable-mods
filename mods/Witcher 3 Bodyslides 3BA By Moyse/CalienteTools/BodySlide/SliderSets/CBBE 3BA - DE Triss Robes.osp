@@ -1,0 +1,948 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="CBBE 3BA - DE Triss Robes">
+        <DataFolder>CBBE 3BA - DE Triss Robes</DataFolder>
+        <SourceFile>CBBE 3BA - DE Triss Robes.nif</SourceFile>
+        <OutputPath>meshes\zzjay\Triss\TW3 default</OutputPath>
+        <OutputFile GenWeights="true">TrissHood</OutputFile>
+        <Shape target="3BA" DataFolder="DE Triss Robes">3BA</Shape>
+        <Shape target="Arms">Arms</Shape>
+        <Shape target="Hood">Hood</Shape>
+        <Shape target="Legs">Legs</Shape>
+        <Shape target="Metal">Metal</Shape>
+        <Shape target="MetalPins">MetalPins</Shape>
+        <Shape target="Pants">Pants</Shape>
+        <Shape target="Sleeve">Sleeve</Shape>
+        <Shape target="Torso">Torso</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAArmpitShape_v2</Data>
+            <Data name="TorsoArmpitShape_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoArmpitShape_v2</Data>
+            <Data name="MetalPinsArmpitShape_v2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsArmpitShape_v2</Data>
+            <Data name="MetalArmpitShape_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalArmpitShape_v2</Data>
+            <Data name="SleeveArmpitShape_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveArmpitShape_v2</Data>
+            <Data name="HoodArmpitShape_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="3BAAnkleSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAAnkleSize</Data>
+            <Data name="PantsAnkleSize" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsAnkleSize</Data>
+            <Data name="LegsAnkleSize" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="3BAAppleCheeks" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAAppleCheeks</Data>
+            <Data name="PantsAppleCheeks" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsAppleCheeks</Data>
+            <Data name="TorsoAppleCheeks" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoAppleCheeks</Data>
+            <Data name="MetalAppleCheeks" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalAppleCheeks</Data>
+            <Data name="HoodAppleCheeks" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodAppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaSize" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAreolaSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAAreolaSize</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAAreolaPull_v2</Data>
+            <Data name="TorsoAreolaPull_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoAreolaPull_v2</Data>
+            <Data name="SleeveAreolaPull_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveAreolaPull_v2</Data>
+            <Data name="HoodAreolaPull_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAArms</Data>
+            <Data name="ArmsArms" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsArms</Data>
+            <Data name="TorsoArms" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoArms</Data>
+            <Data name="MetalPinsArms" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsArms</Data>
+            <Data name="SleeveArms" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveArms</Data>
+            <Data name="HoodArms" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABack</Data>
+            <Data name="PantsBack" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBack</Data>
+            <Data name="TorsoBack" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBack</Data>
+            <Data name="MetalPinsBack" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBack</Data>
+            <Data name="MetalBack" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBack</Data>
+            <Data name="SleeveBack" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBack</Data>
+            <Data name="HoodBack" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBack</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="3BABackArch" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABackArch</Data>
+            <Data name="PantsBackArch" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBackArch</Data>
+            <Data name="TorsoBackArch" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBackArch</Data>
+            <Data name="MetalBackArch" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBackArch</Data>
+            <Data name="SleeveBackArch" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBackArch</Data>
+            <Data name="HoodBackArch" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="3BABackValley_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABackValley_v2</Data>
+            <Data name="TorsoBackValley_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBackValley_v2</Data>
+            <Data name="SleeveBackValley_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBackValley_v2</Data>
+            <Data name="HoodBackValley_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="3BABackWing_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABackWing_v2</Data>
+            <Data name="TorsoBackWing_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBackWing_v2</Data>
+            <Data name="SleeveBackWing_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBackWing_v2</Data>
+            <Data name="HoodBackWing_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="3BABelly" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABelly</Data>
+            <Data name="PantsBelly" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBelly</Data>
+            <Data name="TorsoBelly" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBelly</Data>
+            <Data name="MetalBelly" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBelly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontUpFat_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABellyFrontUpFat_v2</Data>
+            <Data name="TorsoBellyFrontUpFat_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBellyFrontUpFat_v2</Data>
+            <Data name="MetalBellyFrontUpFat_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontDownFat_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABellyFrontDownFat_v2</Data>
+            <Data name="PantsBellyFrontDownFat_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBellyFrontDownFat_v2</Data>
+            <Data name="TorsoBellyFrontDownFat_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBellyFrontDownFat_v2</Data>
+            <Data name="MetalBellyFrontDownFat_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideUpFat_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABellySideUpFat_v2</Data>
+            <Data name="TorsoBellySideUpFat_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBellySideUpFat_v2</Data>
+            <Data name="MetalBellySideUpFat_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideDownFat_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABellySideDownFat_v2</Data>
+            <Data name="TorsoBellySideDownFat_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBellySideDownFat_v2</Data>
+            <Data name="MetalBellySideDownFat_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyUnder_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABellyUnder_v2</Data>
+            <Data name="PantsBellyUnder_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBellyUnder_v2</Data>
+            <Data name="TorsoBellyUnder_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBellyUnder_v2</Data>
+            <Data name="MetalBellyUnder_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="3BABigBelly" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABigBelly</Data>
+            <Data name="PantsBigBelly" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBigBelly</Data>
+            <Data name="TorsoBigBelly" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBigBelly</Data>
+            <Data name="MetalBigBelly" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="3BABigButt" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABigButt</Data>
+            <Data name="PantsBigButt" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBigButt</Data>
+            <Data name="TorsoBigButt" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBigButt</Data>
+            <Data name="MetalBigButt" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABigTorso</Data>
+            <Data name="PantsBigTorso" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBigTorso</Data>
+            <Data name="ArmsBigTorso" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsBigTorso</Data>
+            <Data name="TorsoBigTorso" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBigTorso</Data>
+            <Data name="MetalPinsBigTorso" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBigTorso</Data>
+            <Data name="MetalBigTorso" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBigTorso</Data>
+            <Data name="SleeveBigTorso" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBigTorso</Data>
+            <Data name="HoodBigTorso" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastCenter</Data>
+            <Data name="TorsoBreastCenter" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastCenter</Data>
+            <Data name="MetalPinsBreastCenter" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastCenter</Data>
+            <Data name="MetalBreastCenter" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastCenter</Data>
+            <Data name="SleeveBreastCenter" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastCenter</Data>
+            <Data name="HoodBreastCenter" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="3BABreastCenterBig" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastCenterBig</Data>
+            <Data name="TorsoBreastCenterBig" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastCenterBig</Data>
+            <Data name="HoodBreastCenterBig" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastCleavage</Data>
+            <Data name="TorsoBreastCleavage" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastCleavage</Data>
+            <Data name="MetalBreastCleavage" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastCleavage</Data>
+            <Data name="SleeveBreastCleavage" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastCleavage</Data>
+            <Data name="HoodBreastCleavage" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsConverage_v2</Data>
+            <Data name="TorsoBreastsConverage_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsConverage_v2</Data>
+            <Data name="MetalPinsBreastsConverage_v2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsConverage_v2</Data>
+            <Data name="MetalBreastsConverage_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsConverage_v2</Data>
+            <Data name="SleeveBreastsConverage_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsConverage_v2</Data>
+            <Data name="HoodBreastsConverage_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastFlatness2</Data>
+            <Data name="TorsoBreastFlatness2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastFlatness2</Data>
+            <Data name="MetalPinsBreastFlatness2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastFlatness2</Data>
+            <Data name="MetalBreastFlatness2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastFlatness2</Data>
+            <Data name="SleeveBreastFlatness2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastFlatness2</Data>
+            <Data name="HoodBreastFlatness2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastFlatness</Data>
+            <Data name="TorsoBreastFlatness" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastFlatness</Data>
+            <Data name="MetalPinsBreastFlatness" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastFlatness</Data>
+            <Data name="MetalBreastFlatness" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastFlatness</Data>
+            <Data name="SleeveBreastFlatness" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastFlatness</Data>
+            <Data name="HoodBreastFlatness" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastGravity2</Data>
+            <Data name="TorsoBreastGravity2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastGravity2</Data>
+            <Data name="MetalPinsBreastGravity2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastGravity2</Data>
+            <Data name="MetalBreastGravity2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastGravity2</Data>
+            <Data name="SleeveBreastGravity2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastGravity2</Data>
+            <Data name="HoodBreastGravity2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastHeight</Data>
+            <Data name="TorsoBreastHeight" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastHeight</Data>
+            <Data name="MetalPinsBreastHeight" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastHeight</Data>
+            <Data name="MetalBreastHeight" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastHeight</Data>
+            <Data name="SleeveBreastHeight" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastHeight</Data>
+            <Data name="HoodBreastHeight" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastPerkiness</Data>
+            <Data name="TorsoBreastPerkiness" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastPerkiness</Data>
+            <Data name="MetalBreastPerkiness" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastPerkiness</Data>
+            <Data name="SleeveBreastPerkiness" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastPerkiness</Data>
+            <Data name="HoodBreastPerkiness" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreasts</Data>
+            <Data name="TorsoBreasts" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreasts</Data>
+            <Data name="MetalPinsBreasts" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreasts</Data>
+            <Data name="MetalBreasts" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreasts</Data>
+            <Data name="SleeveBreasts" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreasts</Data>
+            <Data name="HoodBreasts" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsFantasy</Data>
+            <Data name="TorsoBreastsFantasy" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsFantasy</Data>
+            <Data name="MetalPinsBreastsFantasy" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsFantasy</Data>
+            <Data name="MetalBreastsFantasy" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsFantasy</Data>
+            <Data name="SleeveBreastsFantasy" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsFantasy</Data>
+            <Data name="HoodBreastsFantasy" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsGone</Data>
+            <Data name="TorsoBreastsGone" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsGone</Data>
+            <Data name="MetalPinsBreastsGone" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsGone</Data>
+            <Data name="MetalBreastsGone" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsGone</Data>
+            <Data name="SleeveBreastsGone" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsGone</Data>
+            <Data name="HoodBreastsGone" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsNewSH</Data>
+            <Data name="TorsoBreastsNewSH" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsNewSH</Data>
+            <Data name="MetalPinsBreastsNewSH" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsNewSH</Data>
+            <Data name="MetalBreastsNewSH" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsNewSH</Data>
+            <Data name="SleeveBreastsNewSH" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsNewSH</Data>
+            <Data name="HoodBreastsNewSH" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="TorsoBreastsNewSHSymmetry" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsNewSHSymmetry</Data>
+            <Data name="MetalPinsBreastsNewSHSymmetry" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsNewSHSymmetry</Data>
+            <Data name="MetalBreastsNewSHSymmetry" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsNewSHSymmetry</Data>
+            <Data name="SleeveBreastsNewSHSymmetry" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsNewSHSymmetry</Data>
+            <Data name="HoodBreastsNewSHSymmetry" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsSmall</Data>
+            <Data name="PantsBreastsSmall" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBreastsSmall</Data>
+            <Data name="TorsoBreastsSmall" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsSmall</Data>
+            <Data name="MetalPinsBreastsSmall" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsSmall</Data>
+            <Data name="MetalBreastsSmall" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsSmall</Data>
+            <Data name="SleeveBreastsSmall" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsSmall</Data>
+            <Data name="HoodBreastsSmall" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsSmall2</Data>
+            <Data name="PantsBreastsSmall2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsBreastsSmall2</Data>
+            <Data name="TorsoBreastsSmall2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsSmall2</Data>
+            <Data name="MetalPinsBreastsSmall2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsSmall2</Data>
+            <Data name="MetalBreastsSmall2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsSmall2</Data>
+            <Data name="SleeveBreastsSmall2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsSmall2</Data>
+            <Data name="HoodBreastsSmall2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsTogether</Data>
+            <Data name="TorsoBreastsTogether" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsTogether</Data>
+            <Data name="MetalPinsBreastsTogether" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastsTogether</Data>
+            <Data name="MetalBreastsTogether" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsTogether</Data>
+            <Data name="SleeveBreastsTogether" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsTogether</Data>
+            <Data name="HoodBreastsTogether" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastTopSlope</Data>
+            <Data name="TorsoBreastTopSlope" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastTopSlope</Data>
+            <Data name="MetalPinsBreastTopSlope" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastTopSlope</Data>
+            <Data name="MetalBreastTopSlope" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastTopSlope</Data>
+            <Data name="SleeveBreastTopSlope" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastTopSlope</Data>
+            <Data name="HoodBreastTopSlope" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastWidth</Data>
+            <Data name="TorsoBreastWidth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastWidth</Data>
+            <Data name="MetalPinsBreastWidth" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastWidth</Data>
+            <Data name="MetalBreastWidth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastWidth</Data>
+            <Data name="SleeveBreastWidth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastWidth</Data>
+            <Data name="HoodBreastWidth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastSideShape</Data>
+            <Data name="TorsoBreastSideShape" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastSideShape</Data>
+            <Data name="MetalPinsBreastSideShape" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsBreastSideShape</Data>
+            <Data name="MetalBreastSideShape" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastSideShape</Data>
+            <Data name="SleeveBreastSideShape" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastSideShape</Data>
+            <Data name="HoodBreastSideShape" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="3BABreastUnderDepth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastUnderDepth</Data>
+            <Data name="TorsoBreastUnderDepth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastUnderDepth</Data>
+            <Data name="MetalBreastUnderDepth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BABreastsPressed_v2</Data>
+            <Data name="TorsoBreastsPressed_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoBreastsPressed_v2</Data>
+            <Data name="MetalBreastsPressed_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalBreastsPressed_v2</Data>
+            <Data name="SleeveBreastsPressed_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveBreastsPressed_v2</Data>
+            <Data name="HoodBreastsPressed_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="3BAButt" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAButt</Data>
+            <Data name="PantsButt" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButt</Data>
+            <Data name="TorsoButt" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButt</Data>
+            <Data name="MetalButt" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="PantsButtSaggy_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtSaggy_v2</Data>
+            <Data name="TorsoButtSaggy_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="3BAButtClassic" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAButtClassic</Data>
+            <Data name="PantsButtClassic" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtClassic</Data>
+            <Data name="TorsoButtClassic" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtClassic</Data>
+            <Data name="MetalButtClassic" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButtClassic</Data>
+            <Data name="SleeveButtClassic" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveButtClassic</Data>
+            <Data name="HoodButtClassic" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="PantsButtCrack" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtCrack</Data>
+            <Data name="TorsoButtCrack" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="3BAButtShape2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAButtShape2</Data>
+            <Data name="PantsButtShape2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtShape2</Data>
+            <Data name="TorsoButtShape2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtShape2</Data>
+            <Data name="MetalButtShape2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButtShape2</Data>
+            <Data name="SleeveButtShape2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveButtShape2</Data>
+            <Data name="HoodButtShape2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="3BAButtSmall" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAButtSmall</Data>
+            <Data name="PantsButtSmall" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtSmall</Data>
+            <Data name="TorsoButtSmall" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtSmall</Data>
+            <Data name="MetalButtSmall" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="TorsoButtDimples" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="PantsButtUnderFold" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="PantsButtPressed_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtPressed_v2</Data>
+            <Data name="TorsoButtPressed_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtPressed_v2</Data>
+            <Data name="MetalButtPressed_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="PantsButtNarrow_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsButtNarrow_v2</Data>
+            <Data name="TorsoButtNarrow_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoButtNarrow_v2</Data>
+            <Data name="MetalButtNarrow_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="3BACalfSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BACalfSize</Data>
+            <Data name="PantsCalfSize" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCalfSize</Data>
+            <Data name="LegsCalfSize" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="3BACalfSmooth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BACalfSmooth</Data>
+            <Data name="PantsCalfSmooth" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCalfSmooth</Data>
+            <Data name="LegsCalfSmooth" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BACalfFBThicc_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BACalfFBThicc_v2</Data>
+            <Data name="PantsCalfFBThicc_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCalfFBThicc_v2</Data>
+            <Data name="LegsCalfFBThicc_v2" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChestDepth</Data>
+            <Data name="PantsChestDepth" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsChestDepth</Data>
+            <Data name="TorsoChestDepth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChestDepth</Data>
+            <Data name="MetalPinsChestDepth" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsChestDepth</Data>
+            <Data name="MetalChestDepth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChestDepth</Data>
+            <Data name="SleeveChestDepth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveChestDepth</Data>
+            <Data name="HoodChestDepth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChestWidth</Data>
+            <Data name="TorsoChestWidth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChestWidth</Data>
+            <Data name="MetalPinsChestWidth" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsChestWidth</Data>
+            <Data name="MetalChestWidth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChestWidth</Data>
+            <Data name="SleeveChestWidth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveChestWidth</Data>
+            <Data name="HoodChestWidth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChubbyArms</Data>
+            <Data name="ArmsChubbyArms" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsChubbyArms</Data>
+            <Data name="TorsoChubbyArms" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChubbyArms</Data>
+            <Data name="MetalPinsChubbyArms" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsChubbyArms</Data>
+            <Data name="MetalChubbyArms" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChubbyArms</Data>
+            <Data name="SleeveChubbyArms" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveChubbyArms</Data>
+            <Data name="HoodChubbyArms" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="3BAChubbyButt" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChubbyButt</Data>
+            <Data name="PantsChubbyButt" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsChubbyButt</Data>
+            <Data name="TorsoChubbyButt" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChubbyButt</Data>
+            <Data name="MetalChubbyButt" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChubbyButt</Data>
+            <Data name="SleeveChubbyButt" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveChubbyButt</Data>
+            <Data name="HoodChubbyButt" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="3BAChubbyLegs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChubbyLegs</Data>
+            <Data name="PantsChubbyLegs" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsChubbyLegs</Data>
+            <Data name="LegsChubbyLegs" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsChubbyLegs</Data>
+            <Data name="TorsoChubbyLegs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChubbyLegs</Data>
+            <Data name="MetalChubbyLegs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAChubbyWaist</Data>
+            <Data name="PantsChubbyWaist" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsChubbyWaist</Data>
+            <Data name="TorsoChubbyWaist" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoChubbyWaist</Data>
+            <Data name="MetalPinsChubbyWaist" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsChubbyWaist</Data>
+            <Data name="MetalChubbyWaist" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalChubbyWaist</Data>
+            <Data name="SleeveChubbyWaist" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveChubbyWaist</Data>
+            <Data name="HoodChubbyWaist" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="3BACrotchBack" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BACrotchBack</Data>
+            <Data name="PantsCrotchBack" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCrotchBack</Data>
+            <Data name="TorsoCrotchBack" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoCrotchBack</Data>
+            <Data name="MetalCrotchBack" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalCrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAClavicle_v2</Data>
+            <Data name="TorsoClavicle_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoClavicle_v2</Data>
+            <Data name="SleeveClavicle_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveClavicle_v2</Data>
+            <Data name="HoodClavicle_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BADoubleMelon</Data>
+            <Data name="TorsoDoubleMelon" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoDoubleMelon</Data>
+            <Data name="MetalPinsDoubleMelon" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsDoubleMelon</Data>
+            <Data name="MetalDoubleMelon" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalDoubleMelon</Data>
+            <Data name="SleeveDoubleMelon" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveDoubleMelon</Data>
+            <Data name="HoodDoubleMelon" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="3BAForearmSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAForearmSize</Data>
+            <Data name="ArmsForearmSize" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsForearmSize</Data>
+            <Data name="TorsoForearmSize" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoForearmSize</Data>
+            <Data name="MetalPinsForearmSize" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsForearmSize</Data>
+            <Data name="SleeveForearmSize" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="3BAGroin" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAGroin</Data>
+            <Data name="PantsGroin" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsGroin</Data>
+            <Data name="TorsoGroin" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoGroin</Data>
+            <Data name="MetalGroin" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="3BAHipBone" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHipBone</Data>
+            <Data name="PantsHipBone" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHipBone</Data>
+            <Data name="TorsoHipBone" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHipBone</Data>
+            <Data name="MetalHipBone" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHipForward</Data>
+            <Data name="PantsHipForward" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHipForward</Data>
+            <Data name="TorsoHipForward" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHipForward</Data>
+            <Data name="MetalPinsHipForward" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsHipForward</Data>
+            <Data name="MetalHipForward" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHipForward</Data>
+            <Data name="SleeveHipForward" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveHipForward</Data>
+            <Data name="HoodHipForward" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="3BAHips" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHips</Data>
+            <Data name="PantsHips" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHips</Data>
+            <Data name="TorsoHips" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHips</Data>
+            <Data name="MetalHips" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="3BAHipUpperWidth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHipUpperWidth</Data>
+            <Data name="PantsHipUpperWidth" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHipUpperWidth</Data>
+            <Data name="TorsoHipUpperWidth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHipUpperWidth</Data>
+            <Data name="MetalHipUpperWidth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="3BAHipCarved" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHipCarved</Data>
+            <Data name="PantsHipCarved" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHipCarved</Data>
+            <Data name="TorsoHipCarved" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHipCarved</Data>
+            <Data name="MetalHipCarved" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="3BAHipNarrow_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAHipNarrow_v2</Data>
+            <Data name="PantsHipNarrow_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsHipNarrow_v2</Data>
+            <Data name="TorsoHipNarrow_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoHipNarrow_v2</Data>
+            <Data name="MetalHipNarrow_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalHipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="3BAKneeHeight" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAKneeHeight</Data>
+            <Data name="PantsKneeHeight" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsKneeHeight</Data>
+            <Data name="LegsKneeHeight" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="3BAKneeShape" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAKneeShape</Data>
+            <Data name="PantsKneeShape" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsKneeShape</Data>
+            <Data name="LegsKneeShape" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="3BAKneeTogether_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAKneeTogether_v2</Data>
+            <Data name="PantsKneeTogether_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="3BALegShapeClassic" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BALegShapeClassic</Data>
+            <Data name="PantsLegShapeClassic" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLegShapeClassic</Data>
+            <Data name="LegsLegShapeClassic" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="3BALegsThin" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BALegsThin</Data>
+            <Data name="PantsLegsThin" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLegsThin</Data>
+            <Data name="LegsLegsThin" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsLegsThin</Data>
+            <Data name="TorsoLegsThin" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoLegsThin</Data>
+            <Data name="MetalLegsThin" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleAbs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleAbs</Data>
+            <Data name="PantsMuscleAbs" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsMuscleAbs</Data>
+            <Data name="TorsoMuscleAbs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleAbs</Data>
+            <Data name="MetalMuscleAbs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleArms</Data>
+            <Data name="ArmsMuscleArms" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsMuscleArms</Data>
+            <Data name="TorsoMuscleArms" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleArms</Data>
+            <Data name="MetalPinsMuscleArms" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsMuscleArms</Data>
+            <Data name="MetalMuscleArms" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleArms</Data>
+            <Data name="SleeveMuscleArms" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveMuscleArms</Data>
+            <Data name="HoodMuscleArms" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="PantsMuscleButt" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsMuscleButt</Data>
+            <Data name="TorsoMuscleButt" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleButt</Data>
+            <Data name="MetalMuscleButt" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleLegs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleLegs</Data>
+            <Data name="PantsMuscleLegs" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsMuscleLegs</Data>
+            <Data name="TorsoMuscleLegs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleLegs</Data>
+            <Data name="MetalMuscleLegs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMusclePecs</Data>
+            <Data name="TorsoMusclePecs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMusclePecs</Data>
+            <Data name="MetalMusclePecs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMusclePecs</Data>
+            <Data name="SleeveMusclePecs" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveMusclePecs</Data>
+            <Data name="HoodMusclePecs" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodMusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleBack_v2</Data>
+            <Data name="TorsoMuscleBack_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleBack_v2</Data>
+            <Data name="MetalPinsMuscleBack_v2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsMuscleBack_v2</Data>
+            <Data name="MetalMuscleBack_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleBack_v2</Data>
+            <Data name="SleeveMuscleBack_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveMuscleBack_v2</Data>
+            <Data name="HoodMuscleBack_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodMuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreAbs_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleMoreAbs_v2</Data>
+            <Data name="PantsMuscleMoreAbs_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsMuscleMoreAbs_v2</Data>
+            <Data name="TorsoMuscleMoreAbs_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleMoreAbs_v2</Data>
+            <Data name="MetalMuscleMoreAbs_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="ArmsMuscleMoreArms_v2" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsMuscleMoreArms_v2</Data>
+            <Data name="TorsoMuscleMoreArms_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleMoreArms_v2</Data>
+            <Data name="MetalPinsMuscleMoreArms_v2" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsMuscleMoreArms_v2</Data>
+            <Data name="SleeveMuscleMoreArms_v2" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveMuscleMoreArms_v2</Data>
+            <Data name="HoodMuscleMoreArms_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreLegs_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAMuscleMoreLegs_v2</Data>
+            <Data name="PantsMuscleMoreLegs_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsMuscleMoreLegs_v2</Data>
+            <Data name="LegsMuscleMoreLegs_v2" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsMuscleMoreLegs_v2</Data>
+            <Data name="TorsoMuscleMoreLegs_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoMuscleMoreLegs_v2</Data>
+            <Data name="MetalMuscleMoreLegs_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="3BANavelEven" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANavelEven</Data>
+            <Data name="TorsoNavelEven" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNavelEven</Data>
+            <Data name="MetalNavelEven" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalNavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANeckSeam</Data>
+            <Data name="TorsoNeckSeam" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNeckSeam</Data>
+            <Data name="SleeveNeckSeam" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveNeckSeam</Data>
+            <Data name="HoodNeckSeam" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="3BANipBGone" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANipBGone</Data>
+            <Data name="TorsoNipBGone" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleDistance</Data>
+            <Data name="TorsoNippleDistance" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleDistance</Data>
+            <Data name="SleeveNippleDistance" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveNippleDistance</Data>
+            <Data name="HoodNippleDistance" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleDown</Data>
+            <Data name="TorsoNippleDown" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleDown</Data>
+            <Data name="MetalNippleDown" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalNippleDown</Data>
+            <Data name="SleeveNippleDown" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveNippleDown</Data>
+            <Data name="HoodNippleDown" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="3BANippleLength" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleLength</Data>
+            <Data name="TorsoNippleLength" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleLength</Data>
+            <Data name="SleeveNippleLength" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveNippleLength</Data>
+            <Data name="HoodNippleLength" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="3BANippleManga" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleManga</Data>
+            <Data name="TorsoNippleManga" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANipplePerkiness</Data>
+            <Data name="TorsoNipplePerkiness" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNipplePerkiness</Data>
+            <Data name="HoodNipplePerkiness" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkManga" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANipplePerkManga</Data>
+            <Data name="TorsoNipplePerkManga" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleSize</Data>
+            <Data name="TorsoNippleSize" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleSize</Data>
+            <Data name="HoodNippleSize" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="3BANippleTip" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleTip</Data>
+            <Data name="TorsoNippleTip" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleTip</Data>
+            <Data name="HoodNippleTip" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="3BANippleTipManga" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleTipManga</Data>
+            <Data name="TorsoNippleTipManga" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleUp</Data>
+            <Data name="TorsoNippleUp" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleUp</Data>
+            <Data name="SleeveNippleUp" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveNippleUp</Data>
+            <Data name="HoodNippleUp" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="3BANippleDip" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleDip</Data>
+            <Data name="TorsoNippleDip" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrease_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleCrease_v2</Data>
+            <Data name="TorsoNippleCrease_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="3BANipplePuffy_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANipplePuffy_v2</Data>
+            <Data name="TorsoNipplePuffy_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleShy_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleShy_v2</Data>
+            <Data name="TorsoNippleShy_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleThicc_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleThicc_v2</Data>
+            <Data name="TorsoNippleThicc_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleInvert_v2</Data>
+            <Data name="TorsoNippleInvert_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleInvert_v2</Data>
+            <Data name="HoodNippleInvert_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash1_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleSquash1_v2</Data>
+            <Data name="TorsoNippleSquash1_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash2_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleSquash2_v2</Data>
+            <Data name="TorsoNippleSquash2_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleBump_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleBump_v2</Data>
+            <Data name="TorsoNippleBump_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrumpled_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleCrumpled_v2</Data>
+            <Data name="TorsoNippleCrumpled_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleTube_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BANippleTube_v2</Data>
+            <Data name="TorsoNippleTube_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAPregnancyBelly</Data>
+            <Data name="PantsPregnancyBelly" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsPregnancyBelly</Data>
+            <Data name="TorsoPregnancyBelly" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoPregnancyBelly</Data>
+            <Data name="MetalPinsPregnancyBelly" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsPregnancyBelly</Data>
+            <Data name="MetalPregnancyBelly" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPregnancyBelly</Data>
+            <Data name="SleevePregnancyBelly" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleevePregnancyBelly</Data>
+            <Data name="HoodPregnancyBelly" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAPushUp</Data>
+            <Data name="TorsoPushUp" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoPushUp</Data>
+            <Data name="MetalPinsPushUp" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsPushUp</Data>
+            <Data name="MetalPushUp" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPushUp</Data>
+            <Data name="SleevePushUp" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleevePushUp</Data>
+            <Data name="HoodPushUp" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="3BARibsMore_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BARibsMore_v2</Data>
+            <Data name="TorsoRibsMore_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoRibsMore_v2</Data>
+            <Data name="MetalRibsMore_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalRibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="3BARibsProminance" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BARibsProminance</Data>
+            <Data name="TorsoRibsProminance" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoRibsProminance</Data>
+            <Data name="MetalRibsProminance" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="PantsRoundAss" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsRoundAss</Data>
+            <Data name="TorsoRoundAss" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoRoundAss</Data>
+            <Data name="MetalRoundAss" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAShoulderSmooth</Data>
+            <Data name="TorsoShoulderSmooth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoShoulderSmooth</Data>
+            <Data name="MetalPinsShoulderSmooth" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsShoulderSmooth</Data>
+            <Data name="SleeveShoulderSmooth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveShoulderSmooth</Data>
+            <Data name="HoodShoulderSmooth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAShoulderTweak</Data>
+            <Data name="TorsoShoulderTweak" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoShoulderTweak</Data>
+            <Data name="SleeveShoulderTweak" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveShoulderTweak</Data>
+            <Data name="HoodShoulderTweak" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAShoulderWidth</Data>
+            <Data name="ArmsShoulderWidth" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsShoulderWidth</Data>
+            <Data name="TorsoShoulderWidth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoShoulderWidth</Data>
+            <Data name="MetalPinsShoulderWidth" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsShoulderWidth</Data>
+            <Data name="MetalShoulderWidth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalShoulderWidth</Data>
+            <Data name="SleeveShoulderWidth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveShoulderWidth</Data>
+            <Data name="HoodShoulderWidth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="3BASlimThighs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BASlimThighs</Data>
+            <Data name="PantsSlimThighs" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsSlimThighs</Data>
+            <Data name="TorsoSlimThighs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoSlimThighs</Data>
+            <Data name="MetalSlimThighs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalSlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BASternumDepth</Data>
+            <Data name="TorsoSternumDepth" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoSternumDepth</Data>
+            <Data name="MetalSternumDepth" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalSternumDepth</Data>
+            <Data name="SleeveSternumDepth" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveSternumDepth</Data>
+            <Data name="HoodSternumDepth" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BASternumHeight</Data>
+            <Data name="TorsoSternumHeight" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoSternumHeight</Data>
+            <Data name="MetalSternumHeight" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalSternumHeight</Data>
+            <Data name="SleeveSternumHeight" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveSternumHeight</Data>
+            <Data name="HoodSternumHeight" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodSternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="3BAThighs" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAThighs</Data>
+            <Data name="PantsThighs" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsThighs</Data>
+            <Data name="TorsoThighs" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoThighs</Data>
+            <Data name="MetalThighs" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BAThighOutsideThicc_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAThighOutsideThicc_v2</Data>
+            <Data name="PantsThighOutsideThicc_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsThighOutsideThicc_v2</Data>
+            <Data name="TorsoThighOutsideThicc_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoThighOutsideThicc_v2</Data>
+            <Data name="MetalThighOutsideThicc_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="PantsThighInsideThicc_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BAThighFBThicc_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAThighFBThicc_v2</Data>
+            <Data name="PantsThighFBThicc_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsThighFBThicc_v2</Data>
+            <Data name="TorsoThighFBThicc_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoThighFBThicc_v2</Data>
+            <Data name="MetalThighFBThicc_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="3BALegSpread_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BALegSpread_v2</Data>
+            <Data name="PantsLegSpread_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLegSpread_v2</Data>
+            <Data name="TorsoLegSpread_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoLegSpread_v2</Data>
+            <Data name="MetalLegSpread_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalLegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="3BATummyTuck" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BATummyTuck</Data>
+            <Data name="PantsTummyTuck" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsTummyTuck</Data>
+            <Data name="TorsoTummyTuck" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoTummyTuck</Data>
+            <Data name="MetalTummyTuck" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalTummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="3BAUNPHip_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAUNPHip_v2</Data>
+            <Data name="PantsUNPHip_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsUNPHip_v2</Data>
+            <Data name="TorsoUNPHip_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoUNPHip_v2</Data>
+            <Data name="MetalUNPHip_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalUNPHip_v2</Data>
+            <Data name="HoodUNPHip_v2" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodUNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAWaist</Data>
+            <Data name="PantsWaist" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsWaist</Data>
+            <Data name="TorsoWaist" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoWaist</Data>
+            <Data name="MetalPinsWaist" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsWaist</Data>
+            <Data name="MetalWaist" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalWaist</Data>
+            <Data name="SleeveWaist" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveWaist</Data>
+            <Data name="HoodWaist" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodWaist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="3BAWaistHeight" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAWaistHeight</Data>
+            <Data name="PantsWaistHeight" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsWaistHeight</Data>
+            <Data name="TorsoWaistHeight" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoWaistHeight</Data>
+            <Data name="MetalWaistHeight" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalWaistHeight</Data>
+            <Data name="SleeveWaistHeight" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveWaistHeight</Data>
+            <Data name="HoodWaistHeight" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAWideWaistLine</Data>
+            <Data name="PantsWideWaistLine" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsWideWaistLine</Data>
+            <Data name="TorsoWideWaistLine" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoWideWaistLine</Data>
+            <Data name="MetalWideWaistLine" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalWideWaistLine</Data>
+            <Data name="SleeveWideWaistLine" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveWideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="3BAWristSize" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAWristSize</Data>
+            <Data name="ArmsWristSize" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsWristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="3BA7BLeg_v2" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BA7BLeg_v2</Data>
+            <Data name="Pants7BLeg_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\Pants7BLeg_v2</Data>
+            <Data name="Legs7BLeg_v2" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\Legs7BLeg_v2</Data>
+            <Data name="Torso7BLeg_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\Torso7BLeg_v2</Data>
+            <Data name="Metal7BLeg_v2" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\Metal7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="3BA7B Lower" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BA7B Lower</Data>
+            <Data name="Pants7B Lower" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\Pants7B Lower</Data>
+            <Data name="Legs7B Lower" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\Legs7B Lower</Data>
+            <Data name="Torso7B Lower" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\Torso7B Lower</Data>
+            <Data name="Metal7B Lower" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\Metal7B Lower</Data>
+            <Data name="Hood7B Lower" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\Hood7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BA7B Upper</Data>
+            <Data name="Arms7B Upper" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\Arms7B Upper</Data>
+            <Data name="Torso7B Upper" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\Torso7B Upper</Data>
+            <Data name="MetalPins7B Upper" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPins7B Upper</Data>
+            <Data name="Metal7B Upper" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\Metal7B Upper</Data>
+            <Data name="Sleeve7B Upper" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\Sleeve7B Upper</Data>
+            <Data name="Hood7B Upper" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\Hood7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAVanillaSSEHi</Data>
+            <Data name="PantsVanillaSSEHi" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsVanillaSSEHi</Data>
+            <Data name="ArmsVanillaSSEHi" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsVanillaSSEHi</Data>
+            <Data name="LegsVanillaSSEHi" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsVanillaSSEHi</Data>
+            <Data name="TorsoVanillaSSEHi" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoVanillaSSEHi</Data>
+            <Data name="MetalPinsVanillaSSEHi" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsVanillaSSEHi</Data>
+            <Data name="MetalVanillaSSEHi" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalVanillaSSEHi</Data>
+            <Data name="SleeveVanillaSSEHi" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveVanillaSSEHi</Data>
+            <Data name="HoodVanillaSSEHi" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAVanillaSSELo</Data>
+            <Data name="PantsVanillaSSELo" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsVanillaSSELo</Data>
+            <Data name="ArmsVanillaSSELo" target="Arms" local="true">CBBE 3BA - DE Triss Robes.osd\ArmsVanillaSSELo</Data>
+            <Data name="LegsVanillaSSELo" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsVanillaSSELo</Data>
+            <Data name="TorsoVanillaSSELo" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoVanillaSSELo</Data>
+            <Data name="MetalPinsVanillaSSELo" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsVanillaSSELo</Data>
+            <Data name="MetalVanillaSSELo" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalVanillaSSELo</Data>
+            <Data name="SleeveVanillaSSELo" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveVanillaSSELo</Data>
+            <Data name="HoodVanillaSSELo" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">CBBE 3BA - DE Triss Robes.osd\3BAOldBaseShape</Data>
+            <Data name="PantsOldBaseShape" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsOldBaseShape</Data>
+            <Data name="LegsOldBaseShape" target="Legs" local="true">CBBE 3BA - DE Triss Robes.osd\LegsOldBaseShape</Data>
+            <Data name="TorsoOldBaseShape" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoOldBaseShape</Data>
+            <Data name="MetalPinsOldBaseShape" target="MetalPins" local="true">CBBE 3BA - DE Triss Robes.osd\MetalPinsOldBaseShape</Data>
+            <Data name="MetalOldBaseShape" target="Metal" local="true">CBBE 3BA - DE Triss Robes.osd\MetalOldBaseShape</Data>
+            <Data name="SleeveOldBaseShape" target="Sleeve" local="true">CBBE 3BA - DE Triss Robes.osd\SleeveOldBaseShape</Data>
+            <Data name="HoodOldBaseShape" target="Hood" local="true">CBBE 3BA - DE Triss Robes.osd\HoodOldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="PantsInnieoutie" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsInnieoutie</Data>
+        </Slider>
+        <Slider name="LabiaTightUp" invert="false" small="0" big="0">
+            <Data name="PantsLabiaTightUp" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaTightUp</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="PantsLabiapuffyness" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaMorePuffyness_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude" invert="false" small="0" big="0">
+            <Data name="PantsLabiaprotrude" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaprotrude</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaprotrude2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="PantsLabiaspread" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaspread</Data>
+        </Slider>
+        <Slider name="LabiaCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaCrumpled_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaCrumpled_v2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaNeat_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaNeat_v2</Data>
+            <Data name="TorsoLabiaNeat_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="PantsLabiaBulgogi_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsLabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="VaginaHole" invert="false" small="0" big="0">
+            <Data name="PantsVaginaHole" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsVaginaHole</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="PantsCutepuffyness" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCutepuffyness</Data>
+            <Data name="TorsoCutepuffyness" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="PantsCBPC" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCBPC</Data>
+            <Data name="TorsoCBPC" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="PantsCrotchGap" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="PantsAnalLoose_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsAnalLoose_v2</Data>
+            <Data name="TorsoAnalLoose_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="PantsAnalPosition_v2" target="Pants" local="true">CBBE 3BA - DE Triss Robes.osd\PantsAnalPosition_v2</Data>
+            <Data name="TorsoAnalPosition_v2" target="Torso" local="true">CBBE 3BA - DE Triss Robes.osd\TorsoAnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

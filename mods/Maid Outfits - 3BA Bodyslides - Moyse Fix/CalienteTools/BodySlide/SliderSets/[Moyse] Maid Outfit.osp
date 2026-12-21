@@ -1,0 +1,666 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="[Moyse] Maid Outfit">
+        <DataFolder>[Moyse] Maid Outfit</DataFolder>
+        <SourceFile>[Moyse] Maid Outfit.nif</SourceFile>
+        <OutputPath>meshes\zzjay\clothes\</OutputPath>
+        <OutputFile GenWeights="true">maid</OutputFile>
+        <Shape target="3BA" DataFolder="[Moyse] Maid Outfit">3BA</Shape>
+        <Shape target="3BA_Anus">3BA_Anus</Shape>
+        <Shape target="3BA_Vagina">3BA_Vagina</Shape>
+        <Shape target="BarKeeperTorso">BarKeeperTorso</Shape>
+        <Slider name="Remove Support" invert="false" small="0" big="0" zap="true">
+            <Data name="BarKeeperTorsoRemove Support" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoRemove Support</Data>
+        </Slider>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAArmpitShape_v2</Data>
+            <Data name="BarKeeperTorsoArmpitShape_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="3BAAnkleSize" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAAnkleSize</Data>
+            <Data name="BarKeeperTorsoAnkleSize" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="3BAAppleCheeks" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAAppleCheeks</Data>
+            <Data name="BarKeeperTorsoAppleCheeks" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoAppleCheeks</Data>
+            <Data name="3BA_VaginaAppleCheeks" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaAppleCheeks</Data>
+            <Data name="3BA_AnusAppleCheeks" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusAppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaSize" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAreolaSize" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAAreolaSize</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAAreolaPull_v2</Data>
+            <Data name="BarKeeperTorsoAreolaPull_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAArms</Data>
+            <Data name="BarKeeperTorsoArms" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABack</Data>
+            <Data name="BarKeeperTorsoBack" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBack</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="3BABackArch" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABackArch</Data>
+            <Data name="BarKeeperTorsoBackArch" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="3BABackValley_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABackValley_v2</Data>
+            <Data name="BarKeeperTorsoBackValley_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="3BABackWing_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABackWing_v2</Data>
+            <Data name="BarKeeperTorsoBackWing_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="3BABelly" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABelly</Data>
+            <Data name="BarKeeperTorsoBelly" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBelly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontUpFat_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABellyFrontUpFat_v2</Data>
+            <Data name="BarKeeperTorsoBellyFrontUpFat_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoBellyFrontDownFat_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoBellySideUpFat_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoBellySideDownFat_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoBellyUnder_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBellyUnder_v2</Data>
+            <Data name="3BA_VaginaBellyUnder_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="3BABigBelly" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABigBelly</Data>
+            <Data name="BarKeeperTorsoBigBelly" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBigBelly</Data>
+            <Data name="3BA_VaginaBigBelly" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="3BABigButt" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABigButt</Data>
+            <Data name="BarKeeperTorsoBigButt" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBigButt</Data>
+            <Data name="3BA_VaginaBigButt" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaBigButt</Data>
+            <Data name="3BA_AnusBigButt" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABigTorso</Data>
+            <Data name="BarKeeperTorsoBigTorso" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastCenter</Data>
+            <Data name="BarKeeperTorsoBreastCenter" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="3BABreastCenterBig" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastCenterBig</Data>
+            <Data name="BarKeeperTorsoBreastCenterBig" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastCleavage</Data>
+            <Data name="BarKeeperTorsoBreastCleavage" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsConverage_v2</Data>
+            <Data name="BarKeeperTorsoBreastsConverage_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastFlatness2</Data>
+            <Data name="BarKeeperTorsoBreastFlatness2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastFlatness</Data>
+            <Data name="BarKeeperTorsoBreastFlatness" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastGravity2</Data>
+            <Data name="BarKeeperTorsoBreastGravity2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastHeight</Data>
+            <Data name="BarKeeperTorsoBreastHeight" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastPerkiness</Data>
+            <Data name="BarKeeperTorsoBreastPerkiness" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreasts</Data>
+            <Data name="BarKeeperTorsoBreasts" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsFantasy</Data>
+            <Data name="BarKeeperTorsoBreastsFantasy" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsGone</Data>
+            <Data name="BarKeeperTorsoBreastsGone" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsNewSH</Data>
+            <Data name="BarKeeperTorsoBreastsNewSH" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="BarKeeperTorsoBreastsNewSHSymmetry" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsSmall</Data>
+            <Data name="BarKeeperTorsoBreastsSmall" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsSmall2</Data>
+            <Data name="BarKeeperTorsoBreastsSmall2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsTogether</Data>
+            <Data name="BarKeeperTorsoBreastsTogether" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastTopSlope</Data>
+            <Data name="BarKeeperTorsoBreastTopSlope" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastWidth</Data>
+            <Data name="BarKeeperTorsoBreastWidth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastSideShape</Data>
+            <Data name="BarKeeperTorsoBreastSideShape" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="3BABreastUnderDepth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastUnderDepth</Data>
+            <Data name="BarKeeperTorsoBreastUnderDepth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BABreastsPressed_v2</Data>
+            <Data name="BarKeeperTorsoBreastsPressed_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="3BAButt" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAButt</Data>
+            <Data name="BarKeeperTorsoButt" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButt</Data>
+            <Data name="3BA_VaginaButt" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButt</Data>
+            <Data name="3BA_AnusButt" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtSaggy_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtSaggy_v2</Data>
+            <Data name="3BA_VaginaButtSaggy_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtSaggy_v2</Data>
+            <Data name="3BA_AnusButtSaggy_v2" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="3BAButtClassic" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAButtClassic</Data>
+            <Data name="BarKeeperTorsoButtClassic" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtClassic</Data>
+            <Data name="3BA_VaginaButtClassic" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtClassic</Data>
+            <Data name="3BA_AnusButtClassic" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtCrack" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtCrack</Data>
+            <Data name="3BA_VaginaButtCrack" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtCrack</Data>
+            <Data name="3BA_AnusButtCrack" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="3BAButtShape2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAButtShape2</Data>
+            <Data name="BarKeeperTorsoButtShape2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtShape2</Data>
+            <Data name="3BA_VaginaButtShape2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtShape2</Data>
+            <Data name="3BA_AnusButtShape2" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="3BAButtSmall" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAButtSmall</Data>
+            <Data name="BarKeeperTorsoButtSmall" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtSmall</Data>
+            <Data name="3BA_VaginaButtSmall" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtSmall</Data>
+            <Data name="3BA_AnusButtSmall" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtDimples" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtUnderFold" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtUnderFold</Data>
+            <Data name="3BA_VaginaButtUnderFold" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtPressed_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtPressed_v2</Data>
+            <Data name="3BA_VaginaButtPressed_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaButtPressed_v2</Data>
+            <Data name="3BA_AnusButtPressed_v2" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoButtNarrow_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="3BACalfSize" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BACalfSize</Data>
+            <Data name="BarKeeperTorsoCalfSize" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="3BACalfSmooth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BACalfSmooth</Data>
+            <Data name="BarKeeperTorsoCalfSmooth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BACalfFBThicc_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BACalfFBThicc_v2</Data>
+            <Data name="BarKeeperTorsoCalfFBThicc_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChestDepth</Data>
+            <Data name="BarKeeperTorsoChestDepth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChestWidth</Data>
+            <Data name="BarKeeperTorsoChestWidth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChubbyArms</Data>
+            <Data name="BarKeeperTorsoChubbyArms" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="3BAChubbyButt" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChubbyButt</Data>
+            <Data name="BarKeeperTorsoChubbyButt" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChubbyButt</Data>
+            <Data name="3BA_VaginaChubbyButt" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaChubbyButt</Data>
+            <Data name="3BA_AnusChubbyButt" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="3BAChubbyLegs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChubbyLegs</Data>
+            <Data name="BarKeeperTorsoChubbyLegs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChubbyLegs</Data>
+            <Data name="3BA_VaginaChubbyLegs" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaChubbyLegs</Data>
+            <Data name="3BA_AnusChubbyLegs" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAChubbyWaist</Data>
+            <Data name="BarKeeperTorsoChubbyWaist" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoChubbyWaist</Data>
+            <Data name="3BA_VaginaChubbyWaist" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaChubbyWaist</Data>
+            <Data name="3BA_AnusChubbyWaist" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoCrotchBack" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCrotchBack</Data>
+            <Data name="3BA_VaginaCrotchBack" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaCrotchBack</Data>
+            <Data name="3BA_AnusCrotchBack" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusCrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAClavicle_v2</Data>
+            <Data name="BarKeeperTorsoClavicle_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BADoubleMelon</Data>
+            <Data name="BarKeeperTorsoDoubleMelon" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoForearmSize" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoGroin" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoGroin</Data>
+            <Data name="3BA_VaginaGroin" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaGroin</Data>
+            <Data name="3BA_AnusGroin" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoHipBone" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHipBone</Data>
+            <Data name="3BA_VaginaHipBone" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAHipForward</Data>
+            <Data name="BarKeeperTorsoHipForward" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHipForward</Data>
+            <Data name="3BA_VaginaHipForward" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaHipForward</Data>
+            <Data name="3BA_AnusHipForward" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoHips" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHips</Data>
+            <Data name="3BA_VaginaHips" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaHips</Data>
+            <Data name="3BA_AnusHips" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoHipUpperWidth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoHipCarved" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHipCarved</Data>
+            <Data name="3BA_VaginaHipCarved" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaHipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoHipNarrow_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoHipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="3BAKneeHeight" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAKneeHeight</Data>
+            <Data name="BarKeeperTorsoKneeHeight" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoKneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="3BAKneeShape" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAKneeShape</Data>
+            <Data name="BarKeeperTorsoKneeShape" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoKneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="3BAKneeTogether_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAKneeTogether_v2</Data>
+            <Data name="BarKeeperTorsoKneeTogether_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoKneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="3BALegShapeClassic" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BALegShapeClassic</Data>
+            <Data name="BarKeeperTorsoLegShapeClassic" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="3BALegsThin" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BALegsThin</Data>
+            <Data name="BarKeeperTorsoLegsThin" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleAbs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleAbs</Data>
+            <Data name="BarKeeperTorsoMuscleAbs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleArms</Data>
+            <Data name="BarKeeperTorsoMuscleArms" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoMuscleButt" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleLegs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleLegs</Data>
+            <Data name="BarKeeperTorsoMuscleLegs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleLegs</Data>
+            <Data name="3BA_VaginaMuscleLegs" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaMuscleLegs</Data>
+            <Data name="3BA_AnusMuscleLegs" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMusclePecs</Data>
+            <Data name="BarKeeperTorsoMusclePecs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleBack_v2</Data>
+            <Data name="BarKeeperTorsoMuscleBack_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoMuscleMoreAbs_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="BarKeeperTorsoMuscleMoreArms_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreLegs_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAMuscleMoreLegs_v2</Data>
+            <Data name="BarKeeperTorsoMuscleMoreLegs_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoMuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoNavelEven" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANeckSeam</Data>
+            <Data name="BarKeeperTorsoNeckSeam" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="3BANipBGone" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANipBGone</Data>
+            <Data name="BarKeeperTorsoNipBGone" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleDistance</Data>
+            <Data name="BarKeeperTorsoNippleDistance" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleDown</Data>
+            <Data name="BarKeeperTorsoNippleDown" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleDown</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="3BANippleManga" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleManga</Data>
+            <Data name="BarKeeperTorsoNippleManga" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANipplePerkiness</Data>
+            <Data name="BarKeeperTorsoNipplePerkiness" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkManga" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANipplePerkManga</Data>
+            <Data name="BarKeeperTorsoNipplePerkManga" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleSize</Data>
+            <Data name="BarKeeperTorsoNippleSize" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="3BANippleTip" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleTip</Data>
+            <Data name="BarKeeperTorsoNippleTip" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="3BANippleTipManga" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleTipManga</Data>
+            <Data name="BarKeeperTorsoNippleTipManga" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleUp</Data>
+            <Data name="BarKeeperTorsoNippleUp" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleUp</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="3BANippleDip" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleDip</Data>
+            <Data name="BarKeeperTorsoNippleDip" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrease_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="3BANipplePuffy_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANipplePuffy_v2</Data>
+            <Data name="BarKeeperTorsoNipplePuffy_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleShy_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleShy_v2</Data>
+            <Data name="BarKeeperTorsoNippleShy_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleThicc_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleThicc_v2</Data>
+            <Data name="BarKeeperTorsoNippleThicc_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleInvert_v2</Data>
+            <Data name="BarKeeperTorsoNippleInvert_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash1_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleSquash1_v2</Data>
+            <Data name="BarKeeperTorsoNippleSquash1_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash2_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleSquash2_v2</Data>
+            <Data name="BarKeeperTorsoNippleSquash2_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleBump_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleBump_v2</Data>
+            <Data name="BarKeeperTorsoNippleBump_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrumpled_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleTube_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleTube_v2</Data>
+            <Data name="BarKeeperTorsoNippleTube_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleTube_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAPregnancyBelly</Data>
+            <Data name="BarKeeperTorsoPregnancyBelly" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoPregnancyBelly</Data>
+            <Data name="3BA_VaginaPregnancyBelly" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAPushUp</Data>
+            <Data name="BarKeeperTorsoPushUp" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="3BARibsMore_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BARibsMore_v2</Data>
+            <Data name="BarKeeperTorsoRibsMore_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoRibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="3BARibsProminance" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BARibsProminance</Data>
+            <Data name="BarKeeperTorsoRibsProminance" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoRoundAss" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoRoundAss</Data>
+            <Data name="3BA_VaginaRoundAss" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaRoundAss</Data>
+            <Data name="3BA_AnusRoundAss" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAShoulderSmooth</Data>
+            <Data name="BarKeeperTorsoShoulderSmooth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAShoulderTweak</Data>
+            <Data name="BarKeeperTorsoShoulderTweak" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAShoulderWidth</Data>
+            <Data name="BarKeeperTorsoShoulderWidth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="3BASlimThighs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BASlimThighs</Data>
+            <Data name="BarKeeperTorsoSlimThighs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoSlimThighs</Data>
+            <Data name="3BA_VaginaSlimThighs" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaSlimThighs</Data>
+            <Data name="3BA_AnusSlimThighs" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusSlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BASternumDepth</Data>
+            <Data name="BarKeeperTorsoSternumDepth" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BASternumHeight</Data>
+            <Data name="BarKeeperTorsoSternumHeight" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoSternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="3BAThighs" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAThighs</Data>
+            <Data name="BarKeeperTorsoThighs" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoThighs</Data>
+            <Data name="3BA_VaginaThighs" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaThighs</Data>
+            <Data name="3BA_AnusThighs" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusThighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoThighOutsideThicc_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoThighInsideThicc_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoThighInsideThicc_v2</Data>
+            <Data name="3BA_VaginaThighInsideThicc_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoThighFBThicc_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoThighFBThicc_v2</Data>
+            <Data name="3BA_VaginaThighFBThicc_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="3BALegSpread_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BALegSpread_v2</Data>
+            <Data name="BarKeeperTorsoLegSpread_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLegSpread_v2</Data>
+            <Data name="3BA_VaginaLegSpread_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoTummyTuck" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoTummyTuck</Data>
+            <Data name="3BA_VaginaTummyTuck" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaTummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="3BAUNPHip_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAUNPHip_v2</Data>
+            <Data name="BarKeeperTorsoUNPHip_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoUNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAWaist</Data>
+            <Data name="BarKeeperTorsoWaist" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoWaist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="3BAWaistHeight" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAWaistHeight</Data>
+            <Data name="BarKeeperTorsoWaistHeight" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoWaistHeight</Data>
+            <Data name="3BA_VaginaWaistHeight" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaWaistHeight</Data>
+            <Data name="3BA_AnusWaistHeight" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAWideWaistLine</Data>
+            <Data name="BarKeeperTorsoWideWaistLine" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoWideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="BarKeeperTorsoWristSize" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoWristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="3BA7BLeg_v2" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BA7BLeg_v2</Data>
+            <Data name="BarKeeperTorso7BLeg_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorso7BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="3BA7B Lower" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BA7B Lower</Data>
+            <Data name="BarKeeperTorso7B Lower" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorso7B Lower</Data>
+            <Data name="3BA_Vagina7B Lower" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_Vagina7B Lower</Data>
+            <Data name="3BA_Anus7B Lower" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_Anus7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BA7B Upper</Data>
+            <Data name="BarKeeperTorso7B Upper" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorso7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAVanillaSSEHi</Data>
+            <Data name="BarKeeperTorsoVanillaSSEHi" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoVanillaSSEHi</Data>
+            <Data name="3BA_VaginaVanillaSSEHi" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaVanillaSSEHi</Data>
+            <Data name="3BA_AnusVanillaSSEHi" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAVanillaSSELo</Data>
+            <Data name="BarKeeperTorsoVanillaSSELo" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoVanillaSSELo</Data>
+            <Data name="3BA_VaginaVanillaSSELo" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaVanillaSSELo</Data>
+            <Data name="3BA_AnusVanillaSSELo" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BAOldBaseShape</Data>
+            <Data name="BarKeeperTorsoOldBaseShape" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoOldBaseShape</Data>
+            <Data name="3BA_VaginaOldBaseShape" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaOldBaseShape</Data>
+            <Data name="3BA_AnusOldBaseShape" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusOldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoInnieoutie" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoInnieoutie</Data>
+            <Data name="3BA_VaginaInnieoutie" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaInnieoutie</Data>
+        </Slider>
+        <Slider name="LabiaTightUp" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaTightUp" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaTightUp</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoLabiapuffyness" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLabiapuffyness</Data>
+            <Data name="3BA_VaginaLabiapuffyness" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoLabiaMorePuffyness_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLabiaMorePuffyness_v2</Data>
+            <Data name="3BA_VaginaLabiaMorePuffyness_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaprotrude" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaprotrude</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaprotrude2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="Labiaprotrudeback" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaprotrudeback" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaprotrudeback</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoLabiaspread" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLabiaspread</Data>
+            <Data name="3BA_VaginaLabiaspread" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaspread</Data>
+        </Slider>
+        <Slider name="LabiaCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaCrumpled_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaCrumpled_v2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoLabiaNeat_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoLabiaNeat_v2</Data>
+            <Data name="3BA_VaginaLabiaNeat_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaBulgogi_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaLabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="Vaginasize" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaVaginasize" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaVaginasize</Data>
+        </Slider>
+        <Slider name="VaginaHole" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaVaginaHole" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaVaginaHole</Data>
+        </Slider>
+        <Slider name="Clit" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaClit" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaClit</Data>
+        </Slider>
+        <Slider name="ClitSwell_v2" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaClitSwell_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaClitSwell_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoCutepuffyness" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCutepuffyness</Data>
+            <Data name="3BA_VaginaCutepuffyness" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoCBPC" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCBPC</Data>
+            <Data name="3BA_VaginaCBPC" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoCrotchGap" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoCrotchGap</Data>
+            <Data name="3BA_VaginaCrotchGap" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoAnalLoose_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoAnalLoose_v2</Data>
+            <Data name="3BA_VaginaAnalLoose_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaAnalLoose_v2</Data>
+            <Data name="3BA_AnusAnalLoose_v2" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="BarKeeperTorsoAnalPosition_v2" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoAnalPosition_v2</Data>
+            <Data name="3BA_VaginaAnalPosition_v2" target="3BA_Vagina" local="true">[Moyse] Maid Outfit.osd\3BA_VaginaAnalPosition_v2</Data>
+            <Data name="3BA_AnusAnalPosition_v2" target="3BA_Anus" local="true">[Moyse] Maid Outfit.osd\3BA_AnusAnalPosition_v2</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="3BANippleLength" target="3BA" local="true">[Moyse] Maid Outfit.osd\3BANippleLength</Data>
+            <Data name="BarKeeperTorsoNippleLength" target="BarKeeperTorso" local="true">[Moyse] Maid Outfit.osd\BarKeeperTorsoNippleLength</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

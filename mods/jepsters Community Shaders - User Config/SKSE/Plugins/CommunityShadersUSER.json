@@ -1,0 +1,82 @@
+{
+ "Advanced": {
+  "Background Compiler Threads": 8,
+  "Compiler Threads": 12,
+  "Dump Shaders": false,
+  "Log Level": 2,
+  "Shader Defines": ""
+ },
+ "Complex Parallax Materials": {
+  "BlendRange": 0.25,
+  "CRPMRange": 0.5,
+  "EnableComplexMaterial": 1,
+  "EnableHighQuality": 0,
+  "EnableParallax": 1,
+  "EnableShadows": 1,
+  "EnableTerrain": 1,
+  "Height": 0.10000000149011612,
+  "MaxDistance": 4096,
+  "ShadowsEndFade": 2048,
+  "ShadowsStartFade": 1024
+ },
+ "General": {
+  "Enable Async": true,
+  "Enable Disk Cache": true,
+  "Enable Shaders": true
+ },
+ "Grass Collision": {
+  "DisplacementMultiplier": 16.0,
+  "EnableGrassCollision": 1,
+  "RadiusMultiplier": 4.0
+ },
+ "Grass Lighting": {
+  "BasicGrassBrightness": 0.6660000085830688,
+  "EnableDirLightFix": 1,
+  "Glossiness": 20.0,
+  "OverrideComplexGrassSettings": 0,
+  "SpecularStrength": 0.5,
+  "SubsurfaceScatteringAmount": 1.0
+ },
+ "Light Limit Fix": {
+  "EnableContactShadows": false,
+  "EnableFirstPersonShadows": false,
+  "EnableParticleLights": true,
+  "EnableParticleLightsCulling": true,
+  "EnableParticleLightsDetection": true,
+  "EnableParticleLightsOptimization": true,
+  "ParticleLightsBrightness": 1.0,
+  "ParticleLightsOptimisationClusterRadius": 32,
+  "ParticleLightsSaturation": 1.0
+ },
+ "Menu": {
+  "Font Scale": 0.0,
+  "Skip Compilation Key": 27,
+  "Toggle Effects Key": 106,
+  "Toggle Key": 35
+ },
+ "Replace Original Shaders": {
+  "BloodSplatter": false,
+  "DistantTree": false,
+  "Effect": true,
+  "Grass": true,
+  "ImageSpace": false,
+  "Lighting": true,
+  "Particle": false,
+  "Sky": false,
+  "Utility": false,
+  "Water": true
+ },
+ "Version": "0-7-5-0",
+ "Wetness Effects": {
+  "EnableWetnessEffects": 1,
+  "MaxRainWetness": 1.0,
+  "MaxShoreWetness": 0.5,
+  "MinRainWetness": 0.6499999761581421,
+  "PuddleMaxAngle": 0.949999988079071,
+  "PuddleMinWetness": 0.8500000238418579,
+  "PuddleRadius": 1.0,
+  "ShoreRange": 32,
+  "SkinWetness": 0.824999988079071,
+  "WeatherTransitionSpeed": 3.0
+ }
+}

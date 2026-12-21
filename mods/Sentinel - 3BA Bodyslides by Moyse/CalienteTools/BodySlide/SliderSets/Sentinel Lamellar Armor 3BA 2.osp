@@ -1,0 +1,550 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Lamellar Armor 3BA 2">
+        <DataFolder>Sentinel Lamellar Armor 3BA 2</DataFolder>
+        <SourceFile>Sentinel Lamellar Armor 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\armor_replacer\2_nordwar\lamellar\armor</OutputPath>
+        <OutputFile GenWeights="true">armor3f</OutputFile>
+        <Shape target="3BA">3BA</Shape>
+        <Shape target="777">777</Shape>
+        <Shape target="Armor003">Armor003</Shape>
+        <Shape target="MaleUnderwearBody:002">MaleUnderwearBody:002</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="777ArmpitShape_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="MaleUnderwearBody:002AnkleSize" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002AnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="777AppleCheeks" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777AppleCheeks</Data>
+            <Data name="MaleUnderwearBody:002AppleCheeks" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002AppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="777AreolaPull_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777AreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAArms</Data>
+            <Data name="Armor003Arms" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003Arms</Data>
+            <Data name="777Arms" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Arms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABack</Data>
+            <Data name="Armor003Back" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003Back</Data>
+            <Data name="777Back" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Back</Data>
+            <Data name="MaleUnderwearBody:002Back" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Back</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="777BackArch" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="777BackValley_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="3BABackWing_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABackWing_v2</Data>
+            <Data name="Armor003BackWing_v2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BackWing_v2</Data>
+            <Data name="777BackWing_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="777Belly" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Belly</Data>
+            <Data name="MaleUnderwearBody:002Belly" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Belly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="777BellyFrontUpFat_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="777BellyFrontDownFat_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="777BellySideUpFat_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="777BellySideDownFat_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="777BellyUnder_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BellyUnder_v2</Data>
+            <Data name="MaleUnderwearBody:002BellyUnder_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002BellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="777BigBelly" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BigBelly</Data>
+            <Data name="MaleUnderwearBody:002BigBelly" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002BigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="777BigButt" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BigButt</Data>
+            <Data name="MaleUnderwearBody:002BigButt" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002BigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABigTorso</Data>
+            <Data name="Armor003BigTorso" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BigTorso</Data>
+            <Data name="777BigTorso" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BigTorso</Data>
+            <Data name="MaleUnderwearBody:002BigTorso" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002BigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastCenter</Data>
+            <Data name="777BreastCenter" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="777BreastCenterBig" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastCleavage</Data>
+            <Data name="777BreastCleavage" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsConverage_v2</Data>
+            <Data name="777BreastsConverage_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastFlatness2</Data>
+            <Data name="777BreastFlatness2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastFlatness</Data>
+            <Data name="Armor003BreastFlatness" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastFlatness</Data>
+            <Data name="777BreastFlatness" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastGravity2</Data>
+            <Data name="Armor003BreastGravity2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastGravity2</Data>
+            <Data name="777BreastGravity2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastHeight</Data>
+            <Data name="Armor003BreastHeight" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastHeight</Data>
+            <Data name="777BreastHeight" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="777BreastPerkiness" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreasts</Data>
+            <Data name="Armor003Breasts" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003Breasts</Data>
+            <Data name="777Breasts" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Breasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsFantasy</Data>
+            <Data name="Armor003BreastsFantasy" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsFantasy</Data>
+            <Data name="777BreastsFantasy" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsGone</Data>
+            <Data name="Armor003BreastsGone" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsGone</Data>
+            <Data name="777BreastsGone" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsNewSH</Data>
+            <Data name="Armor003BreastsNewSH" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsNewSH</Data>
+            <Data name="777BreastsNewSH" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="Armor003BreastsNewSHSymmetry" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsNewSHSymmetry</Data>
+            <Data name="777BreastsNewSHSymmetry" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsSmall</Data>
+            <Data name="Armor003BreastsSmall" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsSmall</Data>
+            <Data name="777BreastsSmall" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsSmall2</Data>
+            <Data name="Armor003BreastsSmall2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsSmall2</Data>
+            <Data name="777BreastsSmall2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsSmall2</Data>
+            <Data name="MaleUnderwearBody:002BreastsSmall2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002BreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsTogether</Data>
+            <Data name="Armor003BreastsTogether" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastsTogether</Data>
+            <Data name="777BreastsTogether" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastTopSlope</Data>
+            <Data name="Armor003BreastTopSlope" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastTopSlope</Data>
+            <Data name="777BreastTopSlope" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastWidth</Data>
+            <Data name="Armor003BreastWidth" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003BreastWidth</Data>
+            <Data name="777BreastWidth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="777BreastSideShape" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="777BreastUnderDepth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BABreastsPressed_v2</Data>
+            <Data name="777BreastsPressed_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777BreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="777Butt" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Butt</Data>
+            <Data name="MaleUnderwearBody:002Butt" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Butt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="777ButtSaggy_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtSaggy_v2</Data>
+            <Data name="MaleUnderwearBody:002ButtSaggy_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="777ButtClassic" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtClassic</Data>
+            <Data name="MaleUnderwearBody:002ButtClassic" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="777ButtCrack" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtCrack</Data>
+            <Data name="MaleUnderwearBody:002ButtCrack" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="777ButtShape2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtShape2</Data>
+            <Data name="MaleUnderwearBody:002ButtShape2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="777ButtSmall" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtSmall</Data>
+            <Data name="MaleUnderwearBody:002ButtSmall" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="777ButtDimples" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="777ButtUnderFold" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtUnderFold</Data>
+            <Data name="MaleUnderwearBody:002ButtUnderFold" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="777ButtPressed_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtPressed_v2</Data>
+            <Data name="MaleUnderwearBody:002ButtPressed_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="777ButtNarrow_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ButtNarrow_v2</Data>
+            <Data name="MaleUnderwearBody:002ButtNarrow_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:002CalfSize" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:002CalfSmooth" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:002CalfFBThicc_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAChestDepth</Data>
+            <Data name="Armor003ChestDepth" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ChestDepth</Data>
+            <Data name="777ChestDepth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChestDepth</Data>
+            <Data name="MaleUnderwearBody:002ChestDepth" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAChestWidth</Data>
+            <Data name="Armor003ChestWidth" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ChestWidth</Data>
+            <Data name="777ChestWidth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAChubbyArms</Data>
+            <Data name="Armor003ChubbyArms" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ChubbyArms</Data>
+            <Data name="777ChubbyArms" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="777ChubbyButt" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChubbyButt</Data>
+            <Data name="MaleUnderwearBody:002ChubbyButt" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="777ChubbyLegs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChubbyLegs</Data>
+            <Data name="MaleUnderwearBody:002ChubbyLegs" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="777ChubbyWaist" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ChubbyWaist</Data>
+            <Data name="MaleUnderwearBody:002ChubbyWaist" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="777CrotchBack" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777CrotchBack</Data>
+            <Data name="MaleUnderwearBody:002CrotchBack" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAClavicle_v2</Data>
+            <Data name="Armor003Clavicle_v2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003Clavicle_v2</Data>
+            <Data name="777Clavicle_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Clavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BADoubleMelon</Data>
+            <Data name="Armor003DoubleMelon" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003DoubleMelon</Data>
+            <Data name="777DoubleMelon" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777DoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="777ForearmSize" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="777Groin" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Groin</Data>
+            <Data name="MaleUnderwearBody:002Groin" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Groin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="777HipBone" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777HipBone</Data>
+            <Data name="MaleUnderwearBody:002HipBone" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002HipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="777HipForward" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777HipForward</Data>
+            <Data name="MaleUnderwearBody:002HipForward" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002HipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="777Hips" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Hips</Data>
+            <Data name="MaleUnderwearBody:002Hips" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Hips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="777HipUpperWidth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777HipUpperWidth</Data>
+            <Data name="MaleUnderwearBody:002HipUpperWidth" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002HipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="777HipCarved" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777HipCarved</Data>
+            <Data name="MaleUnderwearBody:002HipCarved" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002HipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="777HipNarrow_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777HipNarrow_v2</Data>
+            <Data name="MaleUnderwearBody:002HipNarrow_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002HipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="777KneeHeight" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777KneeHeight</Data>
+            <Data name="MaleUnderwearBody:002KneeHeight" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002KneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:002KneeShape" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002KneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="777KneeTogether_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777KneeTogether_v2</Data>
+            <Data name="MaleUnderwearBody:002KneeTogether_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002KneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="777LegShapeClassic" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777LegShapeClassic</Data>
+            <Data name="MaleUnderwearBody:002LegShapeClassic" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002LegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="777LegsThin" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777LegsThin</Data>
+            <Data name="MaleUnderwearBody:002LegsThin" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002LegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="777MuscleAbs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleAbs</Data>
+            <Data name="MaleUnderwearBody:002MuscleAbs" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002MuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAMuscleArms</Data>
+            <Data name="Armor003MuscleArms" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003MuscleArms</Data>
+            <Data name="777MuscleArms" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="777MuscleButt" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleButt</Data>
+            <Data name="MaleUnderwearBody:002MuscleButt" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002MuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="777MuscleLegs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleLegs</Data>
+            <Data name="MaleUnderwearBody:002MuscleLegs" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002MuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAMusclePecs</Data>
+            <Data name="777MusclePecs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAMuscleBack_v2</Data>
+            <Data name="Armor003MuscleBack_v2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003MuscleBack_v2</Data>
+            <Data name="777MuscleBack_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="777MuscleMoreAbs_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleMoreAbs_v2</Data>
+            <Data name="MaleUnderwearBody:002MuscleMoreAbs_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002MuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="Armor003MuscleMoreArms_v2" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003MuscleMoreArms_v2</Data>
+            <Data name="777MuscleMoreArms_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="777MuscleMoreLegs_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777MuscleMoreLegs_v2</Data>
+            <Data name="MaleUnderwearBody:002MuscleMoreLegs_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002MuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="777NavelEven" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BANeckSeam</Data>
+            <Data name="Armor003NeckSeam" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003NeckSeam</Data>
+            <Data name="777NeckSeam" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="777NipBGone" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="777NippleDistance" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BANippleDown</Data>
+            <Data name="777NippleDown" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="777NippleLength" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="777NippleManga" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="777NipplePerkiness" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="777NipplePerkManga" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="777NippleSize" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="777NippleTip" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleTip</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BANippleUp</Data>
+            <Data name="777NippleUp" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleUp</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="777NipplePuffy_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="777NippleInvert_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777NippleInvert_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAPregnancyBelly</Data>
+            <Data name="777PregnancyBelly" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777PregnancyBelly</Data>
+            <Data name="MaleUnderwearBody:002PregnancyBelly" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002PregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAPushUp</Data>
+            <Data name="Armor003PushUp" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003PushUp</Data>
+            <Data name="777PushUp" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777PushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="777RibsMore_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777RibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="777RibsProminance" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777RibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="777RoundAss" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777RoundAss</Data>
+            <Data name="MaleUnderwearBody:002RoundAss" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002RoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAShoulderSmooth</Data>
+            <Data name="Armor003ShoulderSmooth" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ShoulderSmooth</Data>
+            <Data name="777ShoulderSmooth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAShoulderTweak</Data>
+            <Data name="Armor003ShoulderTweak" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ShoulderTweak</Data>
+            <Data name="777ShoulderTweak" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAShoulderWidth</Data>
+            <Data name="Armor003ShoulderWidth" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003ShoulderWidth</Data>
+            <Data name="777ShoulderWidth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="777SlimThighs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777SlimThighs</Data>
+            <Data name="MaleUnderwearBody:002SlimThighs" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002SlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BASternumDepth</Data>
+            <Data name="777SternumDepth" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777SternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BASternumHeight</Data>
+            <Data name="777SternumHeight" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777SternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="777Thighs" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Thighs</Data>
+            <Data name="MaleUnderwearBody:002Thighs" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Thighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="777ThighOutsideThicc_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ThighOutsideThicc_v2</Data>
+            <Data name="MaleUnderwearBody:002ThighOutsideThicc_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="777ThighInsideThicc_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ThighInsideThicc_v2</Data>
+            <Data name="MaleUnderwearBody:002ThighInsideThicc_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="777ThighFBThicc_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777ThighFBThicc_v2</Data>
+            <Data name="MaleUnderwearBody:002ThighFBThicc_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002ThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="777LegSpread_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777LegSpread_v2</Data>
+            <Data name="MaleUnderwearBody:002LegSpread_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002LegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="777TummyTuck" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777TummyTuck</Data>
+            <Data name="MaleUnderwearBody:002TummyTuck" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002TummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="777UNPHip_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777UNPHip_v2</Data>
+            <Data name="MaleUnderwearBody:002UNPHip_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002UNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="777Waist" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Waist</Data>
+            <Data name="MaleUnderwearBody:002Waist" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Waist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="777WaistHeight" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777WaistHeight</Data>
+            <Data name="MaleUnderwearBody:002WaistHeight" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002WaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="777WideWaistLine" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777WideWaistLine</Data>
+            <Data name="MaleUnderwearBody:002WideWaistLine" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002WideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="777WristSize" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777WristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="7777BLeg_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\7777BLeg_v2</Data>
+            <Data name="MaleUnderwearBody:0027BLeg_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:0027BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="7777B Lower" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\7777B Lower</Data>
+            <Data name="MaleUnderwearBody:0027B Lower" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:0027B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BA7B Upper</Data>
+            <Data name="Armor0037B Upper" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor0037B Upper</Data>
+            <Data name="7777B Upper" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\7777B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAVanillaSSEHi</Data>
+            <Data name="Armor003VanillaSSEHi" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003VanillaSSEHi</Data>
+            <Data name="777VanillaSSEHi" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777VanillaSSEHi</Data>
+            <Data name="MaleUnderwearBody:002VanillaSSEHi" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002VanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAVanillaSSELo</Data>
+            <Data name="Armor003VanillaSSELo" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003VanillaSSELo</Data>
+            <Data name="777VanillaSSELo" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777VanillaSSELo</Data>
+            <Data name="MaleUnderwearBody:002VanillaSSELo" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002VanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">Sentinel Lamellar Armor 3BA 2.osd\3BAOldBaseShape</Data>
+            <Data name="Armor003OldBaseShape" target="Armor003" local="true">Sentinel Lamellar Armor 3BA 2.osd\Armor003OldBaseShape</Data>
+            <Data name="777OldBaseShape" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777OldBaseShape</Data>
+            <Data name="MaleUnderwearBody:002OldBaseShape" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002OldBaseShape</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="777LabiaNeat_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777LabiaNeat_v2</Data>
+            <Data name="MaleUnderwearBody:002LabiaNeat_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002LabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="777Cutepuffyness" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777Cutepuffyness</Data>
+            <Data name="MaleUnderwearBody:002Cutepuffyness" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002Cutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="777CBPC" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777CBPC</Data>
+            <Data name="MaleUnderwearBody:002CBPC" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="777CrotchGap" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777CrotchGap</Data>
+            <Data name="MaleUnderwearBody:002CrotchGap" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002CrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="777AnalLoose_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777AnalLoose_v2</Data>
+            <Data name="MaleUnderwearBody:002AnalLoose_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002AnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="777AnalPosition_v2" target="777" local="true">Sentinel Lamellar Armor 3BA 2.osd\777AnalPosition_v2</Data>
+            <Data name="MaleUnderwearBody:002AnalPosition_v2" target="MaleUnderwearBody:002" local="true">Sentinel Lamellar Armor 3BA 2.osd\MaleUnderwearBody:002AnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

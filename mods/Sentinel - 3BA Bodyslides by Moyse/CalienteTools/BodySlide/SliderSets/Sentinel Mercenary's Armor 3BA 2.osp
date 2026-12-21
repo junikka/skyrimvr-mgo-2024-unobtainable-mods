@@ -1,0 +1,535 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Sentinel Mercenary&apos;s Armor 3BA 2">
+        <DataFolder>Sentinel Mercenary's Armor 3BA 2</DataFolder>
+        <SourceFile>Sentinel Mercenary's Armor 3BA 2.nif</SourceFile>
+        <OutputPath>meshes\armor_replacer\1_Black_Blood</OutputPath>
+        <OutputFile GenWeights="true">ArmorF</OutputFile>
+        <Shape target="Armor_001">Armor_001</Shape>
+        <Shape target="Armor_003">Armor_003</Shape>
+        <Shape target="MaleUnderwearBody:0">MaleUnderwearBody:0</Shape>
+        <Shape target="MinerClothes">MinerClothes</Shape>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ArmpitShape_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="Armor_003AnkleSize" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003AnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0AppleCheeks" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0AppleCheeks</Data>
+            <Data name="Armor_003AppleCheeks" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003AppleCheeks</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0AreolaPull_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0AreolaPull_v2</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Arms" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Arms</Data>
+            <Data name="MinerClothesArms" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesArms</Data>
+            <Data name="Armor_001Arms" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001Arms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Back" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Back</Data>
+            <Data name="MinerClothesBack" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBack</Data>
+            <Data name="Armor_003Back" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Back</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BackArch" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BackArch</Data>
+            <Data name="Armor_003BackArch" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BackArch</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BackValley_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BackWing_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BackWing_v2</Data>
+            <Data name="MinerClothesBackWing_v2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBackWing_v2</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Belly" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Belly</Data>
+            <Data name="Armor_003Belly" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Belly</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BellyFrontUpFat_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BellyFrontDownFat_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BellyFrontDownFat_v2</Data>
+            <Data name="Armor_003BellyFrontDownFat_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BellySideUpFat_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BellySideDownFat_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BellySideDownFat_v2</Data>
+            <Data name="Armor_003BellySideDownFat_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BellyUnder_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BellyUnder_v2</Data>
+            <Data name="Armor_003BellyUnder_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BigBelly" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BigBelly</Data>
+            <Data name="Armor_003BigBelly" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BigButt" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BigButt</Data>
+            <Data name="Armor_003BigButt" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BigTorso" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BigTorso</Data>
+            <Data name="MinerClothesBigTorso" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBigTorso</Data>
+            <Data name="Armor_001BigTorso" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001BigTorso</Data>
+            <Data name="Armor_003BigTorso" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastCenter" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastCenterBig" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastCleavage" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastCleavage</Data>
+            <Data name="MinerClothesBreastCleavage" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsConverage_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsConverage_v2</Data>
+            <Data name="MinerClothesBreastsConverage_v2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastFlatness2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastFlatness" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastGravity2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastGravity2</Data>
+            <Data name="MinerClothesBreastGravity2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastHeight" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastHeight</Data>
+            <Data name="MinerClothesBreastHeight" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastPerkiness" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Breasts" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Breasts</Data>
+            <Data name="MinerClothesBreasts" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsFantasy" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsFantasy</Data>
+            <Data name="MinerClothesBreastsFantasy" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsGone" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsGone</Data>
+            <Data name="MinerClothesBreastsGone" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsNewSH" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsNewSH</Data>
+            <Data name="MinerClothesBreastsNewSH" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsNewSHSymmetry" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsNewSHSymmetry</Data>
+            <Data name="MinerClothesBreastsNewSHSymmetry" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsSmall" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsSmall</Data>
+            <Data name="MinerClothesBreastsSmall" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsSmall</Data>
+            <Data name="Armor_003BreastsSmall" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsSmall2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsSmall2</Data>
+            <Data name="MinerClothesBreastsSmall2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsSmall2</Data>
+            <Data name="Armor_003BreastsSmall2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003BreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsTogether" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsTogether</Data>
+            <Data name="MinerClothesBreastsTogether" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastTopSlope" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastTopSlope</Data>
+            <Data name="MinerClothesBreastTopSlope" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastWidth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastWidth</Data>
+            <Data name="MinerClothesBreastWidth" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesBreastWidth</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastSideShape" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastUnderDepth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0BreastsPressed_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0BreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Butt" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Butt</Data>
+            <Data name="Armor_003Butt" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Butt</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtSaggy_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtSaggy_v2</Data>
+            <Data name="Armor_003ButtSaggy_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtClassic" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtClassic</Data>
+            <Data name="Armor_003ButtClassic" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtCrack" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtCrack</Data>
+            <Data name="Armor_003ButtCrack" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtShape2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtShape2</Data>
+            <Data name="Armor_003ButtShape2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtSmall" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtSmall</Data>
+            <Data name="Armor_003ButtSmall" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtSmall</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtDimples" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtUnderFold" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtUnderFold</Data>
+            <Data name="Armor_003ButtUnderFold" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtPressed_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtPressed_v2</Data>
+            <Data name="Armor_003ButtPressed_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ButtNarrow_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ButtNarrow_v2</Data>
+            <Data name="Armor_003ButtNarrow_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="Armor_003CalfSize" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="Armor_003CalfSmooth" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CalfSmooth</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="Armor_003CalfFBThicc_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChestDepth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChestDepth</Data>
+            <Data name="MinerClothesChestDepth" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesChestDepth</Data>
+            <Data name="Armor_003ChestDepth" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChestWidth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChestWidth</Data>
+            <Data name="MinerClothesChestWidth" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesChestWidth</Data>
+            <Data name="Armor_003ChestWidth" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChubbyArms" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChubbyArms</Data>
+            <Data name="MinerClothesChubbyArms" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesChubbyArms</Data>
+            <Data name="Armor_001ChubbyArms" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001ChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChubbyButt" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChubbyButt</Data>
+            <Data name="Armor_003ChubbyButt" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChubbyLegs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChubbyLegs</Data>
+            <Data name="Armor_003ChubbyLegs" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ChubbyWaist" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ChubbyWaist</Data>
+            <Data name="Armor_003ChubbyWaist" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0CrotchBack" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0CrotchBack</Data>
+            <Data name="Armor_003CrotchBack" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CrotchBack</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Clavicle_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Clavicle_v2</Data>
+            <Data name="MinerClothesClavicle_v2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesClavicle_v2</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0DoubleMelon" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0DoubleMelon</Data>
+            <Data name="MinerClothesDoubleMelon" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ForearmSize" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ForearmSize</Data>
+            <Data name="Armor_001ForearmSize" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001ForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Groin" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Groin</Data>
+            <Data name="Armor_003Groin" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Groin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0HipBone" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0HipBone</Data>
+            <Data name="Armor_003HipBone" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003HipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0HipForward" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0HipForward</Data>
+            <Data name="Armor_003HipForward" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003HipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Hips" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Hips</Data>
+            <Data name="Armor_003Hips" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Hips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0HipUpperWidth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0HipUpperWidth</Data>
+            <Data name="Armor_003HipUpperWidth" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003HipUpperWidth</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0HipCarved" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0HipCarved</Data>
+            <Data name="Armor_003HipCarved" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003HipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0HipNarrow_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0HipNarrow_v2</Data>
+            <Data name="Armor_003HipNarrow_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003HipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0KneeHeight" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0KneeHeight</Data>
+            <Data name="Armor_003KneeHeight" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003KneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="Armor_003KneeShape" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003KneeShape</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0KneeTogether_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0KneeTogether_v2</Data>
+            <Data name="Armor_003KneeTogether_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003KneeTogether_v2</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0LegShapeClassic" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0LegShapeClassic</Data>
+            <Data name="Armor_003LegShapeClassic" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003LegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0LegsThin" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0LegsThin</Data>
+            <Data name="Armor_003LegsThin" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003LegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleAbs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleAbs</Data>
+            <Data name="Armor_003MuscleAbs" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleArms" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleArms</Data>
+            <Data name="MinerClothesMuscleArms" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesMuscleArms</Data>
+            <Data name="Armor_001MuscleArms" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001MuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleButt" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleButt</Data>
+            <Data name="Armor_003MuscleButt" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleLegs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleLegs</Data>
+            <Data name="Armor_003MuscleLegs" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MusclePecs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MusclePecs</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleBack_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleBack_v2</Data>
+            <Data name="MinerClothesMuscleBack_v2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesMuscleBack_v2</Data>
+            <Data name="Armor_003MuscleBack_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleMoreAbs_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleMoreAbs_v2</Data>
+            <Data name="Armor_003MuscleMoreAbs_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleMoreArms_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleMoreArms_v2</Data>
+            <Data name="MinerClothesMuscleMoreArms_v2" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesMuscleMoreArms_v2</Data>
+            <Data name="Armor_001MuscleMoreArms_v2" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001MuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0MuscleMoreLegs_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0MuscleMoreLegs_v2</Data>
+            <Data name="Armor_003MuscleMoreLegs_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003MuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NavelEven" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NavelEven</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="MaleUnderwearBody:0NeckSeam" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NeckSeam</Data>
+            <Data name="MinerClothesNeckSeam" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesNeckSeam</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NipBGone" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleDistance" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleDistance</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleDown" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleDown</Data>
+            <Data name="MinerClothesNippleDown" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesNippleDown</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleLength" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleManga" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleManga</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NipplePerkiness" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NipplePerkManga" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleSize" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleTip" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleTip</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleUp" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleUp</Data>
+            <Data name="MinerClothesNippleUp" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesNippleUp</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NipplePuffy_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0NippleInvert_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0NippleInvert_v2</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0PregnancyBelly" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0PregnancyBelly</Data>
+            <Data name="Armor_003PregnancyBelly" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003PregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0PushUp" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0PushUp</Data>
+            <Data name="MinerClothesPushUp" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesPushUp</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0RibsMore_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0RibsMore_v2</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0RibsProminance" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0RibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0RoundAss" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0RoundAss</Data>
+            <Data name="Armor_003RoundAss" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003RoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ShoulderSmooth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ShoulderSmooth</Data>
+            <Data name="MinerClothesShoulderSmooth" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ShoulderTweak" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ShoulderTweak</Data>
+            <Data name="MinerClothesShoulderTweak" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ShoulderWidth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ShoulderWidth</Data>
+            <Data name="MinerClothesShoulderWidth" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesShoulderWidth</Data>
+            <Data name="Armor_001ShoulderWidth" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001ShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0SlimThighs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0SlimThighs</Data>
+            <Data name="Armor_003SlimThighs" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003SlimThighs</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0SternumDepth" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0SternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0SternumHeight" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0SternumHeight</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Thighs" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Thighs</Data>
+            <Data name="Armor_003Thighs" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Thighs</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ThighOutsideThicc_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ThighOutsideThicc_v2</Data>
+            <Data name="Armor_003ThighOutsideThicc_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ThighInsideThicc_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ThighInsideThicc_v2</Data>
+            <Data name="Armor_003ThighInsideThicc_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0ThighFBThicc_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0ThighFBThicc_v2</Data>
+            <Data name="Armor_003ThighFBThicc_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003ThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0LegSpread_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0LegSpread_v2</Data>
+            <Data name="Armor_003LegSpread_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003LegSpread_v2</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0TummyTuck" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0TummyTuck</Data>
+            <Data name="Armor_003TummyTuck" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003TummyTuck</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0UNPHip_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0UNPHip_v2</Data>
+            <Data name="Armor_003UNPHip_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003UNPHip_v2</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Waist" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Waist</Data>
+            <Data name="Armor_003Waist" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Waist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0WaistHeight" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0WaistHeight</Data>
+            <Data name="Armor_003WaistHeight" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003WaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0WideWaistLine" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0WideWaistLine</Data>
+            <Data name="Armor_003WideWaistLine" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003WideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="Armor_001WristSize" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001WristSize</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:07BLeg_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:07BLeg_v2</Data>
+            <Data name="Armor_0037BLeg_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_0037BLeg_v2</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:07B Lower" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:07B Lower</Data>
+            <Data name="Armor_0037B Lower" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_0037B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:07B Upper" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:07B Upper</Data>
+            <Data name="MinerClothes7B Upper" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothes7B Upper</Data>
+            <Data name="Armor_0017B Upper" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_0017B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0VanillaSSEHi" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0VanillaSSEHi</Data>
+            <Data name="MinerClothesVanillaSSEHi" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesVanillaSSEHi</Data>
+            <Data name="Armor_001VanillaSSEHi" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001VanillaSSEHi</Data>
+            <Data name="Armor_003VanillaSSEHi" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003VanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0VanillaSSELo" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0VanillaSSELo</Data>
+            <Data name="MinerClothesVanillaSSELo" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesVanillaSSELo</Data>
+            <Data name="Armor_001VanillaSSELo" target="Armor_001" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_001VanillaSSELo</Data>
+            <Data name="Armor_003VanillaSSELo" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003VanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0OldBaseShape" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0OldBaseShape</Data>
+            <Data name="MinerClothesOldBaseShape" target="MinerClothes" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MinerClothesOldBaseShape</Data>
+            <Data name="Armor_003OldBaseShape" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003OldBaseShape</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="Armor_003Innieoutie" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Innieoutie</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="Armor_003Labiapuffyness" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Labiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="Armor_003LabiaMorePuffyness_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003LabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="Armor_003Labiaspread" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Labiaspread</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0LabiaNeat_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0LabiaNeat_v2</Data>
+            <Data name="Armor_003LabiaNeat_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003LabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0Cutepuffyness" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0Cutepuffyness</Data>
+            <Data name="Armor_003Cutepuffyness" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003Cutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0CBPC" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0CBPC</Data>
+            <Data name="Armor_003CBPC" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0CrotchGap" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0CrotchGap</Data>
+            <Data name="Armor_003CrotchGap" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003CrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="MaleUnderwearBody:0AnalLoose_v2" target="MaleUnderwearBody:0" local="true">Sentinel Mercenary's Armor 3BA 2.osd\MaleUnderwearBody:0AnalLoose_v2</Data>
+            <Data name="Armor_003AnalLoose_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003AnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="Armor_003AnalPosition_v2" target="Armor_003" local="true">Sentinel Mercenary's Armor 3BA 2.osd\Armor_003AnalPosition_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>

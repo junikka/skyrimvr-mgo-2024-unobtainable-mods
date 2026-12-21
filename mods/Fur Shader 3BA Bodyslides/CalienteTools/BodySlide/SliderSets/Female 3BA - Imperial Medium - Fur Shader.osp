@@ -1,0 +1,1365 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderSetInfo version="1">
+    <SliderSet name="Female 3BA - Imperial Medium - Fur Shader">
+        <DataFolder>Female 3BA - Imperial Medium - Fur Shader</DataFolder>
+        <SourceFile>Female 3BA - Imperial Medium - Fur Shader.nif</SourceFile>
+        <OutputPath>meshes\armor\imperial\f</OutputPath>
+        <OutputFile GenWeights="true">cuirassmedium</OutputFile>
+        <Shape target="3BA" DataFolder="Female CBBE - Body - Imperial Medium - Fur Shader">3BA</Shape>
+        <Shape target="3BA_Anus">3BA_Anus</Shape>
+        <Shape target="3BA_Vagina">3BA_Vagina</Shape>
+        <Shape target="ImpMed">ImpMed</Shape>
+        <Shape target="fur">fur</Shape>
+        <Shape target="fur.001">fur.001</Shape>
+        <Shape target="fur.002">fur.002</Shape>
+        <Shape target="fur.003">fur.003</Shape>
+        <Shape target="fur.004">fur.004</Shape>
+        <Shape target="fur.005">fur.005</Shape>
+        <Shape target="fur.006">fur.006</Shape>
+        <Shape target="fur.007">fur.007</Shape>
+        <Slider name="AnkleSize" invert="false" small="100" big="0">
+            <Data name="3BAAnkleSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAnkleSize</Data>
+        </Slider>
+        <Slider name="AppleCheeks" invert="false" small="0" big="0">
+            <Data name="3BAAppleCheeks" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAppleCheeks</Data>
+            <Data name="ImpMedAppleCheeks" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedAppleCheeks</Data>
+            <Data name="furAppleCheeks" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furAppleCheeks</Data>
+            <Data name="fur.001AppleCheeks" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001AppleCheeks</Data>
+            <Data name="fur.007AppleCheeks" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007AppleCheeks</Data>
+            <Data name="fur.002AppleCheeks" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002AppleCheeks</Data>
+            <Data name="fur.003AppleCheeks" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003AppleCheeks</Data>
+            <Data name="fur.004AppleCheeks" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004AppleCheeks</Data>
+            <Data name="fur.005AppleCheeks" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005AppleCheeks</Data>
+            <Data name="fur.006AppleCheeks" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006AppleCheeks</Data>
+            <Data name="3BA_VaginaAppleCheeks" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaAppleCheeks</Data>
+            <Data name="3BA_AnusAppleCheeks" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusAppleCheeks</Data>
+        </Slider>
+        <Slider name="Arms" invert="false" small="0" big="0">
+            <Data name="3BAArms" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAArms</Data>
+            <Data name="ImpMedArms" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedArms</Data>
+        </Slider>
+        <Slider name="Back" invert="false" small="0" big="0">
+            <Data name="3BABack" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABack</Data>
+            <Data name="ImpMedBack" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBack</Data>
+            <Data name="furBack" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBack</Data>
+            <Data name="fur.001Back" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Back</Data>
+            <Data name="fur.007Back" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Back</Data>
+            <Data name="fur.002Back" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Back</Data>
+            <Data name="fur.003Back" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Back</Data>
+            <Data name="fur.004Back" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Back</Data>
+            <Data name="fur.005Back" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Back</Data>
+            <Data name="fur.006Back" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Back</Data>
+        </Slider>
+        <Slider name="BackArch" invert="false" small="0" big="0">
+            <Data name="3BABackArch" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABackArch</Data>
+            <Data name="ImpMedBackArch" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBackArch</Data>
+            <Data name="furBackArch" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBackArch</Data>
+            <Data name="fur.001BackArch" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BackArch</Data>
+            <Data name="fur.007BackArch" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BackArch</Data>
+            <Data name="fur.002BackArch" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BackArch</Data>
+            <Data name="fur.003BackArch" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BackArch</Data>
+            <Data name="fur.004BackArch" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BackArch</Data>
+            <Data name="fur.005BackArch" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BackArch</Data>
+            <Data name="fur.006BackArch" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BackArch</Data>
+        </Slider>
+        <Slider name="Belly" invert="false" small="0" big="0">
+            <Data name="3BABelly" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABelly</Data>
+            <Data name="ImpMedBelly" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBelly</Data>
+            <Data name="furBelly" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBelly</Data>
+            <Data name="fur.001Belly" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Belly</Data>
+            <Data name="fur.007Belly" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Belly</Data>
+            <Data name="fur.002Belly" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Belly</Data>
+            <Data name="fur.003Belly" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Belly</Data>
+            <Data name="fur.004Belly" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Belly</Data>
+            <Data name="fur.005Belly" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Belly</Data>
+            <Data name="fur.006Belly" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Belly</Data>
+        </Slider>
+        <Slider name="BigBelly" invert="false" small="0" big="0">
+            <Data name="3BABigBelly" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABigBelly</Data>
+            <Data name="ImpMedBigBelly" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBigBelly</Data>
+            <Data name="furBigBelly" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBigBelly</Data>
+            <Data name="fur.001BigBelly" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BigBelly</Data>
+            <Data name="fur.007BigBelly" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BigBelly</Data>
+            <Data name="fur.002BigBelly" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BigBelly</Data>
+            <Data name="fur.003BigBelly" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BigBelly</Data>
+            <Data name="fur.004BigBelly" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BigBelly</Data>
+            <Data name="fur.005BigBelly" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BigBelly</Data>
+            <Data name="fur.006BigBelly" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BigBelly</Data>
+            <Data name="3BA_VaginaBigBelly" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaBigBelly</Data>
+        </Slider>
+        <Slider name="BigButt" invert="false" small="0" big="0">
+            <Data name="3BABigButt" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABigButt</Data>
+            <Data name="ImpMedBigButt" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBigButt</Data>
+            <Data name="furBigButt" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBigButt</Data>
+            <Data name="fur.001BigButt" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BigButt</Data>
+            <Data name="fur.007BigButt" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BigButt</Data>
+            <Data name="fur.002BigButt" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BigButt</Data>
+            <Data name="fur.003BigButt" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BigButt</Data>
+            <Data name="fur.004BigButt" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BigButt</Data>
+            <Data name="fur.005BigButt" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BigButt</Data>
+            <Data name="fur.006BigButt" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BigButt</Data>
+            <Data name="3BA_VaginaBigButt" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaBigButt</Data>
+            <Data name="3BA_AnusBigButt" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusBigButt</Data>
+        </Slider>
+        <Slider name="BigTorso" invert="false" small="0" big="0">
+            <Data name="3BABigTorso" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABigTorso</Data>
+            <Data name="ImpMedBigTorso" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBigTorso</Data>
+            <Data name="furBigTorso" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBigTorso</Data>
+            <Data name="fur.001BigTorso" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BigTorso</Data>
+            <Data name="fur.007BigTorso" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BigTorso</Data>
+            <Data name="fur.002BigTorso" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BigTorso</Data>
+            <Data name="fur.003BigTorso" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BigTorso</Data>
+            <Data name="fur.004BigTorso" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BigTorso</Data>
+            <Data name="fur.005BigTorso" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BigTorso</Data>
+            <Data name="fur.006BigTorso" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BigTorso</Data>
+        </Slider>
+        <Slider name="BreastCenter" invert="false" small="0" big="0">
+            <Data name="3BABreastCenter" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastCenter</Data>
+            <Data name="ImpMedBreastCenter" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastCenter</Data>
+        </Slider>
+        <Slider name="BreastCenterBig" invert="false" small="0" big="0">
+            <Data name="3BABreastCenterBig" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastCenterBig</Data>
+            <Data name="ImpMedBreastCenterBig" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastCenterBig</Data>
+        </Slider>
+        <Slider name="BreastCleavage" invert="false" small="0" big="0">
+            <Data name="3BABreastCleavage" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastCleavage</Data>
+            <Data name="ImpMedBreastCleavage" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastCleavage</Data>
+        </Slider>
+        <Slider name="BreastFlatness2" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastFlatness2</Data>
+            <Data name="ImpMedBreastFlatness2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastFlatness2</Data>
+        </Slider>
+        <Slider name="BreastFlatness" invert="false" small="0" big="0">
+            <Data name="3BABreastFlatness" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastFlatness</Data>
+            <Data name="ImpMedBreastFlatness" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastFlatness</Data>
+        </Slider>
+        <Slider name="BreastGravity2" invert="false" small="0" big="0">
+            <Data name="3BABreastGravity2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastGravity2</Data>
+            <Data name="ImpMedBreastGravity2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastGravity2</Data>
+        </Slider>
+        <Slider name="BreastHeight" invert="false" small="0" big="0">
+            <Data name="3BABreastHeight" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastHeight</Data>
+            <Data name="ImpMedBreastHeight" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastHeight</Data>
+        </Slider>
+        <Slider name="BreastPerkiness" invert="false" small="0" big="0">
+            <Data name="3BABreastPerkiness" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastPerkiness</Data>
+            <Data name="ImpMedBreastPerkiness" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastPerkiness</Data>
+        </Slider>
+        <Slider name="Breasts" invert="false" small="0" big="0">
+            <Data name="3BABreasts" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreasts</Data>
+            <Data name="ImpMedBreasts" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreasts</Data>
+        </Slider>
+        <Slider name="BreastsFantasy" invert="false" small="0" big="0">
+            <Data name="3BABreastsFantasy" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsFantasy</Data>
+            <Data name="ImpMedBreastsFantasy" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsFantasy</Data>
+        </Slider>
+        <Slider name="BreastsGone" invert="false" small="0" big="0">
+            <Data name="3BABreastsGone" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsGone</Data>
+            <Data name="ImpMedBreastsGone" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsGone</Data>
+        </Slider>
+        <Slider name="BreastsNewSH" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSH" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsNewSH</Data>
+            <Data name="ImpMedBreastsNewSH" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsNewSH</Data>
+        </Slider>
+        <Slider name="BreastsSmall" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsSmall</Data>
+            <Data name="ImpMedBreastsSmall" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsSmall</Data>
+            <Data name="furBreastsSmall" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBreastsSmall</Data>
+            <Data name="fur.001BreastsSmall" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BreastsSmall</Data>
+            <Data name="fur.007BreastsSmall" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BreastsSmall</Data>
+            <Data name="fur.002BreastsSmall" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BreastsSmall</Data>
+            <Data name="fur.003BreastsSmall" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BreastsSmall</Data>
+            <Data name="fur.004BreastsSmall" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BreastsSmall</Data>
+            <Data name="fur.005BreastsSmall" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BreastsSmall</Data>
+            <Data name="fur.006BreastsSmall" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BreastsSmall</Data>
+        </Slider>
+        <Slider name="BreastsSmall2" invert="false" small="0" big="0">
+            <Data name="3BABreastsSmall2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsSmall2</Data>
+            <Data name="ImpMedBreastsSmall2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsSmall2</Data>
+            <Data name="furBreastsSmall2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBreastsSmall2</Data>
+            <Data name="fur.001BreastsSmall2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BreastsSmall2</Data>
+            <Data name="fur.007BreastsSmall2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BreastsSmall2</Data>
+            <Data name="fur.002BreastsSmall2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BreastsSmall2</Data>
+            <Data name="fur.003BreastsSmall2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BreastsSmall2</Data>
+            <Data name="fur.004BreastsSmall2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BreastsSmall2</Data>
+            <Data name="fur.005BreastsSmall2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BreastsSmall2</Data>
+            <Data name="fur.006BreastsSmall2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BreastsSmall2</Data>
+        </Slider>
+        <Slider name="BreastsTogether" invert="false" small="0" big="0">
+            <Data name="3BABreastsTogether" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsTogether</Data>
+            <Data name="ImpMedBreastsTogether" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsTogether</Data>
+        </Slider>
+        <Slider name="BreastTopSlope" invert="false" small="0" big="0">
+            <Data name="3BABreastTopSlope" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastTopSlope</Data>
+            <Data name="ImpMedBreastTopSlope" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastTopSlope</Data>
+        </Slider>
+        <Slider name="BreastWidth" invert="false" small="0" big="0">
+            <Data name="3BABreastWidth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastWidth</Data>
+            <Data name="ImpMedBreastWidth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastWidth</Data>
+        </Slider>
+        <Slider name="Butt" invert="false" small="0" big="0">
+            <Data name="3BAButt" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButt</Data>
+            <Data name="ImpMedButt" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButt</Data>
+            <Data name="furButt" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButt</Data>
+            <Data name="fur.001Butt" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Butt</Data>
+            <Data name="fur.007Butt" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Butt</Data>
+            <Data name="fur.002Butt" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Butt</Data>
+            <Data name="fur.003Butt" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Butt</Data>
+            <Data name="fur.004Butt" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Butt</Data>
+            <Data name="fur.005Butt" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Butt</Data>
+            <Data name="fur.006Butt" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Butt</Data>
+            <Data name="3BA_VaginaButt" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButt</Data>
+            <Data name="3BA_AnusButt" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButt</Data>
+        </Slider>
+        <Slider name="ButtClassic" invert="false" small="0" big="0">
+            <Data name="3BAButtClassic" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtClassic</Data>
+            <Data name="ImpMedButtClassic" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtClassic</Data>
+            <Data name="furButtClassic" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtClassic</Data>
+            <Data name="fur.001ButtClassic" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtClassic</Data>
+            <Data name="fur.007ButtClassic" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtClassic</Data>
+            <Data name="fur.002ButtClassic" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtClassic</Data>
+            <Data name="fur.003ButtClassic" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtClassic</Data>
+            <Data name="fur.004ButtClassic" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtClassic</Data>
+            <Data name="fur.005ButtClassic" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtClassic</Data>
+            <Data name="fur.006ButtClassic" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtClassic</Data>
+            <Data name="3BA_VaginaButtClassic" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtClassic</Data>
+            <Data name="3BA_AnusButtClassic" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtClassic</Data>
+        </Slider>
+        <Slider name="ButtCrack" invert="false" small="0" big="0">
+            <Data name="3BAButtCrack" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtCrack</Data>
+            <Data name="ImpMedButtCrack" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtCrack</Data>
+            <Data name="furButtCrack" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtCrack</Data>
+            <Data name="fur.001ButtCrack" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtCrack</Data>
+            <Data name="fur.007ButtCrack" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtCrack</Data>
+            <Data name="fur.002ButtCrack" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtCrack</Data>
+            <Data name="fur.003ButtCrack" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtCrack</Data>
+            <Data name="fur.004ButtCrack" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtCrack</Data>
+            <Data name="fur.005ButtCrack" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtCrack</Data>
+            <Data name="fur.006ButtCrack" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtCrack</Data>
+            <Data name="3BA_VaginaButtCrack" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtCrack</Data>
+            <Data name="3BA_AnusButtCrack" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtCrack</Data>
+        </Slider>
+        <Slider name="ButtShape2" invert="false" small="0" big="0">
+            <Data name="3BAButtShape2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtShape2</Data>
+            <Data name="ImpMedButtShape2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtShape2</Data>
+            <Data name="furButtShape2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtShape2</Data>
+            <Data name="fur.001ButtShape2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtShape2</Data>
+            <Data name="fur.007ButtShape2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtShape2</Data>
+            <Data name="fur.002ButtShape2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtShape2</Data>
+            <Data name="fur.003ButtShape2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtShape2</Data>
+            <Data name="fur.004ButtShape2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtShape2</Data>
+            <Data name="fur.005ButtShape2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtShape2</Data>
+            <Data name="fur.006ButtShape2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtShape2</Data>
+            <Data name="3BA_VaginaButtShape2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtShape2</Data>
+            <Data name="3BA_AnusButtShape2" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtShape2</Data>
+        </Slider>
+        <Slider name="ButtSmall" invert="false" small="0" big="0">
+            <Data name="3BAButtSmall" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtSmall</Data>
+            <Data name="ImpMedButtSmall" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtSmall</Data>
+            <Data name="furButtSmall" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtSmall</Data>
+            <Data name="fur.001ButtSmall" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtSmall</Data>
+            <Data name="fur.007ButtSmall" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtSmall</Data>
+            <Data name="fur.002ButtSmall" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtSmall</Data>
+            <Data name="fur.003ButtSmall" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtSmall</Data>
+            <Data name="fur.004ButtSmall" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtSmall</Data>
+            <Data name="fur.005ButtSmall" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtSmall</Data>
+            <Data name="fur.006ButtSmall" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtSmall</Data>
+            <Data name="3BA_VaginaButtSmall" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtSmall</Data>
+            <Data name="3BA_AnusButtSmall" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtSmall</Data>
+        </Slider>
+        <Slider name="CalfSize" invert="false" small="0" big="0">
+            <Data name="3BACalfSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACalfSize</Data>
+        </Slider>
+        <Slider name="CalfSmooth" invert="false" small="0" big="0">
+            <Data name="3BACalfSmooth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACalfSmooth</Data>
+        </Slider>
+        <Slider name="ChestDepth" invert="false" small="0" big="0">
+            <Data name="3BAChestDepth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChestDepth</Data>
+            <Data name="ImpMedChestDepth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChestDepth</Data>
+            <Data name="furChestDepth" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furChestDepth</Data>
+            <Data name="fur.001ChestDepth" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ChestDepth</Data>
+            <Data name="fur.007ChestDepth" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ChestDepth</Data>
+            <Data name="fur.002ChestDepth" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ChestDepth</Data>
+            <Data name="fur.003ChestDepth" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ChestDepth</Data>
+            <Data name="fur.004ChestDepth" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ChestDepth</Data>
+            <Data name="fur.005ChestDepth" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ChestDepth</Data>
+            <Data name="fur.006ChestDepth" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ChestDepth</Data>
+        </Slider>
+        <Slider name="ChestWidth" invert="false" small="0" big="0">
+            <Data name="3BAChestWidth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChestWidth</Data>
+            <Data name="ImpMedChestWidth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChestWidth</Data>
+            <Data name="furChestWidth" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furChestWidth</Data>
+            <Data name="fur.001ChestWidth" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ChestWidth</Data>
+            <Data name="fur.007ChestWidth" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ChestWidth</Data>
+            <Data name="fur.002ChestWidth" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ChestWidth</Data>
+            <Data name="fur.003ChestWidth" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ChestWidth</Data>
+            <Data name="fur.004ChestWidth" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ChestWidth</Data>
+            <Data name="fur.005ChestWidth" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ChestWidth</Data>
+            <Data name="fur.006ChestWidth" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ChestWidth</Data>
+        </Slider>
+        <Slider name="ChubbyArms" invert="false" small="0" big="0">
+            <Data name="3BAChubbyArms" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChubbyArms</Data>
+            <Data name="ImpMedChubbyArms" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChubbyArms</Data>
+        </Slider>
+        <Slider name="ChubbyButt" invert="false" small="0" big="0">
+            <Data name="3BAChubbyButt" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChubbyButt</Data>
+            <Data name="ImpMedChubbyButt" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChubbyButt</Data>
+            <Data name="furChubbyButt" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furChubbyButt</Data>
+            <Data name="fur.001ChubbyButt" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ChubbyButt</Data>
+            <Data name="fur.007ChubbyButt" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ChubbyButt</Data>
+            <Data name="fur.002ChubbyButt" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ChubbyButt</Data>
+            <Data name="fur.003ChubbyButt" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ChubbyButt</Data>
+            <Data name="fur.004ChubbyButt" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ChubbyButt</Data>
+            <Data name="fur.005ChubbyButt" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ChubbyButt</Data>
+            <Data name="fur.006ChubbyButt" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ChubbyButt</Data>
+            <Data name="3BA_VaginaChubbyButt" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaChubbyButt</Data>
+            <Data name="3BA_AnusChubbyButt" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusChubbyButt</Data>
+        </Slider>
+        <Slider name="ChubbyLegs" invert="false" small="0" big="0">
+            <Data name="3BAChubbyLegs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChubbyLegs</Data>
+            <Data name="ImpMedChubbyLegs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChubbyLegs</Data>
+            <Data name="furChubbyLegs" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furChubbyLegs</Data>
+            <Data name="fur.001ChubbyLegs" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ChubbyLegs</Data>
+            <Data name="fur.007ChubbyLegs" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ChubbyLegs</Data>
+            <Data name="fur.002ChubbyLegs" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ChubbyLegs</Data>
+            <Data name="fur.003ChubbyLegs" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ChubbyLegs</Data>
+            <Data name="fur.004ChubbyLegs" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ChubbyLegs</Data>
+            <Data name="fur.005ChubbyLegs" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ChubbyLegs</Data>
+            <Data name="fur.006ChubbyLegs" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ChubbyLegs</Data>
+            <Data name="3BA_VaginaChubbyLegs" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaChubbyLegs</Data>
+            <Data name="3BA_AnusChubbyLegs" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusChubbyLegs</Data>
+        </Slider>
+        <Slider name="ChubbyWaist" invert="false" small="0" big="0">
+            <Data name="3BAChubbyWaist" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAChubbyWaist</Data>
+            <Data name="ImpMedChubbyWaist" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedChubbyWaist</Data>
+            <Data name="furChubbyWaist" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furChubbyWaist</Data>
+            <Data name="fur.001ChubbyWaist" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ChubbyWaist</Data>
+            <Data name="fur.007ChubbyWaist" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ChubbyWaist</Data>
+            <Data name="fur.002ChubbyWaist" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ChubbyWaist</Data>
+            <Data name="fur.003ChubbyWaist" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ChubbyWaist</Data>
+            <Data name="fur.004ChubbyWaist" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ChubbyWaist</Data>
+            <Data name="fur.005ChubbyWaist" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ChubbyWaist</Data>
+            <Data name="fur.006ChubbyWaist" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ChubbyWaist</Data>
+            <Data name="3BA_VaginaChubbyWaist" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaChubbyWaist</Data>
+            <Data name="3BA_AnusChubbyWaist" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusChubbyWaist</Data>
+        </Slider>
+        <Slider name="CrotchBack" invert="false" small="0" big="0">
+            <Data name="3BACrotchBack" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACrotchBack</Data>
+            <Data name="ImpMedCrotchBack" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedCrotchBack</Data>
+            <Data name="furCrotchBack" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furCrotchBack</Data>
+            <Data name="fur.001CrotchBack" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001CrotchBack</Data>
+            <Data name="fur.007CrotchBack" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007CrotchBack</Data>
+            <Data name="fur.002CrotchBack" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002CrotchBack</Data>
+            <Data name="fur.003CrotchBack" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003CrotchBack</Data>
+            <Data name="fur.004CrotchBack" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004CrotchBack</Data>
+            <Data name="fur.005CrotchBack" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005CrotchBack</Data>
+            <Data name="fur.006CrotchBack" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006CrotchBack</Data>
+            <Data name="3BA_VaginaCrotchBack" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaCrotchBack</Data>
+            <Data name="3BA_AnusCrotchBack" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusCrotchBack</Data>
+        </Slider>
+        <Slider name="DoubleMelon" invert="false" small="0" big="0">
+            <Data name="3BADoubleMelon" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BADoubleMelon</Data>
+            <Data name="ImpMedDoubleMelon" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedDoubleMelon</Data>
+        </Slider>
+        <Slider name="ForearmSize" invert="false" small="0" big="0">
+            <Data name="3BAForearmSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAForearmSize</Data>
+        </Slider>
+        <Slider name="Groin" invert="false" small="0" big="0">
+            <Data name="3BAGroin" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAGroin</Data>
+            <Data name="ImpMedGroin" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedGroin</Data>
+            <Data name="furGroin" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furGroin</Data>
+            <Data name="fur.001Groin" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Groin</Data>
+            <Data name="fur.007Groin" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Groin</Data>
+            <Data name="fur.002Groin" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Groin</Data>
+            <Data name="fur.003Groin" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Groin</Data>
+            <Data name="fur.004Groin" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Groin</Data>
+            <Data name="fur.005Groin" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Groin</Data>
+            <Data name="fur.006Groin" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Groin</Data>
+            <Data name="3BA_VaginaGroin" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaGroin</Data>
+            <Data name="3BA_AnusGroin" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusGroin</Data>
+        </Slider>
+        <Slider name="HipBone" invert="false" small="0" big="0">
+            <Data name="3BAHipBone" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHipBone</Data>
+            <Data name="ImpMedHipBone" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHipBone</Data>
+            <Data name="furHipBone" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHipBone</Data>
+            <Data name="fur.001HipBone" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001HipBone</Data>
+            <Data name="fur.007HipBone" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007HipBone</Data>
+            <Data name="fur.002HipBone" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002HipBone</Data>
+            <Data name="fur.003HipBone" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003HipBone</Data>
+            <Data name="fur.004HipBone" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004HipBone</Data>
+            <Data name="fur.005HipBone" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005HipBone</Data>
+            <Data name="fur.006HipBone" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006HipBone</Data>
+            <Data name="3BA_VaginaHipBone" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaHipBone</Data>
+        </Slider>
+        <Slider name="HipForward" invert="false" small="0" big="0">
+            <Data name="3BAHipForward" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHipForward</Data>
+            <Data name="ImpMedHipForward" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHipForward</Data>
+            <Data name="furHipForward" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHipForward</Data>
+            <Data name="fur.001HipForward" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001HipForward</Data>
+            <Data name="fur.007HipForward" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007HipForward</Data>
+            <Data name="fur.002HipForward" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002HipForward</Data>
+            <Data name="fur.003HipForward" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003HipForward</Data>
+            <Data name="fur.004HipForward" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004HipForward</Data>
+            <Data name="fur.005HipForward" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005HipForward</Data>
+            <Data name="fur.006HipForward" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006HipForward</Data>
+            <Data name="3BA_VaginaHipForward" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaHipForward</Data>
+            <Data name="3BA_AnusHipForward" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusHipForward</Data>
+        </Slider>
+        <Slider name="Hips" invert="false" small="0" big="0">
+            <Data name="3BAHips" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHips</Data>
+            <Data name="ImpMedHips" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHips</Data>
+            <Data name="furHips" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHips</Data>
+            <Data name="fur.001Hips" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Hips</Data>
+            <Data name="fur.007Hips" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Hips</Data>
+            <Data name="fur.002Hips" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Hips</Data>
+            <Data name="fur.003Hips" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Hips</Data>
+            <Data name="fur.004Hips" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Hips</Data>
+            <Data name="fur.005Hips" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Hips</Data>
+            <Data name="fur.006Hips" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Hips</Data>
+            <Data name="3BA_VaginaHips" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaHips</Data>
+            <Data name="3BA_AnusHips" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusHips</Data>
+        </Slider>
+        <Slider name="HipUpperWidth" invert="false" small="0" big="0">
+            <Data name="3BAHipUpperWidth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHipUpperWidth</Data>
+            <Data name="ImpMedHipUpperWidth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHipUpperWidth</Data>
+            <Data name="furHipUpperWidth" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHipUpperWidth</Data>
+            <Data name="fur.001HipUpperWidth" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001HipUpperWidth</Data>
+            <Data name="fur.007HipUpperWidth" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007HipUpperWidth</Data>
+            <Data name="fur.002HipUpperWidth" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002HipUpperWidth</Data>
+            <Data name="fur.003HipUpperWidth" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003HipUpperWidth</Data>
+            <Data name="fur.004HipUpperWidth" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004HipUpperWidth</Data>
+            <Data name="fur.005HipUpperWidth" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005HipUpperWidth</Data>
+            <Data name="fur.006HipUpperWidth" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006HipUpperWidth</Data>
+        </Slider>
+        <Slider name="KneeHeight" invert="false" small="0" big="0">
+            <Data name="3BAKneeHeight" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAKneeHeight</Data>
+            <Data name="ImpMedKneeHeight" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedKneeHeight</Data>
+            <Data name="furKneeHeight" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furKneeHeight</Data>
+            <Data name="fur.001KneeHeight" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001KneeHeight</Data>
+            <Data name="fur.007KneeHeight" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007KneeHeight</Data>
+            <Data name="fur.002KneeHeight" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002KneeHeight</Data>
+            <Data name="fur.003KneeHeight" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003KneeHeight</Data>
+            <Data name="fur.004KneeHeight" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004KneeHeight</Data>
+            <Data name="fur.005KneeHeight" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005KneeHeight</Data>
+            <Data name="fur.006KneeHeight" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006KneeHeight</Data>
+        </Slider>
+        <Slider name="KneeShape" invert="false" small="0" big="0">
+            <Data name="3BAKneeShape" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAKneeShape</Data>
+            <Data name="ImpMedKneeShape" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedKneeShape</Data>
+            <Data name="furKneeShape" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furKneeShape</Data>
+            <Data name="fur.001KneeShape" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001KneeShape</Data>
+            <Data name="fur.007KneeShape" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007KneeShape</Data>
+            <Data name="fur.002KneeShape" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002KneeShape</Data>
+            <Data name="fur.003KneeShape" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003KneeShape</Data>
+            <Data name="fur.004KneeShape" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004KneeShape</Data>
+            <Data name="fur.005KneeShape" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005KneeShape</Data>
+            <Data name="fur.006KneeShape" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006KneeShape</Data>
+        </Slider>
+        <Slider name="LegShapeClassic" invert="false" small="0" big="0">
+            <Data name="3BALegShapeClassic" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALegShapeClassic</Data>
+            <Data name="ImpMedLegShapeClassic" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLegShapeClassic</Data>
+            <Data name="furLegShapeClassic" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLegShapeClassic</Data>
+            <Data name="fur.001LegShapeClassic" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001LegShapeClassic</Data>
+            <Data name="fur.007LegShapeClassic" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LegShapeClassic</Data>
+            <Data name="fur.002LegShapeClassic" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002LegShapeClassic</Data>
+            <Data name="fur.003LegShapeClassic" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003LegShapeClassic</Data>
+            <Data name="fur.004LegShapeClassic" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004LegShapeClassic</Data>
+            <Data name="fur.005LegShapeClassic" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005LegShapeClassic</Data>
+            <Data name="fur.006LegShapeClassic" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LegShapeClassic</Data>
+        </Slider>
+        <Slider name="LegsThin" invert="false" small="0" big="0">
+            <Data name="3BALegsThin" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALegsThin</Data>
+            <Data name="ImpMedLegsThin" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLegsThin</Data>
+            <Data name="furLegsThin" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLegsThin</Data>
+            <Data name="fur.001LegsThin" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001LegsThin</Data>
+            <Data name="fur.007LegsThin" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LegsThin</Data>
+            <Data name="fur.002LegsThin" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002LegsThin</Data>
+            <Data name="fur.003LegsThin" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003LegsThin</Data>
+            <Data name="fur.004LegsThin" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004LegsThin</Data>
+            <Data name="fur.005LegsThin" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005LegsThin</Data>
+            <Data name="fur.006LegsThin" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LegsThin</Data>
+        </Slider>
+        <Slider name="MuscleAbs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleAbs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleAbs</Data>
+            <Data name="ImpMedMuscleAbs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleAbs</Data>
+            <Data name="furMuscleAbs" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleAbs</Data>
+            <Data name="fur.001MuscleAbs" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleAbs</Data>
+            <Data name="fur.007MuscleAbs" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleAbs</Data>
+            <Data name="fur.002MuscleAbs" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleAbs</Data>
+            <Data name="fur.003MuscleAbs" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleAbs</Data>
+            <Data name="fur.004MuscleAbs" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleAbs</Data>
+            <Data name="fur.005MuscleAbs" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleAbs</Data>
+            <Data name="fur.006MuscleAbs" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleAbs</Data>
+        </Slider>
+        <Slider name="MuscleArms" invert="false" small="0" big="0">
+            <Data name="3BAMuscleArms" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleArms</Data>
+            <Data name="ImpMedMuscleArms" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleArms</Data>
+        </Slider>
+        <Slider name="MuscleButt" invert="false" small="0" big="0">
+            <Data name="3BAMuscleButt" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleButt</Data>
+            <Data name="ImpMedMuscleButt" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleButt</Data>
+            <Data name="furMuscleButt" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleButt</Data>
+            <Data name="fur.001MuscleButt" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleButt</Data>
+            <Data name="fur.007MuscleButt" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleButt</Data>
+            <Data name="fur.002MuscleButt" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleButt</Data>
+            <Data name="fur.003MuscleButt" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleButt</Data>
+            <Data name="fur.004MuscleButt" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleButt</Data>
+            <Data name="fur.005MuscleButt" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleButt</Data>
+            <Data name="fur.006MuscleButt" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleButt</Data>
+        </Slider>
+        <Slider name="MuscleLegs" invert="false" small="0" big="0">
+            <Data name="3BAMuscleLegs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleLegs</Data>
+            <Data name="ImpMedMuscleLegs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleLegs</Data>
+            <Data name="furMuscleLegs" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleLegs</Data>
+            <Data name="fur.001MuscleLegs" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleLegs</Data>
+            <Data name="fur.007MuscleLegs" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleLegs</Data>
+            <Data name="fur.002MuscleLegs" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleLegs</Data>
+            <Data name="fur.003MuscleLegs" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleLegs</Data>
+            <Data name="fur.004MuscleLegs" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleLegs</Data>
+            <Data name="fur.005MuscleLegs" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleLegs</Data>
+            <Data name="fur.006MuscleLegs" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleLegs</Data>
+            <Data name="3BA_VaginaMuscleLegs" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaMuscleLegs</Data>
+            <Data name="3BA_AnusMuscleLegs" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusMuscleLegs</Data>
+        </Slider>
+        <Slider name="MusclePecs" invert="false" small="0" big="0">
+            <Data name="3BAMusclePecs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMusclePecs</Data>
+            <Data name="ImpMedMusclePecs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMusclePecs</Data>
+        </Slider>
+        <Slider name="NeckSeam" invert="false" small="100" big="0" hidden="true">
+            <Data name="3BANeckSeam" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANeckSeam</Data>
+            <Data name="ImpMedNeckSeam" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNeckSeam</Data>
+        </Slider>
+        <Slider name="NippleDown" invert="false" small="0" big="0">
+            <Data name="3BANippleDown" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleDown</Data>
+            <Data name="ImpMedNippleDown" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleDown</Data>
+        </Slider>
+        <Slider name="NipplePerkiness" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkiness" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANipplePerkiness</Data>
+            <Data name="ImpMedNipplePerkiness" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNipplePerkiness</Data>
+        </Slider>
+        <Slider name="NipplePerkManga" invert="false" small="0" big="0">
+            <Data name="3BANipplePerkManga" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANipplePerkManga</Data>
+            <Data name="ImpMedNipplePerkManga" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNipplePerkManga</Data>
+        </Slider>
+        <Slider name="NippleUp" invert="false" small="0" big="0">
+            <Data name="3BANippleUp" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleUp</Data>
+            <Data name="ImpMedNippleUp" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleUp</Data>
+        </Slider>
+        <Slider name="PregnancyBelly" invert="false" small="0" big="0">
+            <Data name="3BAPregnancyBelly" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAPregnancyBelly</Data>
+            <Data name="ImpMedPregnancyBelly" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedPregnancyBelly</Data>
+            <Data name="furPregnancyBelly" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furPregnancyBelly</Data>
+            <Data name="fur.001PregnancyBelly" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001PregnancyBelly</Data>
+            <Data name="fur.007PregnancyBelly" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007PregnancyBelly</Data>
+            <Data name="fur.002PregnancyBelly" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002PregnancyBelly</Data>
+            <Data name="fur.003PregnancyBelly" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003PregnancyBelly</Data>
+            <Data name="fur.004PregnancyBelly" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004PregnancyBelly</Data>
+            <Data name="fur.005PregnancyBelly" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005PregnancyBelly</Data>
+            <Data name="fur.006PregnancyBelly" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006PregnancyBelly</Data>
+            <Data name="3BA_VaginaPregnancyBelly" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaPregnancyBelly</Data>
+        </Slider>
+        <Slider name="PushUp" invert="false" small="0" big="0">
+            <Data name="3BAPushUp" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAPushUp</Data>
+            <Data name="ImpMedPushUp" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedPushUp</Data>
+        </Slider>
+        <Slider name="RibsProminance" invert="false" small="0" big="0">
+            <Data name="3BARibsProminance" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BARibsProminance</Data>
+            <Data name="ImpMedRibsProminance" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedRibsProminance</Data>
+        </Slider>
+        <Slider name="RoundAss" invert="false" small="0" big="0">
+            <Data name="3BARoundAss" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BARoundAss</Data>
+            <Data name="ImpMedRoundAss" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedRoundAss</Data>
+            <Data name="furRoundAss" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furRoundAss</Data>
+            <Data name="fur.001RoundAss" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001RoundAss</Data>
+            <Data name="fur.007RoundAss" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007RoundAss</Data>
+            <Data name="fur.002RoundAss" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002RoundAss</Data>
+            <Data name="fur.003RoundAss" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003RoundAss</Data>
+            <Data name="fur.004RoundAss" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004RoundAss</Data>
+            <Data name="fur.005RoundAss" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005RoundAss</Data>
+            <Data name="fur.006RoundAss" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006RoundAss</Data>
+            <Data name="3BA_VaginaRoundAss" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaRoundAss</Data>
+            <Data name="3BA_AnusRoundAss" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusRoundAss</Data>
+        </Slider>
+        <Slider name="ShoulderSmooth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderSmooth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAShoulderSmooth</Data>
+            <Data name="ImpMedShoulderSmooth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedShoulderSmooth</Data>
+        </Slider>
+        <Slider name="ShoulderTweak" invert="false" small="0" big="0">
+            <Data name="3BAShoulderTweak" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAShoulderTweak</Data>
+            <Data name="ImpMedShoulderTweak" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedShoulderTweak</Data>
+        </Slider>
+        <Slider name="ShoulderWidth" invert="false" small="0" big="0">
+            <Data name="3BAShoulderWidth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAShoulderWidth</Data>
+            <Data name="ImpMedShoulderWidth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedShoulderWidth</Data>
+            <Data name="furShoulderWidth" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furShoulderWidth</Data>
+            <Data name="fur.001ShoulderWidth" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ShoulderWidth</Data>
+            <Data name="fur.007ShoulderWidth" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ShoulderWidth</Data>
+            <Data name="fur.002ShoulderWidth" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ShoulderWidth</Data>
+            <Data name="fur.003ShoulderWidth" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ShoulderWidth</Data>
+            <Data name="fur.004ShoulderWidth" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ShoulderWidth</Data>
+            <Data name="fur.005ShoulderWidth" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ShoulderWidth</Data>
+            <Data name="fur.006ShoulderWidth" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ShoulderWidth</Data>
+        </Slider>
+        <Slider name="SlimThighs" invert="false" small="0" big="0">
+            <Data name="3BASlimThighs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BASlimThighs</Data>
+            <Data name="ImpMedSlimThighs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedSlimThighs</Data>
+            <Data name="furSlimThighs" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furSlimThighs</Data>
+            <Data name="fur.001SlimThighs" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001SlimThighs</Data>
+            <Data name="fur.007SlimThighs" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007SlimThighs</Data>
+            <Data name="fur.002SlimThighs" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002SlimThighs</Data>
+            <Data name="fur.003SlimThighs" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003SlimThighs</Data>
+            <Data name="fur.004SlimThighs" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004SlimThighs</Data>
+            <Data name="fur.005SlimThighs" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005SlimThighs</Data>
+            <Data name="fur.006SlimThighs" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006SlimThighs</Data>
+            <Data name="3BA_VaginaSlimThighs" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaSlimThighs</Data>
+            <Data name="3BA_AnusSlimThighs" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusSlimThighs</Data>
+        </Slider>
+        <Slider name="Thighs" invert="false" small="0" big="0">
+            <Data name="3BAThighs" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAThighs</Data>
+            <Data name="ImpMedThighs" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedThighs</Data>
+            <Data name="furThighs" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furThighs</Data>
+            <Data name="fur.001Thighs" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Thighs</Data>
+            <Data name="fur.007Thighs" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Thighs</Data>
+            <Data name="fur.002Thighs" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Thighs</Data>
+            <Data name="fur.003Thighs" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Thighs</Data>
+            <Data name="fur.004Thighs" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Thighs</Data>
+            <Data name="fur.005Thighs" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Thighs</Data>
+            <Data name="fur.006Thighs" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Thighs</Data>
+            <Data name="3BA_VaginaThighs" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaThighs</Data>
+            <Data name="3BA_AnusThighs" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusThighs</Data>
+        </Slider>
+        <Slider name="TummyTuck" invert="false" small="0" big="0">
+            <Data name="3BATummyTuck" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BATummyTuck</Data>
+            <Data name="ImpMedTummyTuck" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedTummyTuck</Data>
+            <Data name="furTummyTuck" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furTummyTuck</Data>
+            <Data name="fur.001TummyTuck" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001TummyTuck</Data>
+            <Data name="fur.007TummyTuck" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007TummyTuck</Data>
+            <Data name="fur.002TummyTuck" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002TummyTuck</Data>
+            <Data name="fur.003TummyTuck" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003TummyTuck</Data>
+            <Data name="fur.004TummyTuck" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004TummyTuck</Data>
+            <Data name="fur.005TummyTuck" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005TummyTuck</Data>
+            <Data name="fur.006TummyTuck" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006TummyTuck</Data>
+            <Data name="3BA_VaginaTummyTuck" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaTummyTuck</Data>
+        </Slider>
+        <Slider name="Waist" invert="false" small="0" big="0">
+            <Data name="3BAWaist" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAWaist</Data>
+            <Data name="ImpMedWaist" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedWaist</Data>
+            <Data name="furWaist" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furWaist</Data>
+            <Data name="fur.001Waist" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Waist</Data>
+            <Data name="fur.007Waist" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Waist</Data>
+            <Data name="fur.002Waist" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Waist</Data>
+            <Data name="fur.003Waist" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Waist</Data>
+            <Data name="fur.004Waist" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Waist</Data>
+            <Data name="fur.005Waist" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Waist</Data>
+            <Data name="fur.006Waist" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Waist</Data>
+        </Slider>
+        <Slider name="WaistHeight" invert="false" small="0" big="0">
+            <Data name="3BAWaistHeight" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAWaistHeight</Data>
+            <Data name="ImpMedWaistHeight" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedWaistHeight</Data>
+            <Data name="furWaistHeight" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furWaistHeight</Data>
+            <Data name="fur.001WaistHeight" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001WaistHeight</Data>
+            <Data name="fur.007WaistHeight" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007WaistHeight</Data>
+            <Data name="fur.002WaistHeight" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002WaistHeight</Data>
+            <Data name="fur.003WaistHeight" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003WaistHeight</Data>
+            <Data name="fur.004WaistHeight" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004WaistHeight</Data>
+            <Data name="fur.005WaistHeight" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005WaistHeight</Data>
+            <Data name="fur.006WaistHeight" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006WaistHeight</Data>
+            <Data name="3BA_VaginaWaistHeight" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaWaistHeight</Data>
+            <Data name="3BA_AnusWaistHeight" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusWaistHeight</Data>
+        </Slider>
+        <Slider name="WideWaistLine" invert="false" small="0" big="0">
+            <Data name="3BAWideWaistLine" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAWideWaistLine</Data>
+            <Data name="ImpMedWideWaistLine" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedWideWaistLine</Data>
+            <Data name="furWideWaistLine" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furWideWaistLine</Data>
+            <Data name="fur.001WideWaistLine" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001WideWaistLine</Data>
+            <Data name="fur.007WideWaistLine" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007WideWaistLine</Data>
+            <Data name="fur.002WideWaistLine" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002WideWaistLine</Data>
+            <Data name="fur.003WideWaistLine" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003WideWaistLine</Data>
+            <Data name="fur.004WideWaistLine" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004WideWaistLine</Data>
+            <Data name="fur.005WideWaistLine" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005WideWaistLine</Data>
+            <Data name="fur.006WideWaistLine" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006WideWaistLine</Data>
+        </Slider>
+        <Slider name="WristSize" invert="false" small="100" big="0">
+            <Data name="3BAWristSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAWristSize</Data>
+        </Slider>
+        <Slider name="7B Lower" invert="false" small="0" big="0">
+            <Data name="3BA7B Lower" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA7B Lower</Data>
+            <Data name="ImpMed7B Lower" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMed7B Lower</Data>
+            <Data name="fur7B Lower" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur7B Lower</Data>
+            <Data name="fur.0017B Lower" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0017B Lower</Data>
+            <Data name="fur.0077B Lower" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0077B Lower</Data>
+            <Data name="fur.0027B Lower" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0027B Lower</Data>
+            <Data name="fur.0037B Lower" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0037B Lower</Data>
+            <Data name="fur.0047B Lower" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0047B Lower</Data>
+            <Data name="fur.0057B Lower" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0057B Lower</Data>
+            <Data name="fur.0067B Lower" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0067B Lower</Data>
+            <Data name="3BA_Vagina7B Lower" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_Vagina7B Lower</Data>
+            <Data name="3BA_Anus7B Lower" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_Anus7B Lower</Data>
+        </Slider>
+        <Slider name="7B Upper" invert="false" small="0" big="0">
+            <Data name="3BA7B Upper" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA7B Upper</Data>
+            <Data name="ImpMed7B Upper" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMed7B Upper</Data>
+        </Slider>
+        <Slider name="VanillaSSEHi" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSEHi" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAVanillaSSEHi</Data>
+            <Data name="ImpMedVanillaSSEHi" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedVanillaSSEHi</Data>
+            <Data name="furVanillaSSEHi" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furVanillaSSEHi</Data>
+            <Data name="fur.001VanillaSSEHi" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001VanillaSSEHi</Data>
+            <Data name="fur.007VanillaSSEHi" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007VanillaSSEHi</Data>
+            <Data name="fur.002VanillaSSEHi" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002VanillaSSEHi</Data>
+            <Data name="fur.003VanillaSSEHi" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003VanillaSSEHi</Data>
+            <Data name="fur.004VanillaSSEHi" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004VanillaSSEHi</Data>
+            <Data name="fur.005VanillaSSEHi" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005VanillaSSEHi</Data>
+            <Data name="fur.006VanillaSSEHi" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006VanillaSSEHi</Data>
+            <Data name="3BA_VaginaVanillaSSEHi" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaVanillaSSEHi</Data>
+            <Data name="3BA_AnusVanillaSSEHi" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusVanillaSSEHi</Data>
+        </Slider>
+        <Slider name="VanillaSSELo" invert="false" small="0" big="0">
+            <Data name="3BAVanillaSSELo" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAVanillaSSELo</Data>
+            <Data name="ImpMedVanillaSSELo" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedVanillaSSELo</Data>
+            <Data name="furVanillaSSELo" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furVanillaSSELo</Data>
+            <Data name="fur.001VanillaSSELo" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001VanillaSSELo</Data>
+            <Data name="fur.007VanillaSSELo" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007VanillaSSELo</Data>
+            <Data name="fur.002VanillaSSELo" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002VanillaSSELo</Data>
+            <Data name="fur.003VanillaSSELo" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003VanillaSSELo</Data>
+            <Data name="fur.004VanillaSSELo" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004VanillaSSELo</Data>
+            <Data name="fur.005VanillaSSELo" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005VanillaSSELo</Data>
+            <Data name="fur.006VanillaSSELo" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006VanillaSSELo</Data>
+            <Data name="3BA_VaginaVanillaSSELo" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaVanillaSSELo</Data>
+            <Data name="3BA_AnusVanillaSSELo" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusVanillaSSELo</Data>
+        </Slider>
+        <Slider name="OldBaseShape" invert="false" small="0" big="0">
+            <Data name="3BAOldBaseShape" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAOldBaseShape</Data>
+            <Data name="ImpMedOldBaseShape" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedOldBaseShape</Data>
+            <Data name="furOldBaseShape" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furOldBaseShape</Data>
+            <Data name="fur.001OldBaseShape" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001OldBaseShape</Data>
+            <Data name="fur.007OldBaseShape" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007OldBaseShape</Data>
+            <Data name="fur.002OldBaseShape" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002OldBaseShape</Data>
+            <Data name="fur.003OldBaseShape" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003OldBaseShape</Data>
+            <Data name="fur.004OldBaseShape" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004OldBaseShape</Data>
+            <Data name="fur.005OldBaseShape" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005OldBaseShape</Data>
+            <Data name="fur.006OldBaseShape" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006OldBaseShape</Data>
+            <Data name="3BA_VaginaOldBaseShape" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaOldBaseShape</Data>
+            <Data name="3BA_AnusOldBaseShape" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusOldBaseShape</Data>
+        </Slider>
+        <Slider name="BreastsNewSHSymmetry" invert="false" small="0" big="0">
+            <Data name="3BABreastsNewSHSymmetry" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsNewSHSymmetry</Data>
+            <Data name="ImpMedBreastsNewSHSymmetry" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsNewSHSymmetry</Data>
+        </Slider>
+        <Slider name="ArmpitShape_v2" invert="false" small="0" big="0">
+            <Data name="3BAArmpitShape_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAArmpitShape_v2</Data>
+            <Data name="ImpMedArmpitShape_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedArmpitShape_v2</Data>
+        </Slider>
+        <Slider name="AreolaSize" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAreolaSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAreolaSize</Data>
+        </Slider>
+        <Slider name="AreolaPull_v2" invert="false" small="0" big="0">
+            <Data name="3BAAreolaPull_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAreolaPull_v2</Data>
+            <Data name="ImpMedAreolaPull_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedAreolaPull_v2</Data>
+        </Slider>
+        <Slider name="BackValley_v2" invert="false" small="0" big="0">
+            <Data name="3BABackValley_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABackValley_v2</Data>
+            <Data name="ImpMedBackValley_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBackValley_v2</Data>
+            <Data name="furBackValley_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBackValley_v2</Data>
+            <Data name="fur.001BackValley_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BackValley_v2</Data>
+            <Data name="fur.007BackValley_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BackValley_v2</Data>
+            <Data name="fur.002BackValley_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BackValley_v2</Data>
+            <Data name="fur.003BackValley_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BackValley_v2</Data>
+            <Data name="fur.004BackValley_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BackValley_v2</Data>
+            <Data name="fur.005BackValley_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BackValley_v2</Data>
+            <Data name="fur.006BackValley_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BackValley_v2</Data>
+        </Slider>
+        <Slider name="BackWing_v2" invert="false" small="0" big="0">
+            <Data name="3BABackWing_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABackWing_v2</Data>
+            <Data name="ImpMedBackWing_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBackWing_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontUpFat_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABellyFrontUpFat_v2</Data>
+            <Data name="ImpMedBellyFrontUpFat_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBellyFrontUpFat_v2</Data>
+            <Data name="furBellyFrontUpFat_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBellyFrontUpFat_v2</Data>
+            <Data name="fur.001BellyFrontUpFat_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BellyFrontUpFat_v2</Data>
+            <Data name="fur.007BellyFrontUpFat_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BellyFrontUpFat_v2</Data>
+            <Data name="fur.002BellyFrontUpFat_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BellyFrontUpFat_v2</Data>
+            <Data name="fur.003BellyFrontUpFat_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BellyFrontUpFat_v2</Data>
+            <Data name="fur.004BellyFrontUpFat_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BellyFrontUpFat_v2</Data>
+            <Data name="fur.005BellyFrontUpFat_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BellyFrontUpFat_v2</Data>
+            <Data name="fur.006BellyFrontUpFat_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BellyFrontUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellyFrontDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyFrontDownFat_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABellyFrontDownFat_v2</Data>
+            <Data name="ImpMedBellyFrontDownFat_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBellyFrontDownFat_v2</Data>
+            <Data name="furBellyFrontDownFat_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBellyFrontDownFat_v2</Data>
+            <Data name="fur.001BellyFrontDownFat_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BellyFrontDownFat_v2</Data>
+            <Data name="fur.007BellyFrontDownFat_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BellyFrontDownFat_v2</Data>
+            <Data name="fur.002BellyFrontDownFat_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BellyFrontDownFat_v2</Data>
+            <Data name="fur.003BellyFrontDownFat_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BellyFrontDownFat_v2</Data>
+            <Data name="fur.004BellyFrontDownFat_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BellyFrontDownFat_v2</Data>
+            <Data name="fur.005BellyFrontDownFat_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BellyFrontDownFat_v2</Data>
+            <Data name="fur.006BellyFrontDownFat_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BellyFrontDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideUpFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideUpFat_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABellySideUpFat_v2</Data>
+            <Data name="ImpMedBellySideUpFat_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBellySideUpFat_v2</Data>
+            <Data name="furBellySideUpFat_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBellySideUpFat_v2</Data>
+            <Data name="fur.001BellySideUpFat_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BellySideUpFat_v2</Data>
+            <Data name="fur.007BellySideUpFat_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BellySideUpFat_v2</Data>
+            <Data name="fur.002BellySideUpFat_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BellySideUpFat_v2</Data>
+            <Data name="fur.003BellySideUpFat_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BellySideUpFat_v2</Data>
+            <Data name="fur.004BellySideUpFat_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BellySideUpFat_v2</Data>
+            <Data name="fur.005BellySideUpFat_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BellySideUpFat_v2</Data>
+            <Data name="fur.006BellySideUpFat_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BellySideUpFat_v2</Data>
+        </Slider>
+        <Slider name="BellySideDownFat_v2" invert="false" small="0" big="0">
+            <Data name="3BABellySideDownFat_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABellySideDownFat_v2</Data>
+            <Data name="ImpMedBellySideDownFat_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBellySideDownFat_v2</Data>
+            <Data name="furBellySideDownFat_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBellySideDownFat_v2</Data>
+            <Data name="fur.001BellySideDownFat_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BellySideDownFat_v2</Data>
+            <Data name="fur.007BellySideDownFat_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BellySideDownFat_v2</Data>
+            <Data name="fur.002BellySideDownFat_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BellySideDownFat_v2</Data>
+            <Data name="fur.003BellySideDownFat_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BellySideDownFat_v2</Data>
+            <Data name="fur.004BellySideDownFat_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BellySideDownFat_v2</Data>
+            <Data name="fur.005BellySideDownFat_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BellySideDownFat_v2</Data>
+            <Data name="fur.006BellySideDownFat_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BellySideDownFat_v2</Data>
+        </Slider>
+        <Slider name="BellyUnder_v2" invert="false" small="0" big="0">
+            <Data name="3BABellyUnder_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABellyUnder_v2</Data>
+            <Data name="ImpMedBellyUnder_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBellyUnder_v2</Data>
+            <Data name="furBellyUnder_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBellyUnder_v2</Data>
+            <Data name="fur.001BellyUnder_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BellyUnder_v2</Data>
+            <Data name="fur.007BellyUnder_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BellyUnder_v2</Data>
+            <Data name="fur.002BellyUnder_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BellyUnder_v2</Data>
+            <Data name="fur.003BellyUnder_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BellyUnder_v2</Data>
+            <Data name="fur.004BellyUnder_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BellyUnder_v2</Data>
+            <Data name="fur.005BellyUnder_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BellyUnder_v2</Data>
+            <Data name="fur.006BellyUnder_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BellyUnder_v2</Data>
+            <Data name="3BA_VaginaBellyUnder_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaBellyUnder_v2</Data>
+        </Slider>
+        <Slider name="BreastsConverage_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsConverage_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsConverage_v2</Data>
+            <Data name="ImpMedBreastsConverage_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsConverage_v2</Data>
+        </Slider>
+        <Slider name="BreastSideShape" invert="false" small="0" big="0">
+            <Data name="3BABreastSideShape" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastSideShape</Data>
+            <Data name="ImpMedBreastSideShape" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastSideShape</Data>
+            <Data name="furBreastSideShape" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furBreastSideShape</Data>
+            <Data name="fur.001BreastSideShape" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001BreastSideShape</Data>
+            <Data name="fur.007BreastSideShape" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007BreastSideShape</Data>
+            <Data name="fur.002BreastSideShape" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002BreastSideShape</Data>
+            <Data name="fur.003BreastSideShape" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003BreastSideShape</Data>
+            <Data name="fur.004BreastSideShape" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004BreastSideShape</Data>
+            <Data name="fur.005BreastSideShape" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005BreastSideShape</Data>
+            <Data name="fur.006BreastSideShape" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006BreastSideShape</Data>
+        </Slider>
+        <Slider name="BreastUnderDepth" invert="false" small="0" big="0">
+            <Data name="3BABreastUnderDepth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastUnderDepth</Data>
+            <Data name="ImpMedBreastUnderDepth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastUnderDepth</Data>
+        </Slider>
+        <Slider name="BreastsPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BABreastsPressed_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BABreastsPressed_v2</Data>
+            <Data name="ImpMedBreastsPressed_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedBreastsPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtSaggy_v2" invert="false" small="0" big="0">
+            <Data name="3BAButtSaggy_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtSaggy_v2</Data>
+            <Data name="ImpMedButtSaggy_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtSaggy_v2</Data>
+            <Data name="furButtSaggy_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtSaggy_v2</Data>
+            <Data name="fur.001ButtSaggy_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtSaggy_v2</Data>
+            <Data name="fur.007ButtSaggy_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtSaggy_v2</Data>
+            <Data name="fur.002ButtSaggy_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtSaggy_v2</Data>
+            <Data name="fur.003ButtSaggy_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtSaggy_v2</Data>
+            <Data name="fur.004ButtSaggy_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtSaggy_v2</Data>
+            <Data name="fur.005ButtSaggy_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtSaggy_v2</Data>
+            <Data name="fur.006ButtSaggy_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtSaggy_v2</Data>
+            <Data name="3BA_AnusButtSaggy_v2" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtSaggy_v2</Data>
+        </Slider>
+        <Slider name="ButtDimples" invert="false" small="0" big="0">
+            <Data name="3BAButtDimples" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtDimples</Data>
+            <Data name="ImpMedButtDimples" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtDimples</Data>
+            <Data name="furButtDimples" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtDimples</Data>
+            <Data name="fur.001ButtDimples" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtDimples</Data>
+            <Data name="fur.007ButtDimples" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtDimples</Data>
+            <Data name="fur.002ButtDimples" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtDimples</Data>
+            <Data name="fur.003ButtDimples" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtDimples</Data>
+            <Data name="fur.004ButtDimples" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtDimples</Data>
+            <Data name="fur.005ButtDimples" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtDimples</Data>
+            <Data name="fur.006ButtDimples" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtDimples</Data>
+        </Slider>
+        <Slider name="ButtUnderFold" invert="false" small="0" big="0">
+            <Data name="3BAButtUnderFold" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtUnderFold</Data>
+            <Data name="ImpMedButtUnderFold" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtUnderFold</Data>
+            <Data name="furButtUnderFold" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtUnderFold</Data>
+            <Data name="fur.001ButtUnderFold" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtUnderFold</Data>
+            <Data name="fur.007ButtUnderFold" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtUnderFold</Data>
+            <Data name="fur.002ButtUnderFold" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtUnderFold</Data>
+            <Data name="fur.003ButtUnderFold" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtUnderFold</Data>
+            <Data name="fur.004ButtUnderFold" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtUnderFold</Data>
+            <Data name="fur.005ButtUnderFold" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtUnderFold</Data>
+            <Data name="fur.006ButtUnderFold" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtUnderFold</Data>
+            <Data name="3BA_VaginaButtUnderFold" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtUnderFold</Data>
+        </Slider>
+        <Slider name="ButtPressed_v2" invert="false" small="0" big="0">
+            <Data name="3BAButtPressed_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtPressed_v2</Data>
+            <Data name="ImpMedButtPressed_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtPressed_v2</Data>
+            <Data name="furButtPressed_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtPressed_v2</Data>
+            <Data name="fur.001ButtPressed_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtPressed_v2</Data>
+            <Data name="fur.007ButtPressed_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtPressed_v2</Data>
+            <Data name="fur.002ButtPressed_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtPressed_v2</Data>
+            <Data name="fur.003ButtPressed_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtPressed_v2</Data>
+            <Data name="fur.004ButtPressed_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtPressed_v2</Data>
+            <Data name="fur.005ButtPressed_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtPressed_v2</Data>
+            <Data name="fur.006ButtPressed_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtPressed_v2</Data>
+            <Data name="3BA_VaginaButtPressed_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaButtPressed_v2</Data>
+            <Data name="3BA_AnusButtPressed_v2" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusButtPressed_v2</Data>
+        </Slider>
+        <Slider name="ButtNarrow_v2" invert="false" small="0" big="0">
+            <Data name="3BAButtNarrow_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAButtNarrow_v2</Data>
+            <Data name="ImpMedButtNarrow_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedButtNarrow_v2</Data>
+            <Data name="furButtNarrow_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furButtNarrow_v2</Data>
+            <Data name="fur.001ButtNarrow_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ButtNarrow_v2</Data>
+            <Data name="fur.007ButtNarrow_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ButtNarrow_v2</Data>
+            <Data name="fur.002ButtNarrow_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ButtNarrow_v2</Data>
+            <Data name="fur.003ButtNarrow_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ButtNarrow_v2</Data>
+            <Data name="fur.004ButtNarrow_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ButtNarrow_v2</Data>
+            <Data name="fur.005ButtNarrow_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ButtNarrow_v2</Data>
+            <Data name="fur.006ButtNarrow_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ButtNarrow_v2</Data>
+        </Slider>
+        <Slider name="CalfFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BACalfFBThicc_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACalfFBThicc_v2</Data>
+            <Data name="ImpMedCalfFBThicc_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedCalfFBThicc_v2</Data>
+            <Data name="furCalfFBThicc_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furCalfFBThicc_v2</Data>
+            <Data name="fur.001CalfFBThicc_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001CalfFBThicc_v2</Data>
+            <Data name="fur.007CalfFBThicc_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007CalfFBThicc_v2</Data>
+            <Data name="fur.002CalfFBThicc_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002CalfFBThicc_v2</Data>
+            <Data name="fur.003CalfFBThicc_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003CalfFBThicc_v2</Data>
+            <Data name="fur.004CalfFBThicc_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004CalfFBThicc_v2</Data>
+            <Data name="fur.005CalfFBThicc_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005CalfFBThicc_v2</Data>
+            <Data name="fur.006CalfFBThicc_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006CalfFBThicc_v2</Data>
+        </Slider>
+        <Slider name="Clavicle_v2" invert="false" small="0" big="0">
+            <Data name="3BAClavicle_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAClavicle_v2</Data>
+            <Data name="ImpMedClavicle_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedClavicle_v2</Data>
+        </Slider>
+        <Slider name="HipCarved" invert="false" small="0" big="0">
+            <Data name="3BAHipCarved" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHipCarved</Data>
+            <Data name="ImpMedHipCarved" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHipCarved</Data>
+            <Data name="furHipCarved" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHipCarved</Data>
+            <Data name="fur.001HipCarved" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001HipCarved</Data>
+            <Data name="fur.007HipCarved" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007HipCarved</Data>
+            <Data name="fur.002HipCarved" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002HipCarved</Data>
+            <Data name="fur.003HipCarved" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003HipCarved</Data>
+            <Data name="fur.004HipCarved" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004HipCarved</Data>
+            <Data name="fur.005HipCarved" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005HipCarved</Data>
+            <Data name="fur.006HipCarved" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006HipCarved</Data>
+        </Slider>
+        <Slider name="HipNarrow_v2" invert="false" small="0" big="0">
+            <Data name="3BAHipNarrow_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAHipNarrow_v2</Data>
+            <Data name="ImpMedHipNarrow_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedHipNarrow_v2</Data>
+            <Data name="furHipNarrow_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furHipNarrow_v2</Data>
+            <Data name="fur.001HipNarrow_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001HipNarrow_v2</Data>
+            <Data name="fur.007HipNarrow_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007HipNarrow_v2</Data>
+            <Data name="fur.002HipNarrow_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002HipNarrow_v2</Data>
+            <Data name="fur.003HipNarrow_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003HipNarrow_v2</Data>
+            <Data name="fur.004HipNarrow_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004HipNarrow_v2</Data>
+            <Data name="fur.005HipNarrow_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005HipNarrow_v2</Data>
+            <Data name="fur.006HipNarrow_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006HipNarrow_v2</Data>
+        </Slider>
+        <Slider name="KneeTogether_v2" invert="false" small="0" big="0">
+            <Data name="3BAKneeTogether_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAKneeTogether_v2</Data>
+            <Data name="ImpMedKneeTogether_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedKneeTogether_v2</Data>
+            <Data name="furKneeTogether_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furKneeTogether_v2</Data>
+            <Data name="fur.001KneeTogether_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001KneeTogether_v2</Data>
+            <Data name="fur.007KneeTogether_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007KneeTogether_v2</Data>
+            <Data name="fur.002KneeTogether_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002KneeTogether_v2</Data>
+            <Data name="fur.003KneeTogether_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003KneeTogether_v2</Data>
+            <Data name="fur.004KneeTogether_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004KneeTogether_v2</Data>
+            <Data name="fur.005KneeTogether_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005KneeTogether_v2</Data>
+            <Data name="fur.006KneeTogether_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006KneeTogether_v2</Data>
+        </Slider>
+        <Slider name="MuscleBack_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleBack_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleBack_v2</Data>
+            <Data name="ImpMedMuscleBack_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleBack_v2</Data>
+            <Data name="furMuscleBack_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleBack_v2</Data>
+            <Data name="fur.001MuscleBack_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleBack_v2</Data>
+            <Data name="fur.007MuscleBack_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleBack_v2</Data>
+            <Data name="fur.002MuscleBack_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleBack_v2</Data>
+            <Data name="fur.003MuscleBack_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleBack_v2</Data>
+            <Data name="fur.004MuscleBack_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleBack_v2</Data>
+            <Data name="fur.005MuscleBack_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleBack_v2</Data>
+            <Data name="fur.006MuscleBack_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleBack_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreAbs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreAbs_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleMoreAbs_v2</Data>
+            <Data name="ImpMedMuscleMoreAbs_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleMoreAbs_v2</Data>
+            <Data name="furMuscleMoreAbs_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleMoreAbs_v2</Data>
+            <Data name="fur.001MuscleMoreAbs_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleMoreAbs_v2</Data>
+            <Data name="fur.007MuscleMoreAbs_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleMoreAbs_v2</Data>
+            <Data name="fur.002MuscleMoreAbs_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleMoreAbs_v2</Data>
+            <Data name="fur.003MuscleMoreAbs_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleMoreAbs_v2</Data>
+            <Data name="fur.004MuscleMoreAbs_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleMoreAbs_v2</Data>
+            <Data name="fur.005MuscleMoreAbs_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleMoreAbs_v2</Data>
+            <Data name="fur.006MuscleMoreAbs_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleMoreAbs_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreArms_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreArms_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleMoreArms_v2</Data>
+            <Data name="ImpMedMuscleMoreArms_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleMoreArms_v2</Data>
+        </Slider>
+        <Slider name="MuscleMoreLegs_v2" invert="false" small="0" big="0">
+            <Data name="3BAMuscleMoreLegs_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAMuscleMoreLegs_v2</Data>
+            <Data name="ImpMedMuscleMoreLegs_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedMuscleMoreLegs_v2</Data>
+            <Data name="furMuscleMoreLegs_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furMuscleMoreLegs_v2</Data>
+            <Data name="fur.001MuscleMoreLegs_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001MuscleMoreLegs_v2</Data>
+            <Data name="fur.007MuscleMoreLegs_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007MuscleMoreLegs_v2</Data>
+            <Data name="fur.002MuscleMoreLegs_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002MuscleMoreLegs_v2</Data>
+            <Data name="fur.003MuscleMoreLegs_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003MuscleMoreLegs_v2</Data>
+            <Data name="fur.004MuscleMoreLegs_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004MuscleMoreLegs_v2</Data>
+            <Data name="fur.005MuscleMoreLegs_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005MuscleMoreLegs_v2</Data>
+            <Data name="fur.006MuscleMoreLegs_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006MuscleMoreLegs_v2</Data>
+        </Slider>
+        <Slider name="NavelEven" invert="false" small="0" big="0">
+            <Data name="3BANavelEven" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANavelEven</Data>
+            <Data name="ImpMedNavelEven" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNavelEven</Data>
+            <Data name="furNavelEven" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furNavelEven</Data>
+            <Data name="fur.001NavelEven" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001NavelEven</Data>
+            <Data name="fur.007NavelEven" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007NavelEven</Data>
+            <Data name="fur.002NavelEven" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002NavelEven</Data>
+            <Data name="fur.003NavelEven" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003NavelEven</Data>
+            <Data name="fur.004NavelEven" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004NavelEven</Data>
+            <Data name="fur.005NavelEven" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005NavelEven</Data>
+            <Data name="fur.006NavelEven" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006NavelEven</Data>
+        </Slider>
+        <Slider name="NipBGone" invert="false" small="0" big="0">
+            <Data name="3BANipBGone" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANipBGone</Data>
+            <Data name="ImpMedNipBGone" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNipBGone</Data>
+        </Slider>
+        <Slider name="NippleDistance" invert="false" small="0" big="0">
+            <Data name="3BANippleDistance" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleDistance</Data>
+            <Data name="ImpMedNippleDistance" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleDistance</Data>
+        </Slider>
+        <Slider name="NippleLength" invert="false" small="0" big="0">
+            <Data name="3BANippleLength" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleLength</Data>
+            <Data name="ImpMedNippleLength" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleLength</Data>
+        </Slider>
+        <Slider name="NippleManga" invert="false" small="0" big="0">
+            <Data name="3BANippleManga" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleManga</Data>
+            <Data name="ImpMedNippleManga" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleManga</Data>
+        </Slider>
+        <Slider name="NippleSize" invert="false" small="0" big="0">
+            <Data name="3BANippleSize" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleSize</Data>
+            <Data name="ImpMedNippleSize" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleSize</Data>
+        </Slider>
+        <Slider name="NippleTip" invert="false" small="0" big="0">
+            <Data name="3BANippleTip" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleTip</Data>
+            <Data name="ImpMedNippleTip" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleTip</Data>
+        </Slider>
+        <Slider name="NippleTipManga" invert="false" small="0" big="0">
+            <Data name="3BANippleTipManga" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleTipManga</Data>
+            <Data name="ImpMedNippleTipManga" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleTipManga</Data>
+        </Slider>
+        <Slider name="NippleDip" invert="false" small="0" big="0">
+            <Data name="3BANippleDip" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleDip</Data>
+            <Data name="ImpMedNippleDip" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleDip</Data>
+        </Slider>
+        <Slider name="NippleCrease_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrease_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleCrease_v2</Data>
+            <Data name="ImpMedNippleCrease_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleCrease_v2</Data>
+        </Slider>
+        <Slider name="NipplePuffy_v2" invert="false" small="0" big="0">
+            <Data name="3BANipplePuffy_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANipplePuffy_v2</Data>
+            <Data name="ImpMedNipplePuffy_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNipplePuffy_v2</Data>
+        </Slider>
+        <Slider name="NippleShy_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleShy_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleShy_v2</Data>
+            <Data name="ImpMedNippleShy_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleShy_v2</Data>
+        </Slider>
+        <Slider name="NippleThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleThicc_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleThicc_v2</Data>
+            <Data name="ImpMedNippleThicc_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleThicc_v2</Data>
+        </Slider>
+        <Slider name="NippleInvert_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleInvert_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleInvert_v2</Data>
+            <Data name="ImpMedNippleInvert_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleInvert_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash1_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash1_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleSquash1_v2</Data>
+            <Data name="ImpMedNippleSquash1_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleSquash1_v2</Data>
+        </Slider>
+        <Slider name="NippleSquash2_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleSquash2_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleSquash2_v2</Data>
+            <Data name="ImpMedNippleSquash2_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleSquash2_v2</Data>
+        </Slider>
+        <Slider name="NippleBump_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleBump_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleBump_v2</Data>
+            <Data name="ImpMedNippleBump_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleBump_v2</Data>
+        </Slider>
+        <Slider name="NippleCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleCrumpled_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleCrumpled_v2</Data>
+            <Data name="ImpMedNippleCrumpled_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleCrumpled_v2</Data>
+        </Slider>
+        <Slider name="NippleTube_v2" invert="false" small="0" big="0">
+            <Data name="3BANippleTube_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BANippleTube_v2</Data>
+            <Data name="ImpMedNippleTube_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedNippleTube_v2</Data>
+        </Slider>
+        <Slider name="RibsMore_v2" invert="false" small="0" big="0">
+            <Data name="3BARibsMore_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BARibsMore_v2</Data>
+            <Data name="ImpMedRibsMore_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedRibsMore_v2</Data>
+        </Slider>
+        <Slider name="SternumDepth" invert="false" small="0" big="0">
+            <Data name="3BASternumDepth" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BASternumDepth</Data>
+            <Data name="ImpMedSternumDepth" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedSternumDepth</Data>
+        </Slider>
+        <Slider name="SternumHeight" invert="false" small="0" big="0">
+            <Data name="3BASternumHeight" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BASternumHeight</Data>
+            <Data name="ImpMedSternumHeight" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedSternumHeight</Data>
+        </Slider>
+        <Slider name="ThighOutsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BAThighOutsideThicc_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAThighOutsideThicc_v2</Data>
+            <Data name="ImpMedThighOutsideThicc_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedThighOutsideThicc_v2</Data>
+            <Data name="furThighOutsideThicc_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furThighOutsideThicc_v2</Data>
+            <Data name="fur.001ThighOutsideThicc_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ThighOutsideThicc_v2</Data>
+            <Data name="fur.007ThighOutsideThicc_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ThighOutsideThicc_v2</Data>
+            <Data name="fur.002ThighOutsideThicc_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ThighOutsideThicc_v2</Data>
+            <Data name="fur.003ThighOutsideThicc_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ThighOutsideThicc_v2</Data>
+            <Data name="fur.004ThighOutsideThicc_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ThighOutsideThicc_v2</Data>
+            <Data name="fur.005ThighOutsideThicc_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ThighOutsideThicc_v2</Data>
+            <Data name="fur.006ThighOutsideThicc_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ThighOutsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighInsideThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BAThighInsideThicc_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAThighInsideThicc_v2</Data>
+            <Data name="ImpMedThighInsideThicc_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedThighInsideThicc_v2</Data>
+            <Data name="furThighInsideThicc_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furThighInsideThicc_v2</Data>
+            <Data name="fur.001ThighInsideThicc_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ThighInsideThicc_v2</Data>
+            <Data name="fur.007ThighInsideThicc_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ThighInsideThicc_v2</Data>
+            <Data name="fur.002ThighInsideThicc_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ThighInsideThicc_v2</Data>
+            <Data name="fur.003ThighInsideThicc_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ThighInsideThicc_v2</Data>
+            <Data name="fur.004ThighInsideThicc_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ThighInsideThicc_v2</Data>
+            <Data name="fur.005ThighInsideThicc_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ThighInsideThicc_v2</Data>
+            <Data name="fur.006ThighInsideThicc_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ThighInsideThicc_v2</Data>
+            <Data name="3BA_VaginaThighInsideThicc_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaThighInsideThicc_v2</Data>
+        </Slider>
+        <Slider name="ThighFBThicc_v2" invert="false" small="0" big="0">
+            <Data name="3BAThighFBThicc_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAThighFBThicc_v2</Data>
+            <Data name="ImpMedThighFBThicc_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedThighFBThicc_v2</Data>
+            <Data name="furThighFBThicc_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furThighFBThicc_v2</Data>
+            <Data name="fur.001ThighFBThicc_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001ThighFBThicc_v2</Data>
+            <Data name="fur.007ThighFBThicc_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007ThighFBThicc_v2</Data>
+            <Data name="fur.002ThighFBThicc_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002ThighFBThicc_v2</Data>
+            <Data name="fur.003ThighFBThicc_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003ThighFBThicc_v2</Data>
+            <Data name="fur.004ThighFBThicc_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004ThighFBThicc_v2</Data>
+            <Data name="fur.005ThighFBThicc_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005ThighFBThicc_v2</Data>
+            <Data name="fur.006ThighFBThicc_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006ThighFBThicc_v2</Data>
+        </Slider>
+        <Slider name="LegSpread_v2" invert="false" small="0" big="0">
+            <Data name="3BALegSpread_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALegSpread_v2</Data>
+            <Data name="ImpMedLegSpread_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLegSpread_v2</Data>
+            <Data name="furLegSpread_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLegSpread_v2</Data>
+            <Data name="fur.001LegSpread_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001LegSpread_v2</Data>
+            <Data name="fur.007LegSpread_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LegSpread_v2</Data>
+            <Data name="fur.002LegSpread_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002LegSpread_v2</Data>
+            <Data name="fur.003LegSpread_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003LegSpread_v2</Data>
+            <Data name="fur.004LegSpread_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004LegSpread_v2</Data>
+            <Data name="fur.005LegSpread_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005LegSpread_v2</Data>
+            <Data name="fur.006LegSpread_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LegSpread_v2</Data>
+        </Slider>
+        <Slider name="UNPHip_v2" invert="false" small="0" big="0">
+            <Data name="3BAUNPHip_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAUNPHip_v2</Data>
+            <Data name="ImpMedUNPHip_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedUNPHip_v2</Data>
+            <Data name="furUNPHip_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furUNPHip_v2</Data>
+            <Data name="fur.001UNPHip_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001UNPHip_v2</Data>
+            <Data name="fur.007UNPHip_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007UNPHip_v2</Data>
+            <Data name="fur.002UNPHip_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002UNPHip_v2</Data>
+            <Data name="fur.003UNPHip_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003UNPHip_v2</Data>
+            <Data name="fur.004UNPHip_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004UNPHip_v2</Data>
+            <Data name="fur.005UNPHip_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005UNPHip_v2</Data>
+            <Data name="fur.006UNPHip_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006UNPHip_v2</Data>
+        </Slider>
+        <Slider name="7BLeg_v2" invert="false" small="0" big="0">
+            <Data name="3BA7BLeg_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA7BLeg_v2</Data>
+            <Data name="ImpMed7BLeg_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMed7BLeg_v2</Data>
+            <Data name="fur7BLeg_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur7BLeg_v2</Data>
+            <Data name="fur.0017BLeg_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0017BLeg_v2</Data>
+            <Data name="fur.0077BLeg_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0077BLeg_v2</Data>
+            <Data name="fur.0027BLeg_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0027BLeg_v2</Data>
+            <Data name="fur.0037BLeg_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0037BLeg_v2</Data>
+            <Data name="fur.0047BLeg_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0047BLeg_v2</Data>
+            <Data name="fur.0057BLeg_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0057BLeg_v2</Data>
+            <Data name="fur.0067BLeg_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.0067BLeg_v2</Data>
+        </Slider>
+        <Slider name="Innieoutie" invert="false" small="0" big="0">
+            <Data name="3BAInnieoutie" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAInnieoutie</Data>
+            <Data name="ImpMedInnieoutie" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedInnieoutie</Data>
+            <Data name="furInnieoutie" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furInnieoutie</Data>
+            <Data name="fur.001Innieoutie" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Innieoutie</Data>
+            <Data name="fur.007Innieoutie" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Innieoutie</Data>
+            <Data name="fur.002Innieoutie" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Innieoutie</Data>
+            <Data name="fur.003Innieoutie" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Innieoutie</Data>
+            <Data name="fur.004Innieoutie" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Innieoutie</Data>
+            <Data name="fur.005Innieoutie" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Innieoutie</Data>
+            <Data name="fur.006Innieoutie" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Innieoutie</Data>
+            <Data name="3BA_VaginaInnieoutie" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaInnieoutie</Data>
+        </Slider>
+        <Slider name="LabiaTightUp" invert="false" small="0" big="0">
+            <Data name="3BALabiaTightUp" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaTightUp</Data>
+            <Data name="3BA_VaginaLabiaTightUp" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaTightUp</Data>
+        </Slider>
+        <Slider name="Labiapuffyness" invert="false" small="0" big="0">
+            <Data name="3BALabiapuffyness" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiapuffyness</Data>
+            <Data name="ImpMedLabiapuffyness" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLabiapuffyness</Data>
+            <Data name="furLabiapuffyness" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLabiapuffyness</Data>
+            <Data name="fur.001Labiapuffyness" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Labiapuffyness</Data>
+            <Data name="fur.007Labiapuffyness" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Labiapuffyness</Data>
+            <Data name="fur.002Labiapuffyness" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Labiapuffyness</Data>
+            <Data name="fur.003Labiapuffyness" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Labiapuffyness</Data>
+            <Data name="fur.004Labiapuffyness" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Labiapuffyness</Data>
+            <Data name="fur.005Labiapuffyness" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Labiapuffyness</Data>
+            <Data name="fur.006Labiapuffyness" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Labiapuffyness</Data>
+            <Data name="3BA_VaginaLabiapuffyness" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiapuffyness</Data>
+        </Slider>
+        <Slider name="LabiaMorePuffyness_v2" invert="false" small="0" big="0">
+            <Data name="3BALabiaMorePuffyness_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaMorePuffyness_v2</Data>
+            <Data name="ImpMedLabiaMorePuffyness_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLabiaMorePuffyness_v2</Data>
+            <Data name="furLabiaMorePuffyness_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLabiaMorePuffyness_v2</Data>
+            <Data name="fur.001LabiaMorePuffyness_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001LabiaMorePuffyness_v2</Data>
+            <Data name="fur.007LabiaMorePuffyness_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LabiaMorePuffyness_v2</Data>
+            <Data name="fur.002LabiaMorePuffyness_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002LabiaMorePuffyness_v2</Data>
+            <Data name="fur.003LabiaMorePuffyness_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003LabiaMorePuffyness_v2</Data>
+            <Data name="fur.004LabiaMorePuffyness_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004LabiaMorePuffyness_v2</Data>
+            <Data name="fur.005LabiaMorePuffyness_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005LabiaMorePuffyness_v2</Data>
+            <Data name="fur.006LabiaMorePuffyness_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LabiaMorePuffyness_v2</Data>
+            <Data name="3BA_VaginaLabiaMorePuffyness_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaMorePuffyness_v2</Data>
+        </Slider>
+        <Slider name="Labiaprotrude" invert="false" small="0" big="0">
+            <Data name="3BALabiaprotrude" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaprotrude</Data>
+            <Data name="3BA_VaginaLabiaprotrude" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaprotrude</Data>
+        </Slider>
+        <Slider name="Labiaprotrude2" invert="false" small="0" big="0">
+            <Data name="3BALabiaprotrude2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaprotrude2</Data>
+            <Data name="3BA_VaginaLabiaprotrude2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaprotrude2</Data>
+        </Slider>
+        <Slider name="Labiaprotrudeback" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaLabiaprotrudeback" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaprotrudeback</Data>
+        </Slider>
+        <Slider name="Labiaspread" invert="false" small="0" big="0">
+            <Data name="3BALabiaspread" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaspread</Data>
+            <Data name="ImpMedLabiaspread" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLabiaspread</Data>
+            <Data name="furLabiaspread" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLabiaspread</Data>
+            <Data name="fur.001Labiaspread" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Labiaspread</Data>
+            <Data name="fur.007Labiaspread" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Labiaspread</Data>
+            <Data name="fur.002Labiaspread" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Labiaspread</Data>
+            <Data name="fur.003Labiaspread" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Labiaspread</Data>
+            <Data name="fur.004Labiaspread" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Labiaspread</Data>
+            <Data name="fur.005Labiaspread" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Labiaspread</Data>
+            <Data name="fur.006Labiaspread" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Labiaspread</Data>
+            <Data name="3BA_VaginaLabiaspread" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaspread</Data>
+        </Slider>
+        <Slider name="LabiaCrumpled_v2" invert="false" small="0" big="0">
+            <Data name="3BALabiaCrumpled_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaCrumpled_v2</Data>
+            <Data name="3BA_VaginaLabiaCrumpled_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaCrumpled_v2</Data>
+        </Slider>
+        <Slider name="LabiaNeat_v2" invert="false" small="0" big="0">
+            <Data name="3BALabiaNeat_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaNeat_v2</Data>
+            <Data name="ImpMedLabiaNeat_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedLabiaNeat_v2</Data>
+            <Data name="furLabiaNeat_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furLabiaNeat_v2</Data>
+            <Data name="fur.001LabiaNeat_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001LabiaNeat_v2</Data>
+            <Data name="fur.007LabiaNeat_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LabiaNeat_v2</Data>
+            <Data name="fur.002LabiaNeat_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002LabiaNeat_v2</Data>
+            <Data name="fur.003LabiaNeat_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003LabiaNeat_v2</Data>
+            <Data name="fur.004LabiaNeat_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004LabiaNeat_v2</Data>
+            <Data name="fur.005LabiaNeat_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005LabiaNeat_v2</Data>
+            <Data name="fur.006LabiaNeat_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LabiaNeat_v2</Data>
+            <Data name="3BA_VaginaLabiaNeat_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaNeat_v2</Data>
+        </Slider>
+        <Slider name="LabiaBulgogi_v2" invert="false" small="0" big="0">
+            <Data name="3BALabiaBulgogi_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BALabiaBulgogi_v2</Data>
+            <Data name="fur.007LabiaBulgogi_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007LabiaBulgogi_v2</Data>
+            <Data name="fur.006LabiaBulgogi_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006LabiaBulgogi_v2</Data>
+            <Data name="3BA_VaginaLabiaBulgogi_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaLabiaBulgogi_v2</Data>
+        </Slider>
+        <Slider name="Vaginasize" invert="false" small="0" big="0">
+            <Data name="3BA_VaginaVaginasize" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaVaginasize</Data>
+        </Slider>
+        <Slider name="VaginaHole" invert="false" small="0" big="0">
+            <Data name="3BAVaginaHole" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAVaginaHole</Data>
+            <Data name="3BA_VaginaVaginaHole" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaVaginaHole</Data>
+        </Slider>
+        <Slider name="Clit" invert="false" small="0" big="0">
+            <Data name="3BAClit" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAClit</Data>
+            <Data name="3BA_VaginaClit" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaClit</Data>
+        </Slider>
+        <Slider name="ClitSwell_v2" invert="false" small="0" big="0">
+            <Data name="3BAClitSwell_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAClitSwell_v2</Data>
+            <Data name="3BA_VaginaClitSwell_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaClitSwell_v2</Data>
+        </Slider>
+        <Slider name="Cutepuffyness" invert="false" small="0" big="0">
+            <Data name="3BACutepuffyness" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACutepuffyness</Data>
+            <Data name="ImpMedCutepuffyness" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedCutepuffyness</Data>
+            <Data name="furCutepuffyness" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furCutepuffyness</Data>
+            <Data name="fur.001Cutepuffyness" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001Cutepuffyness</Data>
+            <Data name="fur.007Cutepuffyness" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007Cutepuffyness</Data>
+            <Data name="fur.002Cutepuffyness" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002Cutepuffyness</Data>
+            <Data name="fur.003Cutepuffyness" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003Cutepuffyness</Data>
+            <Data name="fur.004Cutepuffyness" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004Cutepuffyness</Data>
+            <Data name="fur.005Cutepuffyness" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005Cutepuffyness</Data>
+            <Data name="fur.006Cutepuffyness" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006Cutepuffyness</Data>
+            <Data name="3BA_VaginaCutepuffyness" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaCutepuffyness</Data>
+        </Slider>
+        <Slider name="CBPC" invert="false" small="0" big="0">
+            <Data name="3BACBPC" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACBPC</Data>
+            <Data name="ImpMedCBPC" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedCBPC</Data>
+            <Data name="furCBPC" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furCBPC</Data>
+            <Data name="fur.001CBPC" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001CBPC</Data>
+            <Data name="fur.007CBPC" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007CBPC</Data>
+            <Data name="fur.002CBPC" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002CBPC</Data>
+            <Data name="fur.003CBPC" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003CBPC</Data>
+            <Data name="fur.004CBPC" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004CBPC</Data>
+            <Data name="fur.005CBPC" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005CBPC</Data>
+            <Data name="fur.006CBPC" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006CBPC</Data>
+            <Data name="3BA_VaginaCBPC" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaCBPC</Data>
+        </Slider>
+        <Slider name="CrotchGap" invert="false" small="0" big="0">
+            <Data name="3BACrotchGap" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BACrotchGap</Data>
+            <Data name="ImpMedCrotchGap" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedCrotchGap</Data>
+            <Data name="furCrotchGap" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furCrotchGap</Data>
+            <Data name="fur.001CrotchGap" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001CrotchGap</Data>
+            <Data name="fur.007CrotchGap" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007CrotchGap</Data>
+            <Data name="fur.002CrotchGap" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002CrotchGap</Data>
+            <Data name="fur.003CrotchGap" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003CrotchGap</Data>
+            <Data name="fur.004CrotchGap" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004CrotchGap</Data>
+            <Data name="fur.005CrotchGap" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005CrotchGap</Data>
+            <Data name="fur.006CrotchGap" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006CrotchGap</Data>
+            <Data name="3BA_VaginaCrotchGap" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaCrotchGap</Data>
+        </Slider>
+        <Slider name="AnalLoose_v2" invert="false" small="0" big="0">
+            <Data name="3BAAnalLoose_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAnalLoose_v2</Data>
+            <Data name="ImpMedAnalLoose_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedAnalLoose_v2</Data>
+            <Data name="furAnalLoose_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furAnalLoose_v2</Data>
+            <Data name="fur.001AnalLoose_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001AnalLoose_v2</Data>
+            <Data name="fur.007AnalLoose_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007AnalLoose_v2</Data>
+            <Data name="fur.002AnalLoose_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002AnalLoose_v2</Data>
+            <Data name="fur.003AnalLoose_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003AnalLoose_v2</Data>
+            <Data name="fur.004AnalLoose_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004AnalLoose_v2</Data>
+            <Data name="fur.005AnalLoose_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005AnalLoose_v2</Data>
+            <Data name="fur.006AnalLoose_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006AnalLoose_v2</Data>
+            <Data name="3BA_VaginaAnalLoose_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaAnalLoose_v2</Data>
+            <Data name="3BA_AnusAnalLoose_v2" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusAnalLoose_v2</Data>
+        </Slider>
+        <Slider name="AnalPosition_v2" invert="false" small="0" big="0">
+            <Data name="3BAAnalPosition_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAnalPosition_v2</Data>
+            <Data name="ImpMedAnalPosition_v2" target="ImpMed" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\ImpMedAnalPosition_v2</Data>
+            <Data name="furAnalPosition_v2" target="fur" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\furAnalPosition_v2</Data>
+            <Data name="fur.001AnalPosition_v2" target="fur.001" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.001AnalPosition_v2</Data>
+            <Data name="fur.007AnalPosition_v2" target="fur.007" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.007AnalPosition_v2</Data>
+            <Data name="fur.002AnalPosition_v2" target="fur.002" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.002AnalPosition_v2</Data>
+            <Data name="fur.003AnalPosition_v2" target="fur.003" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.003AnalPosition_v2</Data>
+            <Data name="fur.004AnalPosition_v2" target="fur.004" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.004AnalPosition_v2</Data>
+            <Data name="fur.005AnalPosition_v2" target="fur.005" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.005AnalPosition_v2</Data>
+            <Data name="fur.006AnalPosition_v2" target="fur.006" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\fur.006AnalPosition_v2</Data>
+            <Data name="3BA_VaginaAnalPosition_v2" target="3BA_Vagina" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_VaginaAnalPosition_v2</Data>
+            <Data name="3BA_AnusAnalPosition_v2" target="3BA_Anus" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BA_AnusAnalPosition_v2</Data>
+        </Slider>
+        <Slider name="AnalTexPos_v2" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAnalTexPos_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAnalTexPos_v2</Data>
+        </Slider>
+        <Slider name="AnalTexPosRe_v2" invert="false" small="0" big="0" uv="true">
+            <Data name="3BAAnalTexPosRe_v2" target="3BA" local="true">Female 3BA - Imperial Medium - Fur Shader.osd\3BAAnalTexPosRe_v2</Data>
+        </Slider>
+    </SliderSet>
+</SliderSetInfo>
