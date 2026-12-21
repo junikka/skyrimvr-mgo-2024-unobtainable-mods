@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderPresets>
+    <Preset name="Small Town Girl" set="CBBE 3BBB Body Amazing">
+        <Group name="3BA"/>
+        <Group name="3BA Dawnguard"/>
+        <Group name="3BA Dragonborn"/>
+        <Group name="3BA Vanilla"/>
+        <Group name="3BBB"/>
+        <Group name="4thUnknown DB 3BA"/>
+        <Group name="Alchemist&apos;s Vestments"/>
+        <Group name="Alpha 3BA"/>
+        <Group name="Apachii Divine Elegance CBBE"/>
+        <Group name="CBBE"/>
+        <Group name="CBBE - Windruler Armor"/>
+        <Group name="CBBE 3BA Bruma"/>
+        <Group name="CBBE 3BA Sirenroot"/>
+        <Group name="CBBE Bodies"/>
+        <Group name="CBBE Vanilla Outfits"/>
+        <Group name="CS Belwen 3BA"/>
+        <Group name="CS Elana 3BA"/>
+        <Group name="Cathedral Armory Fur Shader 3BBB"/>
+        <Group name="College Prestige Mage 3BA"/>
+        <SetSlider name="AppleCheeks" size="big" value="29"/>
+        <SetSlider name="BigButt" size="big" value="14"/>
+        <SetSlider name="BreastsConverage_v2" size="big" value="20"/>
+        <SetSlider name="HipBone" size="big" value="6"/>
+        <SetSlider name="HipNarrow_v2" size="big" value="15"/>
+        <SetSlider name="HipUpperWidth" size="big" value="-10"/>
+        <SetSlider name="Hips" size="big" value="39"/>
+        <SetSlider name="ShoulderSmooth" size="big" value="100"/>
+        <SetSlider name="SternumDepth" size="big" value="54"/>
+    </Preset>
+</SliderPresets>

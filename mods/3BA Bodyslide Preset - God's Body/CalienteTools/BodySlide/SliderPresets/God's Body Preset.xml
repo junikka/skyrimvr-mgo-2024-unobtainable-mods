@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SliderPresets>
+    <Preset name="God&apos;s Body Preset" set="Alpha - Body (3BAv2)">
+        <Group name="3BA"/>
+        <Group name="3BA Dawnguard"/>
+        <Group name="3BA Dragonborn"/>
+        <Group name="3BA Vanilla"/>
+        <Group name="3BBB"/>
+        <SetSlider name="AppleCheeks" size="big" value="28"/>
+        <SetSlider name="AreolaSize" size="big" value="-20"/>
+        <SetSlider name="AreolaSize" size="small" value="-50"/>
+        <SetSlider name="BreastGravity2" size="big" value="18"/>
+        <SetSlider name="BreastTopSlope" size="big" value="26"/>
+        <SetSlider name="Breasts" size="big" value="82"/>
+        <SetSlider name="BreastsConverage_v2" size="big" value="11"/>
+        <SetSlider name="BreastsSmall" size="small" value="40"/>
+        <SetSlider name="BreastsTogether" size="big" value="23"/>
+        <SetSlider name="CrotchGap" size="big" value="40"/>
+        <SetSlider name="Cutepuffyness" size="small" value="100"/>
+        <SetSlider name="HipUpperWidth" size="big" value="-10"/>
+        <SetSlider name="HipUpperWidth" size="small" value="-20"/>
+        <SetSlider name="Hips" size="big" value="71"/>
+        <SetSlider name="Hips" size="small" value="26"/>
+        <SetSlider name="Innieoutie" size="big" value="60"/>
+        <SetSlider name="Innieoutie" size="small" value="63"/>
+        <SetSlider name="LabiaMorePuffyness_v2" size="big" value="14"/>
+        <SetSlider name="LabiaMorePuffyness_v2" size="small" value="5"/>
+        <SetSlider name="Labiapuffyness" size="big" value="58"/>
+        <SetSlider name="Labiapuffyness" size="small" value="61"/>
+        <SetSlider name="NippleDistance" size="big" value="20"/>
+        <SetSlider name="NippleDistance" size="small" value="18"/>
+        <SetSlider name="NippleDown" size="big" value="15"/>
+        <SetSlider name="NippleLength" size="big" value="16"/>
+        <SetSlider name="NippleLength" size="small" value="12"/>
+        <SetSlider name="NipplePerkManga" size="big" value="17"/>
+        <SetSlider name="NipplePerkManga" size="small" value="31"/>
+        <SetSlider name="NipplePerkiness" size="big" value="3"/>
+        <SetSlider name="NipplePerkiness" size="small" value="42"/>
+        <SetSlider name="NippleSize" size="big" value="35"/>
+        <SetSlider name="NippleSize" size="small" value="42"/>
+    </Preset>
+</SliderPresets>

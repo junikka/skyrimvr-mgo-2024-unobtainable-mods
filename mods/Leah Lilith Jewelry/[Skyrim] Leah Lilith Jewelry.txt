@@ -1,0 +1,33 @@
+==================================
+
+Leah Lillith Jewelry for Skyrim
+
+==================================
+==================================
+
+
+All items contained in this mod were created by Leah Lilith, originally for Sims 3 and Sims 4. 
+[http://www.thesimsresource.com/members/Leah_Lillith/]
+[http://leahlillith.tumblr.com/]
+
+All items contained in this mod were ported by Kalilies.
+
+==================================
+
+How to find the items:
+
+The items cannot be found or crafted in game. You need to search in the console for "Leah Lilith" to find the Jewelry box by typing "help lilith" or "help leah" in the console. Spawn it with "player placeatme ->item ID<- 1".
+
+==================================
+
+TOU:
+
+Free for all. Please credit Leah Lillith. 
+
+==================================
+
+Known Issues:
+
+Some earrings will not fit Elves. 
+Ribbon Headband will float with a good amount of hairstyles.
+Tribe Necklace textures.
